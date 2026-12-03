@@ -4,9 +4,9 @@
     "updatedLabel": "26 March 2026",
     "sourceUpdatedDate": "2026-03-26",
     "generatedFrom": "hrmob-grant-opportunities-2026-2027.xlsx",
-    "generatedDate": "2026-11-26",
-    "deadlineStatusAsOf": "2026-11-26",
-    "recentCallsChecked": "2026-11-26",
+    "generatedDate": "2026-12-03",
+    "deadlineStatusAsOf": "2026-12-03",
+    "recentCallsChecked": "2026-12-03",
     "officialDeadlinesChecked": "2026-09-25",
     "deadlineStatusValues": {
       "upcoming": "Upcoming",
@@ -35,7 +35,7 @@
       "timing": "Pre-proposal stage closed 1 September 2026; invited full proposals close 26 January 2027 at 14:00 CET.",
       "sourceUrl": "https://www.nwo.nl/en/calls/nwo-talent-programme-veni-social-sciences-and-humanities-ssh-2026",
       "sourceLabel": "NWO Veni SSH 2026 call",
-      "sourceNote": "Official funder page checked 26 November 2026. Possible-fit signal only.",
+      "sourceNote": "Official funder page checked 3 December 2026. Possible-fit signal only.",
       "deadlineDate": "2027-01-26",
       "nextDeadlineDate": "2027-01-26",
       "deadlineDates": [
@@ -55,7 +55,7 @@
       "deadlineStatus": "upcoming",
       "deadlineStatusLabel": "Upcoming",
       "deadlineSource": "official-source",
-      "sourceCheckedDate": "2026-11-26",
+      "sourceCheckedDate": "2026-12-03",
       "eligibilityReferenceYear": 2026,
       "fitStage": "early",
       "fitNote": "Possible early-career fit signal only; the pre-proposal stage has closed and only invited applicants can submit a full proposal."
@@ -186,7 +186,7 @@
       "timing": "Explore is the new name of SSH Open Competition XS. The 2027 rounds close 19 January, 6 April, and 14 September 2027, each at 14:00.",
       "sourceUrl": "https://www.nwo.nl/en/calls/ssh-open-competition-explore-2027-round-1",
       "sourceLabel": "NWO SSH Open Competition Explore 2027",
-      "sourceNote": "Official funder page checked 26 November 2026. Possible-fit signal only.",
+      "sourceNote": "Official funder page checked 3 December 2026. Possible-fit signal only.",
       "deadlineDate": "2027-01-19",
       "nextDeadlineDate": "2027-01-19",
       "deadlineDates": [
@@ -216,7 +216,7 @@
       "deadlineStatus": "upcoming",
       "deadlineStatusLabel": "Upcoming",
       "deadlineSource": "official-source",
-      "sourceCheckedDate": "2026-11-26",
+      "sourceCheckedDate": "2026-12-03",
       "eligibilityReferenceYear": "",
       "fitStage": "all-phd",
       "fitNote": "Possible exploratory-project fit across post-PhD career stages; check appointment and NWO/ZonMw application rules."
@@ -274,7 +274,7 @@
       "timing": "2027 call opened 24 September 2026; deadline 12 January 2027.",
       "sourceUrl": "https://erc.europa.eu/apply-grant/consolidator-grant",
       "sourceLabel": "ERC Consolidator Grant 2027 call",
-      "sourceNote": "Official funder page checked 26 November 2026. Possible-fit signal only.",
+      "sourceNote": "Official funder page checked 3 December 2026. Possible-fit signal only.",
       "deadlineDate": "2027-01-12",
       "nextDeadlineDate": "2027-01-12",
       "deadlineDates": [
@@ -289,7 +289,7 @@
       "deadlineStatus": "upcoming",
       "deadlineStatusLabel": "Upcoming",
       "deadlineSource": "official-source",
-      "sourceCheckedDate": "2026-11-26",
+      "sourceCheckedDate": "2026-12-03",
       "eligibilityReferenceYear": "",
       "fitStage": "mid",
       "fitNote": "Possible mid-career fit signal only; verify PhD defence date, extensions, and host commitment."
@@ -539,13 +539,13 @@
         {
           "date": "2027-03-30",
           "label": "Proposal (university boards only)",
-          "status": "later"
+          "status": "upcoming"
         }
       ],
       "deadlineMonth": null,
       "deadlinePrecision": "day",
-      "deadlineStatus": "later",
-      "deadlineStatusLabel": "Later",
+      "deadlineStatus": "upcoming",
+      "deadlineStatusLabel": "Upcoming",
       "deadlineSource": "official-source",
       "sourceCheckedDate": "2026-10-28"
     },
@@ -755,7 +755,7 @@
       "timing": "Pre-proposal stage closed 1 September 2026; invited full proposals close 26 January 2027 at 14:00 CET.",
       "sourceUrl": "https://www.nwo.nl/en/calls/nwo-talent-programme-veni-social-sciences-and-humanities-ssh-2026",
       "sourceLabel": "NWO Veni SSH 2026 call",
-      "sourceNote": "Official funder page checked 26 November 2026. Possible-fit signal only.",
+      "sourceNote": "Official funder page checked 3 December 2026. Possible-fit signal only.",
       "deadlineDate": "2027-01-26",
       "nextDeadlineDate": "2027-01-26",
       "deadlineDates": [
@@ -775,7 +775,7 @@
       "deadlineStatus": "upcoming",
       "deadlineStatusLabel": "Upcoming",
       "deadlineSource": "official-source",
-      "sourceCheckedDate": "2026-11-26",
+      "sourceCheckedDate": "2026-12-03",
       "eligibilityReferenceYear": 2026,
       "fitStage": "early",
       "fitNote": "Possible early-career fit signal only; the pre-proposal stage has closed and only invited applicants can submit a full proposal."
@@ -1264,7 +1264,7 @@
       "sourceLabel": "NWO Veni SSH 2026 call",
       "sourceUrl": "https://www.nwo.nl/en/calls/nwo-talent-programme-veni-social-sciences-and-humanities-ssh-2026",
       "sourceCallStatus": "invited-stage",
-      "sourceNote": "Official funder page checked 26 November 2026. Possible-fit signal only.",
+      "sourceNote": "Official funder page checked 3 December 2026. Possible-fit signal only.",
       "openDate": "",
       "includePersonIds": [],
       "excludePersonIds": [],
@@ -1289,7 +1289,7 @@
       "deadlineStatus": "upcoming",
       "deadlineStatusLabel": "Upcoming",
       "deadlineSource": "official-source",
-      "sourceCheckedDate": "2026-11-26",
+      "sourceCheckedDate": "2026-12-03",
       "eligibilityReferenceYear": 2026
     },
     {
@@ -1308,7 +1308,7 @@
       "sourceLabel": "NWO SSH Open Competition Explore 2027",
       "sourceUrl": "https://www.nwo.nl/en/calls/ssh-open-competition-explore-2027-round-1",
       "sourceCallStatus": "upcoming",
-      "sourceNote": "Official funder page checked 26 November 2026. Possible-fit signal only.",
+      "sourceNote": "Official funder page checked 3 December 2026. Possible-fit signal only.",
       "openDate": "",
       "includePersonIds": [],
       "excludePersonIds": [],
@@ -1338,7 +1338,7 @@
       "deadlineStatus": "upcoming",
       "deadlineStatusLabel": "Upcoming",
       "deadlineSource": "official-source",
-      "sourceCheckedDate": "2026-11-26"
+      "sourceCheckedDate": "2026-12-03"
     },
     {
       "name": "ERC Consolidator Grant 2027",
@@ -1356,7 +1356,7 @@
       "sourceLabel": "ERC Consolidator Grant 2027 call",
       "sourceUrl": "https://erc.europa.eu/apply-grant/consolidator-grant",
       "sourceCallStatus": "open",
-      "sourceNote": "Official funder page checked 26 November 2026. Possible-fit signal only.",
+      "sourceNote": "Official funder page checked 3 December 2026. Possible-fit signal only.",
       "includePersonIds": [],
       "excludePersonIds": [],
       "deadlineDate": "2027-01-12",
@@ -1372,7 +1372,7 @@
       "deadlineStatus": "upcoming",
       "deadlineStatusLabel": "Upcoming",
       "deadlineSource": "official-source",
-      "sourceCheckedDate": "2026-11-26",
+      "sourceCheckedDate": "2026-12-03",
       "deadlineMonth": null
     },
     {
@@ -1391,7 +1391,7 @@
       "sourceLabel": "KHMW Stimulus Mens en Organisatie",
       "sourceUrl": "https://khmw.nl/prijzen/stimulus-mens-en-organisatie/",
       "sourceCallStatus": "open",
-      "sourceNote": "Official funder page checked 26 November 2026. Possible-fit signal only.",
+      "sourceNote": "Official funder page checked 3 December 2026. Possible-fit signal only.",
       "openDate": "",
       "includePersonIds": [],
       "excludePersonIds": [],
@@ -1404,7 +1404,7 @@
           "status": "upcoming"
         }
       ],
-      "sourceCheckedDate": "2026-11-26",
+      "sourceCheckedDate": "2026-12-03",
       "deadlineDate": "2027-01-15",
       "nextDeadlineDate": "2027-01-15",
       "deadlineMonth": null,
@@ -1429,7 +1429,7 @@
       "sourceLabel": "KHMW Bate Interdisciplinariteit",
       "sourceUrl": "https://khmw.nl/prijzen/khmw-bate-interdisciplinariteit/",
       "sourceCallStatus": "open",
-      "sourceNote": "Official funder page and circulaire (November 2026) checked 26 November 2026. Possible-fit signal only.",
+      "sourceNote": "Official funder page and circulaire (November 2026) checked 3 December 2026. Possible-fit signal only.",
       "openDate": "2026-11",
       "includePersonIds": [],
       "excludePersonIds": [],
@@ -1442,7 +1442,7 @@
           "status": "upcoming"
         }
       ],
-      "sourceCheckedDate": "2026-11-26",
+      "sourceCheckedDate": "2026-12-03",
       "deadlineDate": "2027-01-31",
       "nextDeadlineDate": "2027-01-31",
       "deadlineMonth": null,
@@ -1467,7 +1467,7 @@
       "sourceLabel": "NWO: Call open, Transforming the health and care workforce",
       "sourceUrl": "https://www.nwo.nl/en/news/call-open-transforming-the-health-and-care-workforce-in-health-and-social-care",
       "sourceCallStatus": "open",
-      "sourceNote": "Official funder page checked 26 November 2026. Possible-fit signal only.",
+      "sourceNote": "Official funder page checked 3 December 2026. Possible-fit signal only.",
       "includePersonIds": [],
       "excludePersonIds": [],
       "deadlineDate": "2027-01-21",
@@ -1488,7 +1488,7 @@
       "deadlineStatus": "upcoming",
       "deadlineStatusLabel": "Upcoming",
       "deadlineSource": "official-source",
-      "sourceCheckedDate": "2026-11-26",
+      "sourceCheckedDate": "2026-12-03",
       "deadlineMonth": null
     },
     {

@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedOn": "2026-11-26",
+    "generatedOn": "2026-12-03",
     "retainedPreviouslyVerifiedRecords": 422,
     "sourceRequestErrors": 4,
     "publicationWindow": {
       "from": "1976-01-01",
-      "to": "2026-11-26"
+      "to": "2026-12-03"
     },
     "recentWindow": {
       "from": "2022-01-01",
-      "to": "2026-11-26"
+      "to": "2026-12-03"
     },
     "aipSourceFile": "2025-11-average-aip-20-24-without-formulas.xlsx",
     "aipMetric": "average AIP 2020-2024",
@@ -1307,6 +1307,54 @@
       "topicFamilies": [
         "identity and belonging",
         "justice and fairness"
+      ],
+      "counted": true,
+      "display": true,
+      "aipComparable": true,
+      "aipStatus": "matched"
+    },
+    {
+      "id": "doi:10.1177/19485506261508534",
+      "doi": "10.1177/19485506261508534",
+      "title": "From Dad to Ally: How Men’s Contact With Daughters Shapes Their Support for Gender Equality",
+      "year": 2026,
+      "yearSource": "crossref-other",
+      "journal": "Social Psychological and Personality Science",
+      "issns": [
+        "1948-5506",
+        "1948-5514"
+      ],
+      "sourceType": "journal-article",
+      "publicationKind": "Journal",
+      "rankableJournal": true,
+      "publisher": "SAGE Publications",
+      "url": "https://doi.org/10.1177/19485506261508534",
+      "authors": [
+        "Gosia Mikołajczak",
+        "Alexandra N. Fisher",
+        "Julia C. Becker",
+        "Tamar Saguy",
+        "Michelle K. Ryan"
+      ],
+      "matchedPeople": [
+        "MR"
+      ],
+      "sourcePeople": [
+        "MR"
+      ],
+      "aip": 95.422,
+      "aipJournal": "Social Psychological and Personality Science",
+      "aipCategory": "PSYCHOLOGY, SOCIAL",
+      "aipMatchMethod": "issn",
+      "subjects": [],
+      "source": "Crossref public metadata",
+      "evidence": [
+        "Crossref ORCID matched for Ryan, M.K."
+      ],
+      "provisional": true,
+      "previousIds": [],
+      "topicFamilies": [
+        "gender and leadership"
       ],
       "counted": true,
       "display": true,
@@ -2643,6 +2691,7 @@
       "evidence": [
         "RUG staff publication page for Ryan, M.K. lists this as a peer-reviewed journal publication.",
         "Full 379-person ordered publisher-deposited byline verified against the exact DOI and title on 15 October 2026: https://api.crossref.org/works/10.1016%2Fj.leaqua.2026.101991",
+        "Crossref ORCID matched for Ryan, M.K.",
         "Complete citation author byline and exact DOI verified on the official Pure work page on 15 October 2026: https://research.rug.nl/en/publications/890e54a8-1897-450e-a363-bd9525c9f250",
         "OpenAlex author matched to University of Groningen for Ryan, M.K."
       ],
@@ -18115,10 +18164,10 @@
         "OpenAlex author matched to University of Groningen for Bloom, J. de"
       ],
       "provisional": true,
-      "previousIds": [],
       "publicationDate": "2018-07",
       "publicationDateSource": "https://api.crossref.org/works/10.1037%2Focp0000083",
       "publicationDateType": "published-online",
+      "previousIds": [],
       "topicFamilies": [
         "occupational health",
         "wellbeing",
@@ -19125,10 +19174,10 @@
         "OpenAlex author matched to University of Groningen for Bloom, J. de"
       ],
       "provisional": true,
-      "previousIds": [],
       "publicationDate": "2017-10",
       "publicationDateSource": "https://api.crossref.org/works/10.1037%2Focp0000037",
       "publicationDateType": "published-online",
+      "previousIds": [],
       "topicFamilies": [
         "boundary spanning and external ties",
         "occupational health"
@@ -19947,7 +19996,7 @@
         "Daniel A. Diermeier",
         "Justin E. Heinze",
         "Malavika Srinivasan",
-        "David Tannenbaum",
+        "David Richard Tannenbaum",
         "Eliza Bivolaru",
         "Jason D. Dana",
         "Clintin P. Davis‐Stober",
@@ -20142,10 +20191,10 @@
         "OpenAlex author matched to University of Groningen for Bloom, J. de"
       ],
       "provisional": true,
-      "previousIds": [],
       "publicationDate": "2016-05",
       "publicationDateSource": "https://api.crossref.org/works/10.1037%2Fa0039730",
       "publicationDateType": "published-online",
+      "previousIds": [],
       "topicFamilies": [
         "boundary spanning and external ties",
         "stress and strain",
@@ -24052,8 +24101,8 @@
       "aipStatus": "matched"
     },
     {
-      "id": "doi:10.7490/f1000research.1092681.1",
-      "doi": "10.7490/f1000research.1092681.1",
+      "id": "openalex:W2297323959",
+      "doi": "",
       "title": "Commerce and an aging workforce: how business can help foster well-being in later life",
       "year": 2012,
       "yearSource": "openalex",
@@ -24062,7 +24111,7 @@
         "2046-1402"
       ],
       "sourceType": "journal",
-      "publicationKind": "Conference poster / slides (not peer reviewed)",
+      "publicationKind": "Unverified output type (possible poster or slides)",
       "rankableJournal": false,
       "publisher": "",
       "url": "https://openalex.org/W2297323959",
@@ -24083,17 +24132,18 @@
       "source": "OpenAlex public metadata",
       "evidence": [
         "OpenAlex author matched to University of Groningen for Jordan, J.",
-        "Curated exclusion: F1000Posters slides are explicitly not peer reviewed."
+        "Public-source review: Output-type hold: this 2012 'Commerce and an aging workforce' record appears only in OpenAlex, attributed to F1000Research without a DOI. Every F1000Research article carries a DOI, so a DOI-less 2012 entry is most likely an F1000 poster or slides deposit, which the dashboard does not count as peer-reviewed. The OpenAlex author ORCID matches Jennifer Jordan, but no publisher, Pure or Crossref record establishes a peer-reviewed journal article, and F1000Research is absent from the 2020-2024 AIP workbook. Not counted until publisher evidence confirms the output type. Source: https://openalex.org/W2297323959"
       ],
       "provisional": true,
+      "reviewHold": true,
+      "counted": false,
+      "display": false,
       "previousIds": [],
       "topicFamilies": [
         "prosocial behavior",
         "wellbeing",
         "age and aging"
       ],
-      "counted": false,
-      "display": false,
       "aipComparable": false,
       "aipStatus": "not-rankable"
     },
@@ -25033,10 +25083,10 @@
         "OpenAlex author matched to University of Groningen for Janssen, O."
       ],
       "provisional": true,
-      "previousIds": [],
       "publicationDate": "2011-04-07",
       "publicationDateSource": "https://api.crossref.org/works/10.1348%2F096317910x516372",
       "publicationDateType": "published-online",
+      "previousIds": [],
       "topicFamilies": [
         "motivation and goals",
         "learning and feedback"
@@ -25287,10 +25337,10 @@
         "OpenAlex author matched to University of Groningen for Vegt, G.S. van der"
       ],
       "provisional": true,
-      "previousIds": [],
       "publicationDate": "2011-05",
       "publicationDateSource": "https://api.crossref.org/works/10.1037%2Fa0021882",
       "publicationDateType": "published-online",
+      "previousIds": [],
       "topicFamilies": [
         "teams and groups"
       ],
@@ -25539,6 +25589,60 @@
         "occupational health",
         "wellbeing",
         "recovery and leisure"
+      ],
+      "counted": true,
+      "display": true,
+      "aipComparable": true,
+      "aipStatus": "matched"
+    },
+    {
+      "id": "doi:10.1037/a0019386",
+      "doi": "10.1037/a0019386",
+      "title": "Motivated information processing, social tuning, and group creativity.",
+      "year": 2010,
+      "yearSource": "crossref-other",
+      "journal": "Journal of Personality and Social Psychology",
+      "issns": [
+        "1939-1315",
+        "0022-3514"
+      ],
+      "sourceType": "journal-article",
+      "publicationKind": "Journal",
+      "rankableJournal": true,
+      "publisher": "American Psychological Association (APA)",
+      "url": "https://doi.org/10.1037/a0019386",
+      "authors": [
+        "Myriam N. Bechtoldt",
+        "Carsten K. W. De Dreu",
+        "Bernard A. Nijstad",
+        "Hoon-Seok Choi"
+      ],
+      "matchedPeople": [
+        "CDD",
+        "BN"
+      ],
+      "sourcePeople": [
+        "CDD",
+        "BN"
+      ],
+      "aip": 97.976,
+      "aipJournal": "JOURNAL OF PERSONALITY AND SOCIAL PSYCHOLOGY",
+      "aipCategory": "PSYCHOLOGY, SOCIAL",
+      "aipMatchMethod": "issn",
+      "subjects": [],
+      "source": "Crossref public metadata",
+      "evidence": [
+        "Crossref ORCID matched for Dreu, C. de",
+        "Crossref ORCID matched for Nijstad, B.A.",
+        "OpenAlex author matched to University of Groningen for Dreu, C. de",
+        "OpenAlex author matched to University of Groningen for Nijstad, B.A."
+      ],
+      "provisional": true,
+      "previousIds": [],
+      "topicFamilies": [
+        "teams and groups",
+        "creativity",
+        "decision making"
       ],
       "counted": true,
       "display": true,
@@ -26284,10 +26388,10 @@
         "OpenAlex author matched to University of Groningen for Vegt, G.S. van der"
       ],
       "provisional": true,
-      "previousIds": [],
       "publicationDate": "2009-09",
       "publicationDateSource": "https://api.crossref.org/works/10.1348%2F096317908x342909",
       "publicationDateType": "published-print",
+      "previousIds": [],
       "topicFamilies": [],
       "counted": true,
       "display": true,
@@ -27548,10 +27652,10 @@
         "OpenAlex author matched to University of Groningen for Vegt, G.S. van der"
       ],
       "provisional": true,
-      "previousIds": [],
       "publicationDate": "2007-09",
       "publicationDateSource": "https://api.crossref.org/works/10.1348%2F096317906x154469",
       "publicationDateType": "published-print",
+      "previousIds": [],
       "topicFamilies": [],
       "counted": true,
       "display": true,
@@ -27594,10 +27698,10 @@
         "OpenAlex author matched to University of Groningen for Janssen, O."
       ],
       "provisional": true,
-      "previousIds": [],
       "publicationDate": "2007-06",
       "publicationDateSource": "https://api.crossref.org/works/10.1348%2F096317906x103410",
       "publicationDateType": "published-print",
+      "previousIds": [],
       "topicFamilies": [
         "motivation and goals",
         "learning and feedback"
@@ -27799,10 +27903,10 @@
         "OpenAlex author matched to University of Groningen for Rink, F.A."
       ],
       "provisional": true,
-      "previousIds": [],
       "publicationDate": "2007-09",
       "publicationDateSource": "https://api.crossref.org/works/10.1348%2F014466606x154872",
       "publicationDateType": "published-print",
+      "previousIds": [],
       "topicFamilies": [
         "identity and belonging"
       ],
@@ -29706,13 +29810,13 @@
         "Public-source review: Identity hold: this 2003 Bedrijfskunde article is linked to Janka Stoker only through an OpenAlex author/affiliation match, with no DOI, publisher, Pure or ORCID evidence of her authorship. Bedrijfskunde is also absent from the 2020-2024 AIP workbook. Not counted until source evidence confirms the author. Source: https://openalex.org/W2498438054"
       ],
       "provisional": true,
-      "previousIds": [],
-      "topicFamilies": [],
+      "reviewHold": true,
       "counted": false,
       "display": false,
-      "aipComparable": true,
-      "aipStatus": "unresolved-aip-match",
-      "reviewHold": true
+      "previousIds": [],
+      "topicFamilies": [],
+      "aipComparable": false,
+      "aipStatus": "not-rankable"
     },
     {
       "id": "openalex:W2514815842",
@@ -30217,7 +30321,7 @@
       "url": "https://openalex.org/W2104276344",
       "authors": [
         "Janka Ireen Stoker",
-        "BEATRICE I. J. M. VAN DER HEIJDEN"
+        "Beatrice I. J. M. Van der Heijden"
       ],
       "matchedPeople": [
         "JS"
@@ -30338,16 +30442,16 @@
         "Public-source review: Identity hold: this 2000 gedrag en gezondheid article on burnout in physiotherapists is linked to Thom de Vries only through an OpenAlex author/affiliation match. No publisher, Pure or ORCID evidence identifies the HRM&OB researcher as its author, and earlier builds stored it as an uncounted non-journal record. Not counted under the strict author-identity rule. Source: https://openalex.org/W1797865479"
       ],
       "provisional": true,
+      "reviewHold": true,
+      "counted": false,
+      "display": false,
       "previousIds": [],
       "topicFamilies": [
         "stress and strain",
         "crisis and resilience"
       ],
-      "counted": false,
-      "display": false,
-      "aipComparable": true,
-      "aipStatus": "unresolved-aip-match",
-      "reviewHold": true
+      "aipComparable": false,
+      "aipStatus": "not-rankable"
     },
     {
       "id": "doi:10.1348/096317900167038",
@@ -31009,6 +31113,52 @@
       "display": true,
       "aipComparable": true,
       "aipStatus": "matched"
+    },
+    {
+      "id": "doi:10.7490/f1000research.1092681.1",
+      "doi": "10.7490/f1000research.1092681.1",
+      "title": "Commerce and an aging workforce: how business can help foster well-being in later life",
+      "year": 2012,
+      "yearSource": "openalex",
+      "journal": "F1000Research",
+      "issns": [
+        "2046-1402"
+      ],
+      "sourceType": "journal",
+      "publicationKind": "Conference poster / slides (not peer reviewed)",
+      "rankableJournal": false,
+      "publisher": "",
+      "url": "https://openalex.org/W2297323959",
+      "authors": [
+        "Jennifer Jordan"
+      ],
+      "matchedPeople": [
+        "JJ"
+      ],
+      "sourcePeople": [
+        "JJ"
+      ],
+      "aip": null,
+      "aipJournal": "",
+      "aipCategory": "",
+      "aipMatchMethod": "unmatched",
+      "subjects": [],
+      "source": "OpenAlex public metadata",
+      "evidence": [
+        "OpenAlex author matched to University of Groningen for Jordan, J.",
+        "Curated exclusion: F1000Posters slides are explicitly not peer reviewed."
+      ],
+      "provisional": true,
+      "previousIds": [],
+      "topicFamilies": [
+        "prosocial behavior",
+        "wellbeing",
+        "age and aging"
+      ],
+      "counted": false,
+      "display": false,
+      "aipComparable": false,
+      "aipStatus": "not-rankable"
     },
     {
       "id": "doi:10.1016/j.shaw.2021.12.936",
@@ -41961,58 +42111,6 @@
       "previousIds": [],
       "topicFamilies": [
         "negotiation and bargaining"
-      ],
-      "counted": true,
-      "display": true,
-      "aipComparable": true,
-      "aipStatus": "matched"
-    },
-    {
-      "id": "doi:10.1037/a0019386",
-      "doi": "10.1037/a0019386",
-      "title": "Motivated information processing, social tuning, and group creativity.",
-      "year": 2010,
-      "yearSource": "openalex",
-      "journal": "Journal of Personality and Social Psychology",
-      "issns": [
-        "0022-3514",
-        "1939-1315"
-      ],
-      "sourceType": "journal",
-      "publicationKind": "Journal",
-      "rankableJournal": true,
-      "publisher": "",
-      "url": "https://openalex.org/W2135754330",
-      "authors": [
-        "Myriam N. Bechtoldt",
-        "Carsten K. W. De Dreu",
-        "Bernard A. Nijstad",
-        "Hoon‐Seok Choi"
-      ],
-      "matchedPeople": [
-        "CDD",
-        "BN"
-      ],
-      "sourcePeople": [
-        "CDD",
-        "BN"
-      ],
-      "aip": 97.976,
-      "aipJournal": "JOURNAL OF PERSONALITY AND SOCIAL PSYCHOLOGY",
-      "aipCategory": "PSYCHOLOGY, SOCIAL",
-      "aipMatchMethod": "issn",
-      "subjects": [],
-      "source": "OpenAlex public metadata",
-      "evidence": [
-        "OpenAlex author matched to University of Groningen for Dreu, C. de",
-        "OpenAlex author matched to University of Groningen for Nijstad, B.A."
-      ],
-      "provisional": true,
-      "previousIds": [],
-      "topicFamilies": [
-        "teams and groups",
-        "creativity",
-        "decision making"
       ],
       "counted": true,
       "display": true,

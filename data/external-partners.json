@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generatedOn": "2026-11-26",
+    "generatedOn": "2026-12-03",
     "source": "OpenAlex authorship institutions for counted dashboard publications",
-    "eligiblePublications": 782,
-    "cacheHits": 780,
+    "eligiblePublications": 783,
+    "cacheHits": 781,
     "fetched": 2,
-    "coveredPublications": 778,
+    "coveredPublications": 779,
     "missingCacheRecords": 0,
     "offline": false,
-    "partnerCount": 850,
+    "partnerCount": 851,
     "heldInstitutionIds": [
       "https://openalex.org/I4210153428"
     ]
@@ -5622,7 +5622,7 @@
       "institution": "Australian National University",
       "country": "AU",
       "type": "education",
-      "publicationCount": 26,
+      "publicationCount": 27,
       "staffIds": [
         "JL",
         "MR"
@@ -5682,6 +5682,17 @@
           ],
           "authors": [
             "Lígia Carolina Oliveira-Silva"
+          ]
+        },
+        {
+          "id": "doi:10.1177/19485506261508534",
+          "year": 2026,
+          "title": "From Dad to Ally: How Men’s Contact With Daughters Shapes Their Support for Gender Equality",
+          "staffIds": [
+            "MR"
+          ],
+          "authors": [
+            "Gosia Mikołajczak"
           ]
         },
         {
@@ -19550,6 +19561,79 @@
       ]
     },
     {
+      "id": "gb:university of edinburgh",
+      "institution": "University of Edinburgh",
+      "country": "GB",
+      "type": "education",
+      "publicationCount": 5,
+      "staffIds": [
+        "BN",
+        "MR"
+      ],
+      "authors": [
+        "Alexandra N. Fisher",
+        "Alexandra Noelle Fisher",
+        "Kristina Potonik"
+      ],
+      "publications": [
+        {
+          "id": "doi:10.1177/19485506261508534",
+          "year": 2026,
+          "title": "From Dad to Ally: How Men’s Contact With Daughters Shapes Their Support for Gender Equality",
+          "staffIds": [
+            "MR"
+          ],
+          "authors": [
+            "Alexandra Noelle Fisher"
+          ]
+        },
+        {
+          "id": "doi:10.1177/10888683251350913",
+          "year": 2025,
+          "title": "Decolonizing Interventions for Workplace Gender Equity: An Intersectional and Latin American Lens",
+          "staffIds": [
+            "MR"
+          ],
+          "authors": [
+            "Alexandra N. Fisher"
+          ]
+        },
+        {
+          "id": "doi:10.1007/s12144-024-06989-0",
+          "year": 2025,
+          "title": "Gender inequality and cultural values in explaining gender differences in positive and negative emotions: A comparison of 24 countries during the COVID-19 pandemic",
+          "staffIds": [
+            "MR"
+          ],
+          "authors": [
+            "Alexandra N. Fisher"
+          ]
+        },
+        {
+          "id": "doi:10.1177/13684302241311544",
+          "year": 2025,
+          "title": "Intergroup contact in the context of gender. A critical review of the literature and opportunities for future research",
+          "staffIds": [
+            "MR"
+          ],
+          "authors": [
+            "Alexandra N. Fisher"
+          ]
+        },
+        {
+          "id": "doi:10.5093/jwop2022a19",
+          "year": 2022,
+          "title": "Tensions and Paradoxes in Creativity and Innovation",
+          "staffIds": [
+            "BN"
+          ],
+          "authors": [
+            "Kristina Potonik"
+          ]
+        }
+      ]
+    },
+    {
       "id": "fi:university of helsinki",
       "institution": "University of Helsinki",
       "country": "FI",
@@ -21474,67 +21558,6 @@
           ],
           "authors": [
             "Holly A. Schroth"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "gb:university of edinburgh",
-      "institution": "University of Edinburgh",
-      "country": "GB",
-      "type": "education",
-      "publicationCount": 4,
-      "staffIds": [
-        "BN",
-        "MR"
-      ],
-      "authors": [
-        "Alexandra N. Fisher",
-        "Kristina Potonik"
-      ],
-      "publications": [
-        {
-          "id": "doi:10.1177/10888683251350913",
-          "year": 2025,
-          "title": "Decolonizing Interventions for Workplace Gender Equity: An Intersectional and Latin American Lens",
-          "staffIds": [
-            "MR"
-          ],
-          "authors": [
-            "Alexandra N. Fisher"
-          ]
-        },
-        {
-          "id": "doi:10.1007/s12144-024-06989-0",
-          "year": 2025,
-          "title": "Gender inequality and cultural values in explaining gender differences in positive and negative emotions: A comparison of 24 countries during the COVID-19 pandemic",
-          "staffIds": [
-            "MR"
-          ],
-          "authors": [
-            "Alexandra N. Fisher"
-          ]
-        },
-        {
-          "id": "doi:10.1177/13684302241311544",
-          "year": 2025,
-          "title": "Intergroup contact in the context of gender. A critical review of the literature and opportunities for future research",
-          "staffIds": [
-            "MR"
-          ],
-          "authors": [
-            "Alexandra N. Fisher"
-          ]
-        },
-        {
-          "id": "doi:10.5093/jwop2022a19",
-          "year": 2022,
-          "title": "Tensions and Paradoxes in Creativity and Innovation",
-          "staffIds": [
-            "BN"
-          ],
-          "authors": [
-            "Kristina Potonik"
           ]
         }
       ]
@@ -27453,6 +27476,47 @@
           ],
           "authors": [
             "Mario Sainz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "il:reichman university",
+      "institution": "Reichman University",
+      "country": "IL",
+      "type": "education",
+      "publicationCount": 2,
+      "staffIds": [
+        "JL",
+        "MR"
+      ],
+      "authors": [
+        "Britt Hadar",
+        "Smadar Sivan",
+        "Tamar Saguy"
+      ],
+      "publications": [
+        {
+          "id": "doi:10.1177/19485506261508534",
+          "year": 2026,
+          "title": "From Dad to Ally: How Men’s Contact With Daughters Shapes Their Support for Gender Equality",
+          "staffIds": [
+            "MR"
+          ],
+          "authors": [
+            "Tamar Saguy"
+          ]
+        },
+        {
+          "id": "doi:10.1038/s41597-024-03865-1",
+          "year": 2024,
+          "title": "The International Climate Psychology Collaboration: Climate change-related data collected from 63 countries",
+          "staffIds": [
+            "JL"
+          ],
+          "authors": [
+            "Britt Hadar",
+            "Smadar Sivan"
           ]
         }
       ]
@@ -37268,6 +37332,32 @@
       ]
     },
     {
+      "id": "de:osnabr ck university",
+      "institution": "Osnabrück University",
+      "country": "DE",
+      "type": "education",
+      "publicationCount": 1,
+      "staffIds": [
+        "MR"
+      ],
+      "authors": [
+        "Julia C. Becker"
+      ],
+      "publications": [
+        {
+          "id": "doi:10.1177/19485506261508534",
+          "year": 2026,
+          "title": "From Dad to Ally: How Men’s Contact With Daughters Shapes Their Support for Gender Equality",
+          "staffIds": [
+            "MR"
+          ],
+          "authors": [
+            "Julia C. Becker"
+          ]
+        }
+      ]
+    },
+    {
       "id": "gb:oxford centre for diabetes endocrinology and metabolism",
       "institution": "Oxford Centre for Diabetes, Endocrinology and Metabolism",
       "country": "GB",
@@ -38029,34 +38119,6 @@
             "Marjaana Sianoja",
             "Kalevi Korpela",
             "Sabine A. E. Geurts"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "il:reichman university",
-      "institution": "Reichman University",
-      "country": "IL",
-      "type": "education",
-      "publicationCount": 1,
-      "staffIds": [
-        "JL"
-      ],
-      "authors": [
-        "Britt Hadar",
-        "Smadar Sivan"
-      ],
-      "publications": [
-        {
-          "id": "doi:10.1038/s41597-024-03865-1",
-          "year": 2024,
-          "title": "The International Climate Psychology Collaboration: Climate change-related data collected from 63 countries",
-          "staffIds": [
-            "JL"
-          ],
-          "authors": [
-            "Britt Hadar",
-            "Smadar Sivan"
           ]
         }
       ]

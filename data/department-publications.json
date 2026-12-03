@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedOn": "2026-11-26",
+    "generatedOn": "2026-12-03",
     "rostersCheckedOn": "2026-09-07",
     "people": 512,
     "pagesChecked": 515,
@@ -258,7 +258,7 @@
       "recordsWithoutRetainedPeople": 99
     },
     "comparisonAudit": {
-      "generatedOn": "2026-11-26",
+      "generatedOn": "2026-12-03",
       "fairComparisonEstablished": false,
       "reasons": [
         "Publication capture differs by department; many public profiles expose a short selection.",
@@ -269,7 +269,7 @@
       "aipSourceSha256": "fbf3696440ffc8cbf781f319d5dd67ac62ce0a49e38f98fe2d2931e81ff257f9",
       "aipMatchMethods": {
         "title": 639,
-        "issn": 2816,
+        "issn": 2820,
         "unmatched": 572,
         "title-alias": 3,
         "excluded-doi-mismatch": 2
@@ -1221,16 +1221,16 @@
       "yearBasisCounts": {
         "official-reference": 929,
         "publisher-issue": 2638,
-        "reviewed-official-record": 68,
+        "reviewed-official-record": 71,
         "publisher-first-publication": 290,
-        "stored-unverified": 104,
+        "stored-unverified": 105,
         "publisher-override": 1,
         "reviewed-original-issue": 2
       },
       "doiTitleChecks": {
         "no-doi": 820,
         "title-agreement": 2957,
-        "unavailable": 253,
+        "unavailable": 257,
         "excluded-mismatch": 2
       },
       "comparisonCohort": {
@@ -99908,7 +99908,7 @@
         "Daniel A. Diermeier",
         "Justin E. Heinze",
         "Malavika Srinivasan",
-        "David Tannenbaum",
+        "David Richard Tannenbaum",
         "Eliza Bivolaru",
         "Jason D. Dana",
         "Clintin P. Davis‐Stober",
@@ -122002,7 +122002,7 @@
       "title": "Motivated information processing, social tuning, and group creativity.",
       "year": 2010,
       "doi": "10.1037/a0019386",
-      "url": "https://openalex.org/W2135754330",
+      "url": "https://doi.org/10.1037/a0019386",
       "journal": "Journal of Personality and Social Psychology",
       "people": [
         "hrmob-ba-nijstad",
@@ -122013,7 +122013,7 @@
         "Myriam N. Bechtoldt",
         "Carsten K. W. De Dreu",
         "Bernard A. Nijstad",
-        "Hoon‐Seok Choi"
+        "Hoon-Seok Choi"
       ],
       "departments": [
         "HRM&OB"
@@ -136130,7 +136130,7 @@
       "aip": 66.415,
       "authors": [
         "Janka Ireen Stoker",
-        "BEATRICE I. J. M. VAN DER HEIJDEN"
+        "Beatrice I. J. M. Van der Heijden"
       ],
       "departments": [
         "HRM&OB"
@@ -158621,6 +158621,182 @@
       "aipJournal": "EUROPEAN JOURNAL OF SOCIAL PSYCHOLOGY",
       "aipMatchMethod": "issn",
       "officialProfilePeople": []
+    },
+    {
+      "id": "doi:10.1177/19485506261508534",
+      "title": "From Dad to Ally: How Men’s Contact With Daughters Shapes Their Support for Gender Equality",
+      "year": 2026,
+      "doi": "10.1177/19485506261508534",
+      "url": "https://doi.org/10.1177/19485506261508534",
+      "journal": "Social Psychological and Personality Science",
+      "people": [
+        "hrmob-mk-ryan"
+      ],
+      "aip": 95.422,
+      "authors": [
+        "Gosia Mikołajczak",
+        "Alexandra N. Fisher",
+        "Julia C. Becker",
+        "Tamar Saguy",
+        "Michelle K. Ryan"
+      ],
+      "departments": [
+        "HRM&OB"
+      ],
+      "doiTitleCheck": "unavailable",
+      "comparisonExclusionReason": "",
+      "countedInComparison": true,
+      "comparisonYear": 2026,
+      "comparisonYearBasis": "stored-unverified",
+      "comparisonYearSource": "https://doi.org/10.1177/19485506261508534",
+      "aipJournal": "Social Psychological and Personality Science",
+      "aipMatchMethod": "issn",
+      "officialProfilePeople": []
+    },
+    {
+      "title": "Greener Operations Amid a Complex Customer Base: The Role of Environmental Management Systems and Innovation",
+      "year": 2026,
+      "journal": "Journal of Supply Chain Management",
+      "authors": [
+        "Chengyong Xiao",
+        "Shuhan Wang",
+        "Di Fan"
+      ],
+      "url": "https://doi.org/10.1111/jscm.70016",
+      "issns": [
+        "1523-2409",
+        "1745-493X"
+      ],
+      "publicationKind": "Article",
+      "sourceType": "Publisher research article with Groningen FEB affiliation; FEB Research News listing",
+      "publicationDate": "2026-04",
+      "publicationDatePrecision": "month",
+      "yearSource": "publisher-issue",
+      "id": "doi:10.1111/jscm.70016",
+      "doi": "10.1111/jscm.70016",
+      "people": [
+        "ops-c-xiao"
+      ],
+      "aip": 94.932,
+      "curatedSourceEvidence": [
+        "https://api.crossref.org/works/10.1111%2Fjscm.70016",
+        "https://doi.org/10.1111/jscm.70016",
+        "source/research-news/2026-11-30/Research News, 30 November 2026.eml"
+      ],
+      "curatedSourceCheckedOn": "2026-12-03",
+      "departments": [
+        "Operations"
+      ],
+      "curatedSourcePeople": [
+        "ops-c-xiao"
+      ],
+      "officialProfilePeople": [
+        "ops-c-xiao"
+      ],
+      "doiTitleCheck": "unavailable",
+      "comparisonExclusionReason": "",
+      "countedInComparison": true,
+      "comparisonYear": 2026,
+      "comparisonYearBasis": "reviewed-official-record",
+      "comparisonYearSource": "https://api.crossref.org/works/10.1111%2Fjscm.70016",
+      "aipJournal": "Journal of Supply Chain Management",
+      "aipMatchMethod": "issn"
+    },
+    {
+      "title": "Navigating trade policy shocks: How firms reallocate exports in third markets",
+      "year": 2026,
+      "journal": "Economic Inquiry",
+      "authors": [
+        "Ning Meng",
+        "Feicheng Wang"
+      ],
+      "url": "https://doi.org/10.1111/ecin.70100",
+      "issns": [
+        "0095-2583",
+        "1465-7295"
+      ],
+      "publicationKind": "Article",
+      "sourceType": "Publisher research article with exact ORCID and Groningen FEB affiliation; FEB Research News listing",
+      "publicationDate": "2026-11-29",
+      "publicationDatePrecision": "day",
+      "yearSource": "publisher-online",
+      "id": "doi:10.1111/ecin.70100",
+      "doi": "10.1111/ecin.70100",
+      "people": [
+        "gem-f-wang"
+      ],
+      "aip": 81.343,
+      "curatedSourceEvidence": [
+        "https://api.crossref.org/works/10.1111%2Fecin.70100",
+        "https://doi.org/10.1111/ecin.70100",
+        "source/research-news/2026-11-30/Research News, 30 November 2026.eml"
+      ],
+      "curatedSourceCheckedOn": "2026-12-03",
+      "departments": [
+        "GEM"
+      ],
+      "curatedSourcePeople": [
+        "gem-f-wang"
+      ],
+      "officialProfilePeople": [
+        "gem-f-wang"
+      ],
+      "doiTitleCheck": "unavailable",
+      "comparisonExclusionReason": "",
+      "countedInComparison": true,
+      "comparisonYear": 2026,
+      "comparisonYearBasis": "reviewed-official-record",
+      "comparisonYearSource": "https://api.crossref.org/works/10.1111%2Fecin.70100",
+      "aipJournal": "ECONOMIC INQUIRY",
+      "aipMatchMethod": "issn"
+    },
+    {
+      "title": "‘It’s very un-Dutch’: cultural misrecognition and hiring disparities among second-generation migrants in the Netherlands",
+      "year": 2026,
+      "journal": "Journal of Ethnic and Migration Studies",
+      "authors": [
+        "Ao Yin",
+        "Julia Martínez-Ariño"
+      ],
+      "url": "https://doi.org/10.1080/1369183X.2026.2768100",
+      "issns": [
+        "1369-183X",
+        "1469-9451"
+      ],
+      "publicationKind": "Article",
+      "sourceType": "Publisher research article with exact ORCID and Groningen affiliation; FEB Research News listing",
+      "publicationDate": "2026-11-27",
+      "publicationDatePrecision": "day",
+      "yearSource": "publisher-online",
+      "id": "doi:10.1080/1369183x.2026.2768100",
+      "doi": "10.1080/1369183x.2026.2768100",
+      "people": [
+        "eef-a-yin"
+      ],
+      "aip": 91.108,
+      "curatedSourceEvidence": [
+        "https://api.crossref.org/works/10.1080%2F1369183X.2026.2768100",
+        "https://doi.org/10.1080/1369183X.2026.2768100",
+        "source/research-news/2026-11-30/Research News, 30 November 2026.eml"
+      ],
+      "curatedSourceCheckedOn": "2026-12-03",
+      "departments": [
+        "EEF"
+      ],
+      "curatedSourcePeople": [
+        "eef-a-yin"
+      ],
+      "officialProfilePeople": [
+        "eef-a-yin"
+      ],
+      "doiTitleCheck": "unavailable",
+      "comparisonExclusionReason": "",
+      "countedInComparison": true,
+      "comparisonYear": 2026,
+      "comparisonYearBasis": "reviewed-official-record",
+      "comparisonYearSource": "https://api.crossref.org/works/10.1080%2F1369183X.2026.2768100",
+      "aipJournal": "JOURNAL OF ETHNIC AND MIGRATION STUDIES",
+      "aipMatchMethod": "issn"
     }
   ]
 }

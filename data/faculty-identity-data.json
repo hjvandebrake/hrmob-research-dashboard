@@ -10,9 +10,9 @@
       "Accounting": 71,
       "EEF": 138
     },
-    "generatedOn": "2026-11-26",
+    "generatedOn": "2026-12-03",
     "people": 528,
-    "publicationsChecked": 4319,
+    "publicationsChecked": 4321,
     "ambiguousNames": 0,
     "benchmarkLinksNotCorroborated": 588,
     "additionalBenchmarkLinks": 38,
@@ -83204,6 +83204,23 @@
       ]
     },
     {
+      "id": "doi:10.1177/19485506261508534",
+      "doi": "10.1177/19485506261508534",
+      "publicationIds": [
+        "doi:10.1177/19485506261508534"
+      ],
+      "people": [
+        "hrmob-mk-ryan"
+      ],
+      "matches": [
+        {
+          "personId": "hrmob-mk-ryan",
+          "author": "Michelle K. Ryan",
+          "method": "unique compatible author name"
+        }
+      ]
+    },
+    {
       "id": "doi:10.1177/10464964251387353",
       "doi": "10.1177/10464964251387353",
       "publicationIds": [
@@ -85844,10 +85861,10 @@
       ]
     },
     {
-      "id": "doi:10.7490/f1000research.1092681.1",
-      "doi": "10.7490/f1000research.1092681.1",
+      "id": "openalex:W2297323959",
+      "doi": "",
       "publicationIds": [
-        "doi:10.7490/f1000research.1092681.1"
+        "openalex:W2297323959"
       ],
       "people": [
         "hrmob-j-jordan"
@@ -87185,6 +87202,23 @@
         {
           "personId": "hrmob-o-janssen",
           "author": "Onne Janssen",
+          "method": "unique compatible author name"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.7490/f1000research.1092681.1",
+      "doi": "10.7490/f1000research.1092681.1",
+      "publicationIds": [
+        "doi:10.7490/f1000research.1092681.1"
+      ],
+      "people": [
+        "hrmob-j-jordan"
+      ],
+      "matches": [
+        {
+          "personId": "hrmob-j-jordan",
+          "author": "Jennifer Jordan",
           "method": "unique compatible author name"
         }
       ]
@@ -98541,6 +98575,87 @@
         "https://www.demography.ox.ac.uk/news/can-children-shape-their-parents-lives-new-study-reveals-influence-may-flow-both-ways"
       ],
       "curatedSourceCheckedOn": "2026-11-12"
+    },
+    {
+      "id": "doi:10.1111/jscm.70016",
+      "doi": "10.1111/jscm.70016",
+      "publicationIds": [
+        "doi:10.1111/jscm.70016"
+      ],
+      "people": [
+        "ops-c-xiao"
+      ],
+      "matches": [
+        {
+          "personId": "ops-c-xiao",
+          "method": "exact work on official institutional publication record",
+          "sources": [
+            "https://api.crossref.org/works/10.1111%2Fjscm.70016",
+            "https://doi.org/10.1111/jscm.70016",
+            "source/research-news/2026-11-30/Research News, 30 November 2026.eml"
+          ]
+        }
+      ],
+      "curatedSourceEvidence": [
+        "https://api.crossref.org/works/10.1111%2Fjscm.70016",
+        "https://doi.org/10.1111/jscm.70016",
+        "source/research-news/2026-11-30/Research News, 30 November 2026.eml"
+      ],
+      "curatedSourceCheckedOn": "2026-12-03"
+    },
+    {
+      "id": "doi:10.1111/ecin.70100",
+      "doi": "10.1111/ecin.70100",
+      "publicationIds": [
+        "doi:10.1111/ecin.70100"
+      ],
+      "people": [
+        "gem-f-wang"
+      ],
+      "matches": [
+        {
+          "personId": "gem-f-wang",
+          "method": "exact work on official institutional publication record",
+          "sources": [
+            "https://api.crossref.org/works/10.1111%2Fecin.70100",
+            "https://doi.org/10.1111/ecin.70100",
+            "source/research-news/2026-11-30/Research News, 30 November 2026.eml"
+          ]
+        }
+      ],
+      "curatedSourceEvidence": [
+        "https://api.crossref.org/works/10.1111%2Fecin.70100",
+        "https://doi.org/10.1111/ecin.70100",
+        "source/research-news/2026-11-30/Research News, 30 November 2026.eml"
+      ],
+      "curatedSourceCheckedOn": "2026-12-03"
+    },
+    {
+      "id": "doi:10.1080/1369183x.2026.2768100",
+      "doi": "10.1080/1369183x.2026.2768100",
+      "publicationIds": [
+        "doi:10.1080/1369183x.2026.2768100"
+      ],
+      "people": [
+        "eef-a-yin"
+      ],
+      "matches": [
+        {
+          "personId": "eef-a-yin",
+          "method": "exact work on official institutional publication record",
+          "sources": [
+            "https://api.crossref.org/works/10.1080%2F1369183X.2026.2768100",
+            "https://doi.org/10.1080/1369183X.2026.2768100",
+            "source/research-news/2026-11-30/Research News, 30 November 2026.eml"
+          ]
+        }
+      ],
+      "curatedSourceEvidence": [
+        "https://api.crossref.org/works/10.1080%2F1369183X.2026.2768100",
+        "https://doi.org/10.1080/1369183X.2026.2768100",
+        "source/research-news/2026-11-30/Research News, 30 November 2026.eml"
+      ],
+      "curatedSourceCheckedOn": "2026-12-03"
     }
   ]
 }
