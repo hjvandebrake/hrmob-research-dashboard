@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedOn": "2026-12-03",
+    "generatedOn": "2026-12-10",
     "source": "OpenAlex authorship institutions for counted dashboard publications",
-    "eligiblePublications": 783,
-    "cacheHits": 781,
+    "eligiblePublications": 785,
+    "cacheHits": 783,
     "fetched": 2,
-    "coveredPublications": 779,
+    "coveredPublications": 781,
     "missingCacheRecords": 0,
     "offline": false,
     "partnerCount": 851,
@@ -4828,6 +4828,421 @@
       ]
     },
     {
+      "id": "ch:university of zurich",
+      "institution": "University of Zurich",
+      "country": "CH",
+      "type": "education",
+      "publicationCount": 32,
+      "staffIds": [
+        "BN",
+        "CDD",
+        "FR",
+        "JDB",
+        "JL",
+        "JS",
+        "LM"
+      ],
+      "authors": [
+        "Andreas Glenz",
+        "Anja Isabel Morstatt",
+        "Ernst Fehr",
+        "Georg F. Bauer",
+        "Georg Friedrich Bauer",
+        "Heinrich H. Nax",
+        "Johannes Ullrich",
+        "Justin R. Chumbley",
+        "Jörg Gross",
+        "Kang Leng Ho",
+        "Lauren Howe",
+        "Lisa Wagner",
+        "Martin Tušl",
+        "Nicolas Bastardoz",
+        "Philipp Kerksieck",
+        "Rebecca Brauchli",
+        "Roberto A. Weber",
+        "Zachary Joseph Roman"
+      ],
+      "publications": [
+        {
+          "id": "doi:10.1038/s41586-025-10078-y",
+          "year": 2026,
+          "title": "Investigating the replicability of the social and behavioural sciences",
+          "staffIds": [
+            "LM"
+          ],
+          "authors": [
+            "Heinrich H. Nax"
+          ]
+        },
+        {
+          "id": "doi:10.5964/rpio.20799",
+          "year": 2026,
+          "title": "Linking anticipation of workday characteristics and positive affect in the morning to daily dynamics of needs-based crafting at work",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Anja Isabel Morstatt",
+            "Georg Friedrich Bauer",
+            "Philipp Kerksieck"
+          ]
+        },
+        {
+          "id": "doi:10.1007/s12144-026-10217-2",
+          "year": 2026,
+          "title": "Mental well-being during the COVID-19 pandemic and its antecedents of crafting, work and home demands and resources: longitudinal profile analyses in Germany, Switzerland and Austria",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Kang Leng Ho"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.jesp.2026.104939",
+          "year": 2026,
+          "title": "Strategically prosocial: Using acts of kindness to secure more valuable interaction partners",
+          "staffIds": [
+            "CDD"
+          ],
+          "authors": [
+            "Jörg Gross"
+          ]
+        },
+        {
+          "id": "doi:10.1007/s41542-025-00222-5",
+          "year": 2025,
+          "title": "Crafting for Health: A Longitudinal Study of Job and Off-Job Crafting Changes during the COVID-19 Pandemic",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Anja Isabel Morstatt",
+            "Georg F. Bauer",
+            "Zachary Joseph Roman",
+            "Martin Tušl",
+            "Philipp Kerksieck"
+          ]
+        },
+        {
+          "id": "doi:10.1186/s12889-024-18646-z",
+          "year": 2024,
+          "title": "A new perspective on balancing life domains: work–nonwork balance crafting",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Philipp Kerksieck",
+            "Georg F. Bauer"
+          ]
+        },
+        {
+          "id": "doi:10.1038/s41598-024-67080-z",
+          "year": 2024,
+          "title": "Cooperation and social organization depend on weighing private and public reputations",
+          "staffIds": [
+            "CDD"
+          ],
+          "authors": [
+            "Jörg Gross"
+          ]
+        },
+        {
+          "id": "doi:10.1177/17456916231179156",
+          "year": 2024,
+          "title": "Group Formation and the Evolution of Human Social Organization",
+          "staffIds": [
+            "CDD"
+          ],
+          "authors": [
+            "Jörg Gross"
+          ]
+        },
+        {
+          "id": "doi:10.1073/pnas.2409894121",
+          "year": 2024,
+          "title": "Indirect reciprocity can foster large-scale cooperation",
+          "staffIds": [
+            "CDD"
+          ],
+          "authors": [
+            "Jörg Gross"
+          ]
+        },
+        {
+          "id": "doi:10.1111/joop.12506",
+          "year": 2024,
+          "title": "Job and off‐job crafting profiles: Time‐lagged relationships with job, home and personal resources and well‐being outcomes",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Kang Leng Ho",
+            "Philipp Kerksieck",
+            "Anja Isabel Morstatt",
+            "Georg F. Bauer"
+          ]
+        },
+        {
+          "id": "doi:10.1037/ocp0000372",
+          "year": 2024,
+          "title": "Needs-based job crafting: Validation of a new scale based on psychological needs.",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Martin Tušl",
+            "Georg F. Bauer"
+          ]
+        },
+        {
+          "id": "doi:10.1037/pspa0000378",
+          "year": 2024,
+          "title": "On being unpredictable and winning.",
+          "staffIds": [
+            "CDD"
+          ],
+          "authors": [
+            "Jörg Gross"
+          ]
+        },
+        {
+          "id": "doi:10.1038/s41467-024-53409-9",
+          "year": 2024,
+          "title": "Prosocial preferences can escalate intergroup conflicts by countering selfish motivations to leave",
+          "staffIds": [
+            "CDD"
+          ],
+          "authors": [
+            "Jörg Gross"
+          ]
+        },
+        {
+          "id": "doi:10.1038/s41597-024-03865-1",
+          "year": 2024,
+          "title": "The International Climate Psychology Collaboration: Climate change-related data collected from 63 countries",
+          "staffIds": [
+            "JL"
+          ],
+          "authors": [
+            "Lauren Howe"
+          ]
+        },
+        {
+          "id": "doi:10.1126/sciadv.adm7968",
+          "year": 2024,
+          "title": "The nasty neighbor effect in humans",
+          "staffIds": [
+            "CDD"
+          ],
+          "authors": [
+            "Jörg Gross"
+          ]
+        },
+        {
+          "id": "doi:10.1038/s41598-023-33167-2",
+          "year": 2023,
+          "title": "Discriminatory punishment undermines the enforcement of group cooperation",
+          "staffIds": [
+            "CDD"
+          ],
+          "authors": [
+            "Jörg Gross"
+          ]
+        },
+        {
+          "id": "doi:10.1073/pnas.2218443120",
+          "year": 2023,
+          "title": "Learning rules of engagement for social exchange within and between groups",
+          "staffIds": [
+            "CDD"
+          ],
+          "authors": [
+            "Jörg Gross"
+          ]
+        },
+        {
+          "id": "doi:10.1038/s41467-023-42128-2",
+          "year": 2023,
+          "title": "Partner choice and cooperation in social dilemmas can increase resource inequality",
+          "staffIds": [
+            "CDD"
+          ],
+          "authors": [
+            "Jörg Gross"
+          ]
+        },
+        {
+          "id": "doi:10.1126/sciadv.add8289",
+          "year": 2023,
+          "title": "The evolution of universal cooperation",
+          "staffIds": [
+            "CDD"
+          ],
+          "authors": [
+            "Jörg Gross"
+          ]
+        },
+        {
+          "id": "doi:10.1093/pnasnexus/pgac267",
+          "year": 2022,
+          "title": "Conflict misperceptions between citizens and foreigners across the globe",
+          "staffIds": [
+            "CDD"
+          ],
+          "authors": [
+            "Jörg Gross"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.shaw.2021.12.936",
+          "year": 2022,
+          "title": "Crafting work and leisure for recovery and optimal functioning across life domains",
+          "staffIds": [
+            "FR",
+            "JDB"
+          ],
+          "authors": [
+            "Georg F. Bauer"
+          ]
+        },
+        {
+          "id": "doi:10.3389/fpsyg.2022.892120",
+          "year": 2022,
+          "title": "Crafting work-nonwork balance involving life domain boundaries: Development and validation of a novel scale across five countries",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Philipp Kerksieck",
+            "Rebecca Brauchli",
+            "Georg F. Bauer"
+          ]
+        },
+        {
+          "id": "doi:10.3389/fpsyg.2022.959296",
+          "year": 2022,
+          "title": "Needs-based off-job crafting across different life domains and contexts: Testing a novel conceptual and measurement approach",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Rebecca Brauchli",
+            "Georg F. Bauer",
+            "Philipp Kerksieck"
+          ]
+        },
+        {
+          "id": "doi:10.1093/heapro/daac159",
+          "year": 2022,
+          "title": "Sense of coherence, off-job crafting, and mental well-being: A path of positive health development",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Martin Tušl",
+            "Georg F. Bauer"
+          ]
+        },
+        {
+          "id": "doi:10.3390/ijerph19042146",
+          "year": 2022,
+          "title": "The Role of Off-Job Crafting in Burnout Prevention during COVID-19 Crisis: A Longitudinal Study",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Philipp Kerksieck",
+            "Martin Tušl",
+            "Rebecca Brauchli",
+            "Georg F. Bauer"
+          ]
+        },
+        {
+          "id": "doi:10.3389/fpsyg.2021.682479",
+          "year": 2021,
+          "title": "The Forgotten Ones: Crafting for Meaning and for Affiliation in the Context of Finnish and Japanese Employees' Off-Job Lives",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Philipp Kerksieck"
+          ]
+        },
+        {
+          "id": "doi:10.1038/s41562-021-01092-x",
+          "year": 2021,
+          "title": "The general fault in our fault lines",
+          "staffIds": [
+            "JL"
+          ],
+          "authors": [
+            "Lisa Wagner"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.leaqua.2020.101410",
+          "year": 2020,
+          "title": "Economic perspectives on leadership: Concepts, causality, and context in leadership research",
+          "staffIds": [
+            "JS"
+          ],
+          "authors": [
+            "Roberto A. Weber"
+          ]
+        },
+        {
+          "id": "doi:10.1073/pnas.1820133116",
+          "year": 2019,
+          "title": "On the psychology and economics of antisocial personality",
+          "staffIds": [
+            "CDD"
+          ],
+          "authors": [
+            "Justin R. Chumbley",
+            "Ernst Fehr"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.leaqua.2019.01.001",
+          "year": 2019,
+          "title": "The Leadership Quarterly: State of the journal",
+          "staffIds": [
+            "JS"
+          ],
+          "authors": [
+            "Nicolas Bastardoz",
+            "Roberto A. Weber"
+          ]
+        },
+        {
+          "id": "doi:10.1177/2515245917747646",
+          "year": 2018,
+          "title": "Many Analysts, One Data Set: Making Transparent How Variations in Analytic Choices Affect Results",
+          "staffIds": [
+            "BN",
+            "FR",
+            "LM"
+          ],
+          "authors": [
+            "Andreas Glenz",
+            "Johannes Ullrich"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.leaqua.2016.11.004",
+          "year": 2016,
+          "title": "Economics and Leadership",
+          "staffIds": [
+            "JS"
+          ],
+          "authors": [
+            "Roberto A. Weber"
+          ]
+        }
+      ]
+    },
+    {
       "id": "au:university of queensland",
       "institution": "The University of Queensland",
       "country": "AU",
@@ -5212,407 +5627,6 @@
           ],
           "authors": [
             "Aarti Iyer"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ch:university of zurich",
-      "institution": "University of Zurich",
-      "country": "CH",
-      "type": "education",
-      "publicationCount": 31,
-      "staffIds": [
-        "BN",
-        "CDD",
-        "FR",
-        "JDB",
-        "JL",
-        "JS",
-        "LM"
-      ],
-      "authors": [
-        "Andreas Glenz",
-        "Anja Isabel Morstatt",
-        "Ernst Fehr",
-        "Georg F. Bauer",
-        "Heinrich H. Nax",
-        "Johannes Ullrich",
-        "Justin R. Chumbley",
-        "Jörg Gross",
-        "Kang Leng Ho",
-        "Lauren Howe",
-        "Lisa Wagner",
-        "Martin Tušl",
-        "Nicolas Bastardoz",
-        "Philipp Kerksieck",
-        "Rebecca Brauchli",
-        "Roberto A. Weber",
-        "Zachary Joseph Roman"
-      ],
-      "publications": [
-        {
-          "id": "doi:10.1038/s41586-025-10078-y",
-          "year": 2026,
-          "title": "Investigating the replicability of the social and behavioural sciences",
-          "staffIds": [
-            "LM"
-          ],
-          "authors": [
-            "Heinrich H. Nax"
-          ]
-        },
-        {
-          "id": "doi:10.1007/s12144-026-10217-2",
-          "year": 2026,
-          "title": "Mental well-being during the COVID-19 pandemic and its antecedents of crafting, work and home demands and resources: longitudinal profile analyses in Germany, Switzerland and Austria",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Kang Leng Ho"
-          ]
-        },
-        {
-          "id": "doi:10.1016/j.jesp.2026.104939",
-          "year": 2026,
-          "title": "Strategically prosocial: Using acts of kindness to secure more valuable interaction partners",
-          "staffIds": [
-            "CDD"
-          ],
-          "authors": [
-            "Jörg Gross"
-          ]
-        },
-        {
-          "id": "doi:10.1007/s41542-025-00222-5",
-          "year": 2025,
-          "title": "Crafting for Health: A Longitudinal Study of Job and Off-Job Crafting Changes during the COVID-19 Pandemic",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Anja Isabel Morstatt",
-            "Georg F. Bauer",
-            "Zachary Joseph Roman",
-            "Martin Tušl",
-            "Philipp Kerksieck"
-          ]
-        },
-        {
-          "id": "doi:10.1186/s12889-024-18646-z",
-          "year": 2024,
-          "title": "A new perspective on balancing life domains: work–nonwork balance crafting",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Philipp Kerksieck",
-            "Georg F. Bauer"
-          ]
-        },
-        {
-          "id": "doi:10.1038/s41598-024-67080-z",
-          "year": 2024,
-          "title": "Cooperation and social organization depend on weighing private and public reputations",
-          "staffIds": [
-            "CDD"
-          ],
-          "authors": [
-            "Jörg Gross"
-          ]
-        },
-        {
-          "id": "doi:10.1177/17456916231179156",
-          "year": 2024,
-          "title": "Group Formation and the Evolution of Human Social Organization",
-          "staffIds": [
-            "CDD"
-          ],
-          "authors": [
-            "Jörg Gross"
-          ]
-        },
-        {
-          "id": "doi:10.1073/pnas.2409894121",
-          "year": 2024,
-          "title": "Indirect reciprocity can foster large-scale cooperation",
-          "staffIds": [
-            "CDD"
-          ],
-          "authors": [
-            "Jörg Gross"
-          ]
-        },
-        {
-          "id": "doi:10.1111/joop.12506",
-          "year": 2024,
-          "title": "Job and off‐job crafting profiles: Time‐lagged relationships with job, home and personal resources and well‐being outcomes",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Kang Leng Ho",
-            "Philipp Kerksieck",
-            "Anja Isabel Morstatt",
-            "Georg F. Bauer"
-          ]
-        },
-        {
-          "id": "doi:10.1037/ocp0000372",
-          "year": 2024,
-          "title": "Needs-based job crafting: Validation of a new scale based on psychological needs.",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Martin Tušl",
-            "Georg F. Bauer"
-          ]
-        },
-        {
-          "id": "doi:10.1037/pspa0000378",
-          "year": 2024,
-          "title": "On being unpredictable and winning.",
-          "staffIds": [
-            "CDD"
-          ],
-          "authors": [
-            "Jörg Gross"
-          ]
-        },
-        {
-          "id": "doi:10.1038/s41467-024-53409-9",
-          "year": 2024,
-          "title": "Prosocial preferences can escalate intergroup conflicts by countering selfish motivations to leave",
-          "staffIds": [
-            "CDD"
-          ],
-          "authors": [
-            "Jörg Gross"
-          ]
-        },
-        {
-          "id": "doi:10.1038/s41597-024-03865-1",
-          "year": 2024,
-          "title": "The International Climate Psychology Collaboration: Climate change-related data collected from 63 countries",
-          "staffIds": [
-            "JL"
-          ],
-          "authors": [
-            "Lauren Howe"
-          ]
-        },
-        {
-          "id": "doi:10.1126/sciadv.adm7968",
-          "year": 2024,
-          "title": "The nasty neighbor effect in humans",
-          "staffIds": [
-            "CDD"
-          ],
-          "authors": [
-            "Jörg Gross"
-          ]
-        },
-        {
-          "id": "doi:10.1038/s41598-023-33167-2",
-          "year": 2023,
-          "title": "Discriminatory punishment undermines the enforcement of group cooperation",
-          "staffIds": [
-            "CDD"
-          ],
-          "authors": [
-            "Jörg Gross"
-          ]
-        },
-        {
-          "id": "doi:10.1073/pnas.2218443120",
-          "year": 2023,
-          "title": "Learning rules of engagement for social exchange within and between groups",
-          "staffIds": [
-            "CDD"
-          ],
-          "authors": [
-            "Jörg Gross"
-          ]
-        },
-        {
-          "id": "doi:10.1038/s41467-023-42128-2",
-          "year": 2023,
-          "title": "Partner choice and cooperation in social dilemmas can increase resource inequality",
-          "staffIds": [
-            "CDD"
-          ],
-          "authors": [
-            "Jörg Gross"
-          ]
-        },
-        {
-          "id": "doi:10.1126/sciadv.add8289",
-          "year": 2023,
-          "title": "The evolution of universal cooperation",
-          "staffIds": [
-            "CDD"
-          ],
-          "authors": [
-            "Jörg Gross"
-          ]
-        },
-        {
-          "id": "doi:10.1093/pnasnexus/pgac267",
-          "year": 2022,
-          "title": "Conflict misperceptions between citizens and foreigners across the globe",
-          "staffIds": [
-            "CDD"
-          ],
-          "authors": [
-            "Jörg Gross"
-          ]
-        },
-        {
-          "id": "doi:10.1016/j.shaw.2021.12.936",
-          "year": 2022,
-          "title": "Crafting work and leisure for recovery and optimal functioning across life domains",
-          "staffIds": [
-            "FR",
-            "JDB"
-          ],
-          "authors": [
-            "Georg F. Bauer"
-          ]
-        },
-        {
-          "id": "doi:10.3389/fpsyg.2022.892120",
-          "year": 2022,
-          "title": "Crafting work-nonwork balance involving life domain boundaries: Development and validation of a novel scale across five countries",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Philipp Kerksieck",
-            "Rebecca Brauchli",
-            "Georg F. Bauer"
-          ]
-        },
-        {
-          "id": "doi:10.3389/fpsyg.2022.959296",
-          "year": 2022,
-          "title": "Needs-based off-job crafting across different life domains and contexts: Testing a novel conceptual and measurement approach",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Rebecca Brauchli",
-            "Georg F. Bauer",
-            "Philipp Kerksieck"
-          ]
-        },
-        {
-          "id": "doi:10.1093/heapro/daac159",
-          "year": 2022,
-          "title": "Sense of coherence, off-job crafting, and mental well-being: A path of positive health development",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Martin Tušl",
-            "Georg F. Bauer"
-          ]
-        },
-        {
-          "id": "doi:10.3390/ijerph19042146",
-          "year": 2022,
-          "title": "The Role of Off-Job Crafting in Burnout Prevention during COVID-19 Crisis: A Longitudinal Study",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Philipp Kerksieck",
-            "Martin Tušl",
-            "Rebecca Brauchli",
-            "Georg F. Bauer"
-          ]
-        },
-        {
-          "id": "doi:10.3389/fpsyg.2021.682479",
-          "year": 2021,
-          "title": "The Forgotten Ones: Crafting for Meaning and for Affiliation in the Context of Finnish and Japanese Employees' Off-Job Lives",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Philipp Kerksieck"
-          ]
-        },
-        {
-          "id": "doi:10.1038/s41562-021-01092-x",
-          "year": 2021,
-          "title": "The general fault in our fault lines",
-          "staffIds": [
-            "JL"
-          ],
-          "authors": [
-            "Lisa Wagner"
-          ]
-        },
-        {
-          "id": "doi:10.1016/j.leaqua.2020.101410",
-          "year": 2020,
-          "title": "Economic perspectives on leadership: Concepts, causality, and context in leadership research",
-          "staffIds": [
-            "JS"
-          ],
-          "authors": [
-            "Roberto A. Weber"
-          ]
-        },
-        {
-          "id": "doi:10.1073/pnas.1820133116",
-          "year": 2019,
-          "title": "On the psychology and economics of antisocial personality",
-          "staffIds": [
-            "CDD"
-          ],
-          "authors": [
-            "Justin R. Chumbley",
-            "Ernst Fehr"
-          ]
-        },
-        {
-          "id": "doi:10.1016/j.leaqua.2019.01.001",
-          "year": 2019,
-          "title": "The Leadership Quarterly: State of the journal",
-          "staffIds": [
-            "JS"
-          ],
-          "authors": [
-            "Nicolas Bastardoz",
-            "Roberto A. Weber"
-          ]
-        },
-        {
-          "id": "doi:10.1177/2515245917747646",
-          "year": 2018,
-          "title": "Many Analysts, One Data Set: Making Transparent How Variations in Analytic Choices Affect Results",
-          "staffIds": [
-            "BN",
-            "FR",
-            "LM"
-          ],
-          "authors": [
-            "Andreas Glenz",
-            "Johannes Ullrich"
-          ]
-        },
-        {
-          "id": "doi:10.1016/j.leaqua.2016.11.004",
-          "year": 2016,
-          "title": "Economics and Leadership",
-          "staffIds": [
-            "JS"
-          ],
-          "authors": [
-            "Roberto A. Weber"
           ]
         }
       ]
@@ -8741,6 +8755,165 @@
       ]
     },
     {
+      "id": "de:hochschule bonn rhein sieg",
+      "institution": "Hochschule Bonn-Rhein-Sieg",
+      "country": "DE",
+      "type": "education",
+      "publicationCount": 12,
+      "staffIds": [
+        "FR",
+        "JDB",
+        "MA"
+      ],
+      "authors": [
+        "Anniina Virtanen",
+        "Christine Julia Syrek",
+        "Christine Syrek",
+        "Dirk Lehr",
+        "Jo Annika Reins",
+        "Ulla Kinnunen"
+      ],
+      "publications": [
+        {
+          "id": "doi:10.3389/fdgth.2026.1698339",
+          "year": 2026,
+          "title": "Effectiveness of the mobile application Holidaily in reducing work-related rumination when returning to work after vacation: a randomized controlled trial",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Christine Syrek"
+          ]
+        },
+        {
+          "id": "doi:10.1111/joop.70175",
+          "year": 2026,
+          "title": "When challenges collide: How the co‐occurrence of time pressure and competitive climate yields differential effects across timescales",
+          "staffIds": [
+            "MA"
+          ],
+          "authors": [
+            "Christine Julia Syrek"
+          ]
+        },
+        {
+          "id": "doi:10.1002/ijop.12761",
+          "year": 2022,
+          "title": "Being an accountant, cook, entertainer and teacher—all at the same time: Changes in employees' work and work‐related well‐being during the coronavirus (COVID ‐19) pandemic",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Christine Syrek"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.shaw.2021.12.936",
+          "year": 2022,
+          "title": "Crafting work and leisure for recovery and optimal functioning across life domains",
+          "staffIds": [
+            "FR",
+            "JDB"
+          ],
+          "authors": [
+            "Christine Syrek"
+          ]
+        },
+        {
+          "id": "doi:10.3389/fpsyg.2022.959296",
+          "year": 2022,
+          "title": "Needs-based off-job crafting across different life domains and contexts: Testing a novel conceptual and measurement approach",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Christine Syrek"
+          ]
+        },
+        {
+          "id": "doi:10.16993/sjwop.129",
+          "year": 2022,
+          "title": "Recovery Across Different Temporal Settings: How Lunchtime Activities Influence Evening Activities",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Christine Syrek"
+          ]
+        },
+        {
+          "id": "doi:10.3389/fpsyg.2022.812187",
+          "year": 2022,
+          "title": "Unlimited Paid Time Off Policies: Unlocking the Best and Unleashing the Beast",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Christine Syrek"
+          ]
+        },
+        {
+          "id": "doi:10.3389/fpsyg.2021.784844",
+          "year": 2021,
+          "title": "Well Recovered and More Creative? A Longitudinal Study on the Relationship Between Vacation and Creativity",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Christine Syrek"
+          ]
+        },
+        {
+          "id": "doi:10.1186/s12889-020-09354-5",
+          "year": 2020,
+          "title": "Efficacy of a smartphone-based intervention — “Holidaily” — promoting recovery behaviour in workers after a vacation: study protocol for a randomised controlled trial",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Christine Syrek"
+          ]
+        },
+        {
+          "id": "doi:10.1007/s10902-020-00247-3",
+          "year": 2020,
+          "title": "Need Satisfaction and Optimal Functioning at Leisure and Work: A Longitudinal Validation Study of the DRAMMA Model",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Christine Syrek"
+          ]
+        },
+        {
+          "id": "doi:10.5117/2019.032.004.003",
+          "year": 2019,
+          "title": "Promoting and prolonging the beneficial effects of a vacation with the help of a smartphone-based intervention",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Anniina Virtanen",
+            "Jo Annika Reins",
+            "Christine Syrek",
+            "Dirk Lehr",
+            "Ulla Kinnunen"
+          ]
+        },
+        {
+          "id": "doi:10.1007/s10869-019-09672-5",
+          "year": 2019,
+          "title": "Putting the Episodic Process Model to the Test: Explaining Intraindividual Fluctuations in Job Performance Across the Working Day",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Christine Syrek"
+          ]
+        }
+      ]
+    },
+    {
       "id": "rs:university of novi sad",
       "institution": "University of Novi Sad",
       "country": "RS",
@@ -8889,152 +9062,6 @@
           ],
           "authors": [
             "Veljko Jovanović"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "de:hochschule bonn rhein sieg",
-      "institution": "Hochschule Bonn-Rhein-Sieg",
-      "country": "DE",
-      "type": "education",
-      "publicationCount": 11,
-      "staffIds": [
-        "FR",
-        "JDB"
-      ],
-      "authors": [
-        "Anniina Virtanen",
-        "Christine Syrek",
-        "Dirk Lehr",
-        "Jo Annika Reins",
-        "Ulla Kinnunen"
-      ],
-      "publications": [
-        {
-          "id": "doi:10.3389/fdgth.2026.1698339",
-          "year": 2026,
-          "title": "Effectiveness of the mobile application Holidaily in reducing work-related rumination when returning to work after vacation: a randomized controlled trial",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Christine Syrek"
-          ]
-        },
-        {
-          "id": "doi:10.1002/ijop.12761",
-          "year": 2022,
-          "title": "Being an accountant, cook, entertainer and teacher—all at the same time: Changes in employees' work and work‐related well‐being during the coronavirus (COVID ‐19) pandemic",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Christine Syrek"
-          ]
-        },
-        {
-          "id": "doi:10.1016/j.shaw.2021.12.936",
-          "year": 2022,
-          "title": "Crafting work and leisure for recovery and optimal functioning across life domains",
-          "staffIds": [
-            "FR",
-            "JDB"
-          ],
-          "authors": [
-            "Christine Syrek"
-          ]
-        },
-        {
-          "id": "doi:10.3389/fpsyg.2022.959296",
-          "year": 2022,
-          "title": "Needs-based off-job crafting across different life domains and contexts: Testing a novel conceptual and measurement approach",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Christine Syrek"
-          ]
-        },
-        {
-          "id": "doi:10.16993/sjwop.129",
-          "year": 2022,
-          "title": "Recovery Across Different Temporal Settings: How Lunchtime Activities Influence Evening Activities",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Christine Syrek"
-          ]
-        },
-        {
-          "id": "doi:10.3389/fpsyg.2022.812187",
-          "year": 2022,
-          "title": "Unlimited Paid Time Off Policies: Unlocking the Best and Unleashing the Beast",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Christine Syrek"
-          ]
-        },
-        {
-          "id": "doi:10.3389/fpsyg.2021.784844",
-          "year": 2021,
-          "title": "Well Recovered and More Creative? A Longitudinal Study on the Relationship Between Vacation and Creativity",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Christine Syrek"
-          ]
-        },
-        {
-          "id": "doi:10.1186/s12889-020-09354-5",
-          "year": 2020,
-          "title": "Efficacy of a smartphone-based intervention — “Holidaily” — promoting recovery behaviour in workers after a vacation: study protocol for a randomised controlled trial",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Christine Syrek"
-          ]
-        },
-        {
-          "id": "doi:10.1007/s10902-020-00247-3",
-          "year": 2020,
-          "title": "Need Satisfaction and Optimal Functioning at Leisure and Work: A Longitudinal Validation Study of the DRAMMA Model",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Christine Syrek"
-          ]
-        },
-        {
-          "id": "doi:10.5117/2019.032.004.003",
-          "year": 2019,
-          "title": "Promoting and prolonging the beneficial effects of a vacation with the help of a smartphone-based intervention",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Anniina Virtanen",
-            "Jo Annika Reins",
-            "Christine Syrek",
-            "Dirk Lehr",
-            "Ulla Kinnunen"
-          ]
-        },
-        {
-          "id": "doi:10.1007/s10869-019-09672-5",
-          "year": 2019,
-          "title": "Putting the Episodic Process Model to the Test: Explaining Intraindividual Fluctuations in Job Performance Across the Working Day",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Christine Syrek"
           ]
         }
       ]
@@ -19206,6 +19233,85 @@
       ]
     },
     {
+      "id": "se:karolinska institutet",
+      "institution": "Karolinska Institutet",
+      "country": "SE",
+      "type": "education",
+      "publicationCount": 5,
+      "staffIds": [
+        "BN",
+        "JDB",
+        "JL",
+        "LM"
+      ],
+      "authors": [
+        "Aleksandra Bujacz",
+        "Gustav Nilsonne",
+        "Otto Simonsson",
+        "Philip Pärnamets",
+        "Tina Sundelin"
+      ],
+      "publications": [
+        {
+          "id": "doi:10.1038/s41586-025-10078-y",
+          "year": 2026,
+          "title": "Investigating the replicability of the social and behavioural sciences",
+          "staffIds": [
+            "LM"
+          ],
+          "authors": [
+            "Gustav Nilsonne",
+            "Tina Sundelin"
+          ]
+        },
+        {
+          "id": "doi:10.5964/rpio.20799",
+          "year": 2026,
+          "title": "Linking anticipation of workday characteristics and positive affect in the morning to daily dynamics of needs-based crafting at work",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Aleksandra Bujacz"
+          ]
+        },
+        {
+          "id": "doi:10.1126/science.adh4764",
+          "year": 2024,
+          "title": "Megastudy testing 25 treatments to reduce antidemocratic attitudes and partisan animosity",
+          "staffIds": [
+            "JL"
+          ],
+          "authors": [
+            "Otto Simonsson"
+          ]
+        },
+        {
+          "id": "doi:10.1038/s41597-024-03865-1",
+          "year": 2024,
+          "title": "The International Climate Psychology Collaboration: Climate change-related data collected from 63 countries",
+          "staffIds": [
+            "JL"
+          ],
+          "authors": [
+            "Gustav Nilsonne",
+            "Philip Pärnamets"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.paid.2018.09.018",
+          "year": 2018,
+          "title": "Person-task fit: Emotional consequences of performing divergent versus convergent thinking tasks depend on need for cognitive closure",
+          "staffIds": [
+            "BN"
+          ],
+          "authors": [
+            "Aleksandra Bujacz"
+          ]
+        }
+      ]
+    },
+    {
       "id": "au:la trobe university",
       "institution": "La Trobe University",
       "country": "AU",
@@ -20551,73 +20657,6 @@
           "authors": [
             "Reza Najafi",
             "Somayeh Zand"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "se:karolinska institutet",
-      "institution": "Karolinska Institutet",
-      "country": "SE",
-      "type": "education",
-      "publicationCount": 4,
-      "staffIds": [
-        "BN",
-        "JL",
-        "LM"
-      ],
-      "authors": [
-        "Aleksandra Bujacz",
-        "Gustav Nilsonne",
-        "Otto Simonsson",
-        "Philip Pärnamets",
-        "Tina Sundelin"
-      ],
-      "publications": [
-        {
-          "id": "doi:10.1038/s41586-025-10078-y",
-          "year": 2026,
-          "title": "Investigating the replicability of the social and behavioural sciences",
-          "staffIds": [
-            "LM"
-          ],
-          "authors": [
-            "Gustav Nilsonne",
-            "Tina Sundelin"
-          ]
-        },
-        {
-          "id": "doi:10.1126/science.adh4764",
-          "year": 2024,
-          "title": "Megastudy testing 25 treatments to reduce antidemocratic attitudes and partisan animosity",
-          "staffIds": [
-            "JL"
-          ],
-          "authors": [
-            "Otto Simonsson"
-          ]
-        },
-        {
-          "id": "doi:10.1038/s41597-024-03865-1",
-          "year": 2024,
-          "title": "The International Climate Psychology Collaboration: Climate change-related data collected from 63 countries",
-          "staffIds": [
-            "JL"
-          ],
-          "authors": [
-            "Gustav Nilsonne",
-            "Philip Pärnamets"
-          ]
-        },
-        {
-          "id": "doi:10.1016/j.paid.2018.09.018",
-          "year": 2018,
-          "title": "Person-task fit: Emotional consequences of performing divergent versus convergent thinking tasks depend on need for cognitive closure",
-          "staffIds": [
-            "BN"
-          ],
-          "authors": [
-            "Aleksandra Bujacz"
           ]
         }
       ]
@@ -24090,6 +24129,56 @@
       ]
     },
     {
+      "id": "de:technische universit t braunschweig",
+      "institution": "Technische Universität Braunschweig",
+      "country": "DE",
+      "type": "education",
+      "publicationCount": 3,
+      "staffIds": [
+        "JDB",
+        "MA"
+      ],
+      "authors": [
+        "Anja Isabel Morstatt",
+        "Sarah K. Schäfer"
+      ],
+      "publications": [
+        {
+          "id": "doi:10.1080/02678373.2026.2618071",
+          "year": 2026,
+          "title": "Digital interventions to foster resilience in working populations: a systematic review and meta-analysis",
+          "staffIds": [
+            "MA"
+          ],
+          "authors": [
+            "Sarah K. Schäfer"
+          ]
+        },
+        {
+          "id": "doi:10.5964/rpio.20799",
+          "year": 2026,
+          "title": "Linking anticipation of workday characteristics and positive affect in the morning to daily dynamics of needs-based crafting at work",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Anja Isabel Morstatt"
+          ]
+        },
+        {
+          "id": "doi:10.1007/s41542-025-00222-5",
+          "year": 2025,
+          "title": "Crafting for Health: A Longitudinal Study of Job and Off-Job Crafting Changes during the COVID-19 Pandemic",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Anja Isabel Morstatt"
+          ]
+        }
+      ]
+    },
+    {
       "id": "us:university of texas at austin",
       "institution": "The University of Texas at Austin",
       "country": "US",
@@ -26402,6 +26491,45 @@
       ]
     },
     {
+      "id": "de:freie universit t berlin",
+      "institution": "Freie Universität Berlin",
+      "country": "DE",
+      "type": "education",
+      "publicationCount": 2,
+      "staffIds": [
+        "JDB",
+        "LM"
+      ],
+      "authors": [
+        "Anne Casper",
+        "Sven Hoeppner"
+      ],
+      "publications": [
+        {
+          "id": "doi:10.1038/s41586-025-10078-y",
+          "year": 2026,
+          "title": "Investigating the replicability of the social and behavioural sciences",
+          "staffIds": [
+            "LM"
+          ],
+          "authors": [
+            "Sven Hoeppner"
+          ]
+        },
+        {
+          "id": "doi:10.5964/rpio.20799",
+          "year": 2026,
+          "title": "Linking anticipation of workday characteristics and positive affect in the morning to daily dynamics of needs-based crafting at work",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Anne Casper"
+          ]
+        }
+      ]
+    },
+    {
       "id": "tr:f rat university",
       "institution": "Fırat University",
       "country": "TR",
@@ -27073,6 +27201,43 @@
           ],
           "authors": [
             "Anna Lindqvist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de:msh medical school hamburg university of applied sciences and medical university",
+      "institution": "MSH Medical School Hamburg – University of Applied Sciences and Medical University",
+      "country": "DE",
+      "type": "education",
+      "publicationCount": 2,
+      "staffIds": [
+        "MA"
+      ],
+      "authors": [
+        "Anja Baethge"
+      ],
+      "publications": [
+        {
+          "id": "doi:10.1111/joop.70175",
+          "year": 2026,
+          "title": "When challenges collide: How the co‐occurrence of time pressure and competitive climate yields differential effects across timescales",
+          "staffIds": [
+            "MA"
+          ],
+          "authors": [
+            "Anja Baethge"
+          ]
+        },
+        {
+          "id": "doi:10.1080/10615806.2022.2108019",
+          "year": 2023,
+          "title": "Hindrance demands as a boundary condition to the appraisal of challenge demands",
+          "staffIds": [
+            "MA"
+          ],
+          "authors": [
+            "Anja Baethge"
           ]
         }
       ]
@@ -27853,45 +28018,6 @@
           "authors": [
             "Markus Domin",
             "Monique Janneck"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "de:technische universit t braunschweig",
-      "institution": "Technische Universität Braunschweig",
-      "country": "DE",
-      "type": "education",
-      "publicationCount": 2,
-      "staffIds": [
-        "JDB",
-        "MA"
-      ],
-      "authors": [
-        "Anja Isabel Morstatt",
-        "Sarah K. Schäfer"
-      ],
-      "publications": [
-        {
-          "id": "doi:10.1080/02678373.2026.2618071",
-          "year": 2026,
-          "title": "Digital interventions to foster resilience in working populations: a systematic review and meta-analysis",
-          "staffIds": [
-            "MA"
-          ],
-          "authors": [
-            "Sarah K. Schäfer"
-          ]
-        },
-        {
-          "id": "doi:10.1007/s41542-025-00222-5",
-          "year": 2025,
-          "title": "Crafting for Health: A Longitudinal Study of Job and Off-Job Crafting Changes during the COVID-19 Pandemic",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Anja Isabel Morstatt"
           ]
         }
       ]
@@ -29184,6 +29310,45 @@
           ],
           "authors": [
             "Emma A. Renström"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de:university of g ttingen",
+      "institution": "University of Göttingen",
+      "country": "DE",
+      "type": "education",
+      "publicationCount": 2,
+      "staffIds": [
+        "BN",
+        "JDB"
+      ],
+      "authors": [
+        "Aleksandra Bujacz",
+        "Silvia C. Kaps"
+      ],
+      "publications": [
+        {
+          "id": "doi:10.5964/rpio.20799",
+          "year": 2026,
+          "title": "Linking anticipation of workday characteristics and positive affect in the morning to daily dynamics of needs-based crafting at work",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Aleksandra Bujacz"
+          ]
+        },
+        {
+          "id": "doi:10.1037/0022-3514.94.5.860",
+          "year": 2008,
+          "title": "Taking the easy way out: Preference diversity, decision strategies, and decision refusal in groups.",
+          "staffIds": [
+            "BN"
+          ],
+          "authors": [
+            "Silvia C. Kaps"
           ]
         }
       ]
@@ -33298,32 +33463,6 @@
       ]
     },
     {
-      "id": "de:freie universit t berlin",
-      "institution": "Freie Universität Berlin",
-      "country": "DE",
-      "type": "education",
-      "publicationCount": 1,
-      "staffIds": [
-        "LM"
-      ],
-      "authors": [
-        "Sven Hoeppner"
-      ],
-      "publications": [
-        {
-          "id": "doi:10.1038/s41586-025-10078-y",
-          "year": 2026,
-          "title": "Investigating the replicability of the social and behavioural sciences",
-          "staffIds": [
-            "LM"
-          ],
-          "authors": [
-            "Sven Hoeppner"
-          ]
-        }
-      ]
-    },
-    {
       "id": "de:friedrich schiller university jena",
       "institution": "Friedrich Schiller University Jena",
       "country": "DE",
@@ -35903,32 +36042,6 @@
           ],
           "authors": [
             "Silvana Mareva"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "de:msh medical school hamburg university of applied sciences and medical university",
-      "institution": "MSH Medical School Hamburg – University of Applied Sciences and Medical University",
-      "country": "DE",
-      "type": "education",
-      "publicationCount": 1,
-      "staffIds": [
-        "MA"
-      ],
-      "authors": [
-        "Anja Baethge"
-      ],
-      "publications": [
-        {
-          "id": "doi:10.1080/10615806.2022.2108019",
-          "year": 2023,
-          "title": "Hindrance demands as a boundary condition to the appraisal of challenge demands",
-          "staffIds": [
-            "MA"
-          ],
-          "authors": [
-            "Anja Baethge"
           ]
         }
       ]
@@ -41581,32 +41694,6 @@
           ],
           "authors": [
             "Saba F. Safdar"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "de:university of g ttingen",
-      "institution": "University of Göttingen",
-      "country": "DE",
-      "type": "education",
-      "publicationCount": 1,
-      "staffIds": [
-        "BN"
-      ],
-      "authors": [
-        "Silvia C. Kaps"
-      ],
-      "publications": [
-        {
-          "id": "doi:10.1037/0022-3514.94.5.860",
-          "year": 2008,
-          "title": "Taking the easy way out: Preference diversity, decision strategies, and decision refusal in groups.",
-          "staffIds": [
-            "BN"
-          ],
-          "authors": [
-            "Silvia C. Kaps"
           ]
         }
       ]

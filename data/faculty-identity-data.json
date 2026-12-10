@@ -10,9 +10,9 @@
       "Accounting": 71,
       "EEF": 138
     },
-    "generatedOn": "2026-12-03",
+    "generatedOn": "2026-12-10",
     "people": 528,
-    "publicationsChecked": 4321,
+    "publicationsChecked": 4323,
     "ambiguousNames": 0,
     "benchmarkLinksNotCorroborated": 588,
     "additionalBenchmarkLinks": 38,
@@ -83272,6 +83272,23 @@
       ]
     },
     {
+      "id": "doi:10.5964/rpio.20799",
+      "doi": "10.5964/rpio.20799",
+      "publicationIds": [
+        "doi:10.5964/rpio.20799"
+      ],
+      "people": [
+        "hrmob-j-de-bloom"
+      ],
+      "matches": [
+        {
+          "personId": "hrmob-j-de-bloom",
+          "author": "Jessica de Bloom",
+          "method": "unique compatible author name"
+        }
+      ]
+    },
+    {
       "id": "doi:10.1016/j.respol.2025.105391",
       "doi": "10.1016/j.respol.2025.105391",
       "publicationIds": [
@@ -83393,6 +83410,23 @@
         {
           "personId": "gem-jh-garretsen",
           "author": "Garretsen, H.",
+          "method": "unique compatible author name"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1111/joop.70175",
+      "doi": "10.1111/joop.70175",
+      "publicationIds": [
+        "doi:10.1111/joop.70175"
+      ],
+      "people": [
+        "hrmob-m-arnold"
+      ],
+      "matches": [
+        {
+          "personId": "hrmob-m-arnold",
+          "author": "Miriam Arnold",
           "method": "unique compatible author name"
         }
       ]
@@ -86697,10 +86731,10 @@
       ]
     },
     {
-      "id": "doi:10.5465/20159587",
-      "doi": "10.5465/20159587",
+      "id": "doi:10.2307/20159587",
+      "doi": "10.2307/20159587",
       "publicationIds": [
-        "doi:10.5465/20159587"
+        "doi:10.2307/20159587"
       ],
       "people": [
         "hrmob-o-janssen"
@@ -86833,10 +86867,10 @@
       ]
     },
     {
-      "id": "doi:10.5465/3069431",
-      "doi": "10.5465/3069431",
+      "id": "doi:10.2307/3069431",
+      "doi": "10.2307/3069431",
       "publicationIds": [
-        "doi:10.5465/3069431"
+        "doi:10.2307/3069431"
       ],
       "people": [
         "hrmob-o-janssen"
@@ -86935,10 +86969,10 @@
       ]
     },
     {
-      "id": "doi:10.5465/3069447",
-      "doi": "10.5465/3069447",
+      "id": "doi:10.2307/3069447",
+      "doi": "10.2307/3069447",
       "publicationIds": [
-        "doi:10.5465/3069447"
+        "doi:10.2307/3069447"
       ],
       "people": [
         "hrmob-o-janssen"
@@ -87207,6 +87241,57 @@
       ]
     },
     {
+      "id": "doi:10.5465/20159587",
+      "doi": "10.5465/20159587",
+      "publicationIds": [
+        "doi:10.5465/20159587"
+      ],
+      "people": [
+        "hrmob-o-janssen"
+      ],
+      "matches": [
+        {
+          "personId": "hrmob-o-janssen",
+          "author": "Onne Janssen",
+          "method": "unique compatible author name"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.5465/3069431",
+      "doi": "10.5465/3069431",
+      "publicationIds": [
+        "doi:10.5465/3069431"
+      ],
+      "people": [
+        "hrmob-o-janssen"
+      ],
+      "matches": [
+        {
+          "personId": "hrmob-o-janssen",
+          "author": "Onne Janssen",
+          "method": "unique compatible author name"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.5465/3069447",
+      "doi": "10.5465/3069447",
+      "publicationIds": [
+        "doi:10.5465/3069447"
+      ],
+      "people": [
+        "hrmob-o-janssen"
+      ],
+      "matches": [
+        {
+          "personId": "hrmob-o-janssen",
+          "author": "Onne Janssen",
+          "method": "unique compatible author name"
+        }
+      ]
+    },
+    {
       "id": "doi:10.7490/f1000research.1092681.1",
       "doi": "10.7490/f1000research.1092681.1",
       "publicationIds": [
@@ -87247,23 +87332,6 @@
       ]
     },
     {
-      "id": "doi:10.2307/20159587",
-      "doi": "10.2307/20159587",
-      "publicationIds": [
-        "doi:10.2307/20159587"
-      ],
-      "people": [
-        "hrmob-o-janssen"
-      ],
-      "matches": [
-        {
-          "personId": "hrmob-o-janssen",
-          "author": "Onne Janssen",
-          "method": "unique compatible author name"
-        }
-      ]
-    },
-    {
       "id": "doi:10.1016/s0149-2063(03)00033-3",
       "doi": "10.1016/s0149-2063(03)00033-3",
       "publicationIds": [
@@ -87279,40 +87347,6 @@
           "author": "Gerben S. van der Vegt",
           "method": "unique compatible author name"
         },
-        {
-          "personId": "hrmob-o-janssen",
-          "author": "Onne Janssen",
-          "method": "unique compatible author name"
-        }
-      ]
-    },
-    {
-      "id": "doi:10.2307/3069431",
-      "doi": "10.2307/3069431",
-      "publicationIds": [
-        "doi:10.2307/3069431"
-      ],
-      "people": [
-        "hrmob-o-janssen"
-      ],
-      "matches": [
-        {
-          "personId": "hrmob-o-janssen",
-          "author": "Onne Janssen",
-          "method": "unique compatible author name"
-        }
-      ]
-    },
-    {
-      "id": "doi:10.2307/3069447",
-      "doi": "10.2307/3069447",
-      "publicationIds": [
-        "doi:10.2307/3069447"
-      ],
-      "people": [
-        "hrmob-o-janssen"
-      ],
-      "matches": [
         {
           "personId": "hrmob-o-janssen",
           "author": "Onne Janssen",

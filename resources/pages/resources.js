@@ -78,7 +78,7 @@
       key: "funding-workbook",
       group: "department",
       title: "Funding opportunities workbook",
-      blurb: "March 2026 planning archive; use the checked calls on Grants for current dates.",
+      blurb: "March 2026 planning archive; current calls and dates are on the Grant finder.",
       summary: "Funding opportunities and proposal notes from the planning workbook.",
       format: "Excel",
       file: "assets/downloads/hrmob-grant-opportunities-2026-2027.xlsx",
@@ -144,7 +144,7 @@
         parent: "department",
         map: "Rework the plan",
         title: "Rework the plan first",
-        body: "Use their feedback to sharpen the idea, pick a better-fitting call, or move to a later round. Most funders have several rounds per year, and the call calendar on the Grants page shows what is coming. Then discuss it again.",
+        body: "Use their feedback to sharpen the idea, pick a better-fitting call, or move to a later round. Most funders have several rounds per year, and the Grant finder shows what is coming. Then discuss it again.",
         next: "department",
         nextLabel: "Discuss again",
       },
@@ -403,7 +403,7 @@
         ${view === "faq" ? "" : `<h3 id="rp-group-${group.key}" class="overview-h3">${esc(group.title)}</h3>`}
         ${group.key === "faq" ? `<p class="rp-disclaimer">${esc(FAQ_DISCLAIMER)}</p>` : ""}
         <div class="rp-cards">${cards}</div>
-        ${group.key === "department" ? `<p class="rp-more"><a class="section-link" href="#grants">Grant calls, opportunities and proposal tips</a></p>` : ""}
+        ${group.key === "department" ? `<p class="rp-more"><a class="section-link" href="https://joostvandebrake.com/grant-finder/" target="_blank" rel="noopener">Grant calls, deadlines and tips on the Grant finder</a></p>` : ""}
       </section>`;
     }).join("");
     const share = view === "resources"
@@ -968,7 +968,7 @@
         <strong>Research time</strong>
         <p>${esc(timeNote)} <a class="section-link" href="${pageHref("research-time")}">How is my research time determined?</a></p>
       </div>
-      ${cardFoot('<a class="section-link" href="#grants">Browse open calls</a>')}`;
+      ${cardFoot('<a class="section-link" href="https://joostvandebrake.com/grant-finder/" target="_blank" rel="noopener">Browse open calls on the Grant finder</a>')}`;
   }
 
   function renderGrantGuide() {

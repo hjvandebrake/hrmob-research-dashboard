@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedOn": "2026-12-03",
+    "generatedOn": "2026-12-10",
     "retainedPreviouslyVerifiedRecords": 422,
     "sourceRequestErrors": 4,
     "publicationWindow": {
       "from": "1976-01-01",
-      "to": "2026-12-03"
+      "to": "2026-12-10"
     },
     "recentWindow": {
       "from": "2022-01-01",
-      "to": "2026-12-03"
+      "to": "2026-12-10"
     },
     "aipSourceFile": "2025-11-average-aip-20-24-without-formulas.xlsx",
     "aipMetric": "average AIP 2020-2024",
@@ -633,6 +633,7 @@
       "Management and Business Review",
       "Policy Insights from the Behavioral and Brain Sciences",
       "Psychologist",
+      "Research for People in Organizations",
       "Scandinavian Journal of Work and Organizational Psychology",
       "Tijdschrift voor Toezicht",
       "Trends in Psychology",
@@ -1566,6 +1567,57 @@
         "stress and strain",
         "recovery and leisure",
         "job crafting"
+      ],
+      "counted": true,
+      "display": true,
+      "aipComparable": false,
+      "aipStatus": "reviewed-not-in-aip-source"
+    },
+    {
+      "id": "doi:10.5964/rpio.20799",
+      "doi": "10.5964/rpio.20799",
+      "title": "Linking anticipation of workday characteristics and positive affect in the morning to daily dynamics of needs-based crafting at work",
+      "year": 2026,
+      "yearSource": "crossref-other",
+      "journal": "Research for People in Organizations",
+      "issns": [
+        "2510-991X"
+      ],
+      "sourceType": "journal",
+      "publicationKind": "Journal",
+      "rankableJournal": true,
+      "publisher": "",
+      "url": "https://openalex.org/W7242440989",
+      "authors": [
+        "Anja Isabel Morstatt",
+        "Georg Friedrich Bauer",
+        "Philipp Kerksieck",
+        "Anne Casper",
+        "Aleksandra Bujacz",
+        "Jessica de Bloom"
+      ],
+      "matchedPeople": [
+        "JDB"
+      ],
+      "sourcePeople": [
+        "JDB"
+      ],
+      "aip": null,
+      "aipJournal": "",
+      "aipCategory": "",
+      "aipMatchMethod": "unmatched",
+      "subjects": [],
+      "source": "OpenAlex public metadata",
+      "evidence": [
+        "OpenAlex author matched to University of Groningen for Bloom, J. de",
+        "Crossref ORCID matched for Bloom, J. de"
+      ],
+      "provisional": true,
+      "previousIds": [],
+      "topicFamilies": [
+        "job crafting",
+        "motivation and goals",
+        "emotions and affect"
       ],
       "counted": true,
       "display": true,
@@ -2892,6 +2944,54 @@
       "topicFamilies": [
         "collaboration and coordination",
         "creativity"
+      ],
+      "counted": true,
+      "display": true,
+      "aipComparable": true,
+      "aipStatus": "matched"
+    },
+    {
+      "id": "doi:10.1111/joop.70175",
+      "doi": "10.1111/joop.70175",
+      "title": "When challenges collide: How the co‐occurrence of time pressure and competitive climate yields differential effects across timescales",
+      "year": 2026,
+      "yearSource": "crossref-print",
+      "journal": "Journal of Occupational and Organizational Psychology",
+      "issns": [
+        "0963-1798",
+        "2044-8325"
+      ],
+      "sourceType": "journal",
+      "publicationKind": "Journal",
+      "rankableJournal": true,
+      "publisher": "",
+      "url": "https://openalex.org/W7242529401",
+      "authors": [
+        "Christine Julia Syrek",
+        "Miriam Arnold",
+        "Anja Baethge"
+      ],
+      "matchedPeople": [
+        "MA"
+      ],
+      "sourcePeople": [
+        "MA"
+      ],
+      "aip": 93.287,
+      "aipJournal": "JOURNAL OF OCCUPATIONAL AND ORGANIZATIONAL PSYCHOLOGY",
+      "aipCategory": "MANAGEMENT",
+      "aipMatchMethod": "issn",
+      "subjects": [],
+      "source": "OpenAlex public metadata",
+      "evidence": [
+        "OpenAlex author matched to University of Groningen for Arnold, M.",
+        "Crossref ORCID matched for Arnold, M."
+      ],
+      "provisional": true,
+      "previousIds": [],
+      "topicFamilies": [
+        "stress and strain",
+        "competition"
       ],
       "counted": true,
       "display": true,
@@ -29679,8 +29779,8 @@
       "aipStatus": "not-rankable"
     },
     {
-      "id": "doi:10.5465/20159587",
-      "doi": "10.5465/20159587",
+      "id": "doi:10.2307/20159587",
+      "doi": "10.2307/20159587",
       "title": "EMPLOYEES' GOAL ORIENTATIONS, THE QUALITY OF LEADER-MEMBER EXCHANGE, AND THE OUTCOMES OF JOB PERFORMANCE AND JOB SATISFACTION.",
       "year": 2004,
       "yearSource": "openalex",
@@ -29690,8 +29790,8 @@
         "1948-0989"
       ],
       "sourceType": "journal",
-      "publicationKind": "Out-of-scope / duplicate DOI awaiting source review",
-      "rankableJournal": false,
+      "publicationKind": "Journal",
+      "rankableJournal": true,
       "publisher": "",
       "url": "https://openalex.org/W2162082099",
       "authors": [
@@ -29711,11 +29811,12 @@
       "subjects": [],
       "source": "OpenAlex public metadata",
       "evidence": [
-        "OpenAlex author matched to University of Groningen for Janssen, O.",
-        "Public-source review: Possible duplicate registration or DOI mismatch against 10.2307/20159587. Keep excluded until both publisher identities/registrations are verified; title similarity alone is insufficient. Source: https://api.crossref.org/works/10.5465/20159587"
+        "OpenAlex author matched to University of Groningen for Janssen, O."
       ],
       "provisional": true,
-      "reviewHold": true,
+      "publicationDate": "2004-06-01",
+      "publicationDateSource": "https://api.crossref.org/works/10.2307%2F20159587",
+      "publicationDateType": "published-print",
       "previousIds": [],
       "topicFamilies": [
         "leadership",
@@ -29723,8 +29824,8 @@
         "motivation and goals",
         "performance management"
       ],
-      "counted": false,
-      "display": false,
+      "counted": true,
+      "display": true,
       "aipComparable": true,
       "aipStatus": "matched"
     },
@@ -30056,8 +30157,8 @@
       "aipStatus": "matched"
     },
     {
-      "id": "doi:10.5465/3069431",
-      "doi": "10.5465/3069431",
+      "id": "doi:10.2307/3069431",
+      "doi": "10.2307/3069431",
       "title": "FATIGUED AND DISSATISFIED OR FATIGUED BUT SATISFIED? GOAL ORIENTATIONS AND RESPONSES TO HIGH JOB DEMANDS.",
       "year": 2002,
       "yearSource": "openalex",
@@ -30067,12 +30168,12 @@
         "1948-0989"
       ],
       "sourceType": "journal",
-      "publicationKind": "Out-of-scope / duplicate DOI awaiting source review",
-      "rankableJournal": false,
+      "publicationKind": "Journal",
+      "rankableJournal": true,
       "publisher": "",
       "url": "https://openalex.org/W1752009069",
       "authors": [
-        "Nico W. Van Yperen",
+        "N. W. Van Preen",
         "Onne Janssen"
       ],
       "matchedPeople": [
@@ -30088,13 +30189,11 @@
       "subjects": [],
       "source": "OpenAlex public metadata",
       "evidence": [
-        "OpenAlex author matched to University of Groningen for Janssen, O.",
-        "Public-source review: Possible duplicate registration or DOI mismatch against 10.2307/3069431. Keep excluded until both publisher identities/registrations are verified; title similarity alone is insufficient. Source: https://api.crossref.org/works/10.5465/3069431"
+        "OpenAlex author matched to University of Groningen for Janssen, O."
       ],
       "provisional": true,
-      "reviewHold": true,
       "publicationDate": "2002-12-01",
-      "publicationDateSource": "https://api.crossref.org/works/10.5465/3069431",
+      "publicationDateSource": "https://api.crossref.org/works/10.2307%2F3069431",
       "publicationDateType": "published-print",
       "previousIds": [],
       "topicFamilies": [
@@ -30102,8 +30201,8 @@
         "work design",
         "motivation and goals"
       ],
-      "counted": false,
-      "display": false,
+      "counted": true,
+      "display": true,
       "aipComparable": true,
       "aipStatus": "matched"
     },
@@ -30356,8 +30455,8 @@
       "aipStatus": "matched"
     },
     {
-      "id": "doi:10.5465/3069447",
-      "doi": "10.5465/3069447",
+      "id": "doi:10.2307/3069447",
+      "doi": "10.2307/3069447",
       "title": "FAIRNESS PERCEPTIONS AS A MODERATOR IN THE CURVILINEAR RELATIONSHIPS BETWEEN JOB DEMANDS, AND JOB PERFORMANCE AND JOB SATISFACTION.",
       "year": 2001,
       "yearSource": "openalex",
@@ -30367,8 +30466,8 @@
         "1948-0989"
       ],
       "sourceType": "journal",
-      "publicationKind": "Out-of-scope / duplicate DOI awaiting source review",
-      "rankableJournal": false,
+      "publicationKind": "Journal",
+      "rankableJournal": true,
       "publisher": "",
       "url": "https://openalex.org/W2335226118",
       "authors": [
@@ -30387,11 +30486,9 @@
       "subjects": [],
       "source": "OpenAlex public metadata",
       "evidence": [
-        "OpenAlex author matched to University of Groningen for Janssen, O.",
-        "Public-source review: Possible duplicate registration or DOI mismatch against 10.2307/3069447. Keep excluded until both publisher identities/registrations are verified; title similarity alone is insufficient. Source: https://api.crossref.org/works/10.5465/3069447"
+        "OpenAlex author matched to University of Groningen for Janssen, O."
       ],
       "provisional": true,
-      "reviewHold": true,
       "previousIds": [],
       "topicFamilies": [
         "stress and strain",
@@ -30400,8 +30497,8 @@
         "justice and fairness",
         "performance management"
       ],
-      "counted": false,
-      "display": false,
+      "counted": true,
+      "display": true,
       "aipComparable": true,
       "aipStatus": "matched"
     },
@@ -31115,6 +31212,158 @@
       "aipStatus": "matched"
     },
     {
+      "id": "doi:10.5465/20159587",
+      "doi": "10.5465/20159587",
+      "title": "EMPLOYEES' GOAL ORIENTATIONS, THE QUALITY OF LEADER-MEMBER EXCHANGE, AND THE OUTCOMES OF JOB PERFORMANCE AND JOB SATISFACTION.",
+      "year": 2004,
+      "yearSource": "openalex",
+      "journal": "Academy of Management Journal",
+      "issns": [
+        "0001-4273",
+        "1948-0989"
+      ],
+      "sourceType": "journal",
+      "publicationKind": "Out-of-scope / duplicate DOI awaiting source review",
+      "rankableJournal": false,
+      "publisher": "",
+      "url": "https://openalex.org/W2162082099",
+      "authors": [
+        "Onne Janssen",
+        "Nico W. Van Yperen"
+      ],
+      "matchedPeople": [
+        "OJ"
+      ],
+      "sourcePeople": [
+        "OJ"
+      ],
+      "aip": 99.152,
+      "aipJournal": "ACADEMY OF MANAGEMENT JOURNAL",
+      "aipCategory": "BUSINESS",
+      "aipMatchMethod": "issn",
+      "subjects": [],
+      "source": "OpenAlex public metadata",
+      "evidence": [
+        "OpenAlex author matched to University of Groningen for Janssen, O.",
+        "Public-source review: Possible duplicate registration or DOI mismatch against 10.2307/20159587. Keep excluded until both publisher identities/registrations are verified; title similarity alone is insufficient. Source: https://api.crossref.org/works/10.5465/20159587"
+      ],
+      "provisional": true,
+      "reviewHold": true,
+      "previousIds": [],
+      "topicFamilies": [
+        "leadership",
+        "wellbeing",
+        "motivation and goals",
+        "performance management"
+      ],
+      "counted": false,
+      "display": false,
+      "aipComparable": true,
+      "aipStatus": "matched"
+    },
+    {
+      "id": "doi:10.5465/3069431",
+      "doi": "10.5465/3069431",
+      "title": "FATIGUED AND DISSATISFIED OR FATIGUED BUT SATISFIED? GOAL ORIENTATIONS AND RESPONSES TO HIGH JOB DEMANDS.",
+      "year": 2002,
+      "yearSource": "openalex",
+      "journal": "Academy of Management Journal",
+      "issns": [
+        "0001-4273",
+        "1948-0989"
+      ],
+      "sourceType": "journal",
+      "publicationKind": "Out-of-scope / duplicate DOI awaiting source review",
+      "rankableJournal": false,
+      "publisher": "",
+      "url": "https://openalex.org/W1752009069",
+      "authors": [
+        "Nico W. Van Yperen",
+        "Onne Janssen"
+      ],
+      "matchedPeople": [
+        "OJ"
+      ],
+      "sourcePeople": [
+        "OJ"
+      ],
+      "aip": 99.152,
+      "aipJournal": "ACADEMY OF MANAGEMENT JOURNAL",
+      "aipCategory": "BUSINESS",
+      "aipMatchMethod": "issn",
+      "subjects": [],
+      "source": "OpenAlex public metadata",
+      "evidence": [
+        "OpenAlex author matched to University of Groningen for Janssen, O.",
+        "Public-source review: Possible duplicate registration or DOI mismatch against 10.2307/3069431. Keep excluded until both publisher identities/registrations are verified; title similarity alone is insufficient. Source: https://api.crossref.org/works/10.5465/3069431"
+      ],
+      "provisional": true,
+      "reviewHold": true,
+      "publicationDate": "2002-12-01",
+      "publicationDateSource": "https://api.crossref.org/works/10.5465/3069431",
+      "publicationDateType": "published-print",
+      "previousIds": [],
+      "topicFamilies": [
+        "stress and strain",
+        "work design",
+        "motivation and goals"
+      ],
+      "counted": false,
+      "display": false,
+      "aipComparable": true,
+      "aipStatus": "matched"
+    },
+    {
+      "id": "doi:10.5465/3069447",
+      "doi": "10.5465/3069447",
+      "title": "FAIRNESS PERCEPTIONS AS A MODERATOR IN THE CURVILINEAR RELATIONSHIPS BETWEEN JOB DEMANDS, AND JOB PERFORMANCE AND JOB SATISFACTION.",
+      "year": 2001,
+      "yearSource": "openalex",
+      "journal": "Academy of Management Journal",
+      "issns": [
+        "0001-4273",
+        "1948-0989"
+      ],
+      "sourceType": "journal",
+      "publicationKind": "Out-of-scope / duplicate DOI awaiting source review",
+      "rankableJournal": false,
+      "publisher": "",
+      "url": "https://openalex.org/W2335226118",
+      "authors": [
+        "Onne Janssen"
+      ],
+      "matchedPeople": [
+        "OJ"
+      ],
+      "sourcePeople": [
+        "OJ"
+      ],
+      "aip": 99.152,
+      "aipJournal": "ACADEMY OF MANAGEMENT JOURNAL",
+      "aipCategory": "BUSINESS",
+      "aipMatchMethod": "issn",
+      "subjects": [],
+      "source": "OpenAlex public metadata",
+      "evidence": [
+        "OpenAlex author matched to University of Groningen for Janssen, O.",
+        "Public-source review: Possible duplicate registration or DOI mismatch against 10.2307/3069447. Keep excluded until both publisher identities/registrations are verified; title similarity alone is insufficient. Source: https://api.crossref.org/works/10.5465/3069447"
+      ],
+      "provisional": true,
+      "reviewHold": true,
+      "previousIds": [],
+      "topicFamilies": [
+        "stress and strain",
+        "wellbeing",
+        "work design",
+        "justice and fairness",
+        "performance management"
+      ],
+      "counted": false,
+      "display": false,
+      "aipComparable": true,
+      "aipStatus": "matched"
+    },
+    {
       "id": "doi:10.7490/f1000research.1092681.1",
       "doi": "10.7490/f1000research.1092681.1",
       "title": "Commerce and an aging workforce: how business can help foster well-being in later life",
@@ -31277,57 +31526,6 @@
       "aipStatus": "matched"
     },
     {
-      "id": "doi:10.2307/20159587",
-      "doi": "10.2307/20159587",
-      "title": "EMPLOYEES' GOAL ORIENTATIONS, THE QUALITY OF LEADER-MEMBER EXCHANGE, AND THE OUTCOMES OF JOB PERFORMANCE AND JOB SATISFACTION.",
-      "year": 2004,
-      "yearSource": "openalex",
-      "journal": "Academy of Management Journal",
-      "issns": [
-        "0001-4273",
-        "1948-0989"
-      ],
-      "sourceType": "journal",
-      "publicationKind": "Journal",
-      "rankableJournal": true,
-      "publisher": "",
-      "url": "https://openalex.org/W2162082099",
-      "authors": [
-        "Onne Janssen",
-        "Nico W. Van Yperen"
-      ],
-      "matchedPeople": [
-        "OJ"
-      ],
-      "sourcePeople": [
-        "OJ"
-      ],
-      "aip": 99.152,
-      "aipJournal": "ACADEMY OF MANAGEMENT JOURNAL",
-      "aipCategory": "BUSINESS",
-      "aipMatchMethod": "issn",
-      "subjects": [],
-      "source": "OpenAlex public metadata",
-      "evidence": [
-        "OpenAlex author matched to University of Groningen for Janssen, O."
-      ],
-      "provisional": true,
-      "publicationDate": "2004-06-01",
-      "publicationDateSource": "https://api.crossref.org/works/10.2307%2F20159587",
-      "publicationDateType": "published-print",
-      "previousIds": [],
-      "topicFamilies": [
-        "leadership",
-        "wellbeing",
-        "motivation and goals",
-        "performance management"
-      ],
-      "counted": true,
-      "display": true,
-      "aipComparable": true,
-      "aipStatus": "matched"
-    },
-    {
       "id": "doi:10.1016/s0149-2063(03)00033-3",
       "doi": "10.1016/s0149-2063(03)00033-3",
       "title": "Joint Impact of Interdependence and Group Diversity on Innovation",
@@ -31378,104 +31576,6 @@
         "collaboration and coordination",
         "innovation",
         "diversity and inclusion"
-      ],
-      "counted": true,
-      "display": true,
-      "aipComparable": true,
-      "aipStatus": "matched"
-    },
-    {
-      "id": "doi:10.2307/3069431",
-      "doi": "10.2307/3069431",
-      "title": "FATIGUED AND DISSATISFIED OR FATIGUED BUT SATISFIED? GOAL ORIENTATIONS AND RESPONSES TO HIGH JOB DEMANDS.",
-      "year": 2002,
-      "yearSource": "openalex",
-      "journal": "Academy of Management Journal",
-      "issns": [
-        "0001-4273",
-        "1948-0989"
-      ],
-      "sourceType": "journal",
-      "publicationKind": "Journal",
-      "rankableJournal": true,
-      "publisher": "",
-      "url": "https://openalex.org/W1752009069",
-      "authors": [
-        "N. W. Van Preen",
-        "Onne Janssen"
-      ],
-      "matchedPeople": [
-        "OJ"
-      ],
-      "sourcePeople": [
-        "OJ"
-      ],
-      "aip": 99.152,
-      "aipJournal": "ACADEMY OF MANAGEMENT JOURNAL",
-      "aipCategory": "BUSINESS",
-      "aipMatchMethod": "issn",
-      "subjects": [],
-      "source": "OpenAlex public metadata",
-      "evidence": [
-        "OpenAlex author matched to University of Groningen for Janssen, O."
-      ],
-      "provisional": true,
-      "publicationDate": "2002-12-01",
-      "publicationDateSource": "https://api.crossref.org/works/10.2307%2F3069431",
-      "publicationDateType": "published-print",
-      "previousIds": [],
-      "topicFamilies": [
-        "stress and strain",
-        "work design",
-        "motivation and goals"
-      ],
-      "counted": true,
-      "display": true,
-      "aipComparable": true,
-      "aipStatus": "matched"
-    },
-    {
-      "id": "doi:10.2307/3069447",
-      "doi": "10.2307/3069447",
-      "title": "FAIRNESS PERCEPTIONS AS A MODERATOR IN THE CURVILINEAR RELATIONSHIPS BETWEEN JOB DEMANDS, AND JOB PERFORMANCE AND JOB SATISFACTION.",
-      "year": 2001,
-      "yearSource": "openalex",
-      "journal": "Academy of Management Journal",
-      "issns": [
-        "0001-4273",
-        "1948-0989"
-      ],
-      "sourceType": "journal",
-      "publicationKind": "Journal",
-      "rankableJournal": true,
-      "publisher": "",
-      "url": "https://openalex.org/W2335226118",
-      "authors": [
-        "Onne Janssen"
-      ],
-      "matchedPeople": [
-        "OJ"
-      ],
-      "sourcePeople": [
-        "OJ"
-      ],
-      "aip": 99.152,
-      "aipJournal": "ACADEMY OF MANAGEMENT JOURNAL",
-      "aipCategory": "BUSINESS",
-      "aipMatchMethod": "issn",
-      "subjects": [],
-      "source": "OpenAlex public metadata",
-      "evidence": [
-        "OpenAlex author matched to University of Groningen for Janssen, O."
-      ],
-      "provisional": true,
-      "previousIds": [],
-      "topicFamilies": [
-        "stress and strain",
-        "wellbeing",
-        "work design",
-        "justice and fairness",
-        "performance management"
       ],
       "counted": true,
       "display": true,

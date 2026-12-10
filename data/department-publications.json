@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedOn": "2026-12-03",
+    "generatedOn": "2026-12-10",
     "rostersCheckedOn": "2026-09-07",
     "people": 512,
     "pagesChecked": 515,
-    "pagesFailed": 149,
+    "pagesFailed": 146,
     "mergedWorkVersions": 1,
     "fromYear": 2005,
     "method": "Unique journal publications linked to current departmental rosters, including PhD students and all staff ranks. One count per paper per department. Joint papers count once in each participating department. Historical affiliations are not reconstructed.",
@@ -258,7 +258,7 @@
       "recordsWithoutRetainedPeople": 99
     },
     "comparisonAudit": {
-      "generatedOn": "2026-12-03",
+      "generatedOn": "2026-12-10",
       "fairComparisonEstablished": false,
       "reasons": [
         "Publication capture differs by department; many public profiles expose a short selection.",
@@ -268,9 +268,9 @@
       ],
       "aipSourceSha256": "fbf3696440ffc8cbf781f319d5dd67ac62ce0a49e38f98fe2d2931e81ff257f9",
       "aipMatchMethods": {
-        "title": 639,
-        "issn": 2820,
-        "unmatched": 572,
+        "title": 640,
+        "issn": 2821,
+        "unmatched": 573,
         "title-alias": 3,
         "excluded-doi-mismatch": 2
       },
@@ -1219,18 +1219,18 @@
         }
       ],
       "yearBasisCounts": {
-        "official-reference": 929,
+        "official-reference": 930,
         "publisher-issue": 2638,
         "reviewed-official-record": 71,
         "publisher-first-publication": 290,
-        "stored-unverified": 105,
+        "stored-unverified": 107,
         "publisher-override": 1,
         "reviewed-original-issue": 2
       },
       "doiTitleChecks": {
-        "no-doi": 820,
+        "no-doi": 821,
         "title-agreement": 2957,
-        "unavailable": 257,
+        "unavailable": 259,
         "excluded-mismatch": 2
       },
       "comparisonCohort": {
@@ -11636,8 +11636,8 @@
       "affiliated": false,
       "appointmentSection": "phd",
       "role": "",
-      "publicationPageStatus": 404,
-      "publicationPageArticles": null,
+      "publicationPageStatus": 200,
+      "publicationPageArticles": 1,
       "comparisonEligible": false,
       "comparisonRole": "PhD / Junior lecturer (official roster section)",
       "comparisonRoleCategory": "mixed_excluded",
@@ -13181,8 +13181,8 @@
       "affiliated": false,
       "appointmentSection": "unknown",
       "role": "",
-      "publicationPageStatus": 404,
-      "publicationPageArticles": null,
+      "publicationPageStatus": 200,
+      "publicationPageArticles": 0,
       "comparisonEligible": false,
       "comparisonRole": "PhD Candidate",
       "comparisonRoleCategory": "phd",
@@ -14078,8 +14078,8 @@
       "affiliated": false,
       "appointmentSection": "unknown",
       "role": "",
-      "publicationPageStatus": 404,
-      "publicationPageArticles": null,
+      "publicationPageStatus": 200,
+      "publicationPageArticles": 0,
       "comparisonEligible": false,
       "comparisonRole": "",
       "comparisonRoleCategory": "unknown",
@@ -158797,6 +158797,98 @@
       "comparisonYearSource": "https://api.crossref.org/works/10.1080%2F1369183X.2026.2768100",
       "aipJournal": "JOURNAL OF ETHNIC AND MIGRATION STUDIES",
       "aipMatchMethod": "issn"
+    },
+    {
+      "id": "doi:10.5964/rpio.20799",
+      "title": "Linking anticipation of workday characteristics and positive affect in the morning to daily dynamics of needs-based crafting at work",
+      "year": 2026,
+      "doi": "10.5964/rpio.20799",
+      "url": "https://openalex.org/W7242440989",
+      "journal": "Research for People in Organizations",
+      "people": [
+        "hrmob-j-de-bloom"
+      ],
+      "aip": null,
+      "authors": [
+        "Anja Isabel Morstatt",
+        "Georg Friedrich Bauer",
+        "Philipp Kerksieck",
+        "Anne Casper",
+        "Aleksandra Bujacz",
+        "Jessica de Bloom"
+      ],
+      "departments": [
+        "HRM&OB"
+      ],
+      "doiTitleCheck": "unavailable",
+      "comparisonExclusionReason": "",
+      "countedInComparison": true,
+      "comparisonYear": 2026,
+      "comparisonYearBasis": "stored-unverified",
+      "comparisonYearSource": "https://openalex.org/W7242440989",
+      "aipJournal": "",
+      "aipMatchMethod": "unmatched",
+      "officialProfilePeople": []
+    },
+    {
+      "id": "doi:10.1111/joop.70175",
+      "title": "When challenges collide: How the co‐occurrence of time pressure and competitive climate yields differential effects across timescales",
+      "year": 2026,
+      "doi": "10.1111/joop.70175",
+      "url": "https://openalex.org/W7242529401",
+      "journal": "Journal of Occupational and Organizational Psychology",
+      "people": [
+        "hrmob-m-arnold"
+      ],
+      "aip": 93.287,
+      "authors": [
+        "Christine Julia Syrek",
+        "Miriam Arnold",
+        "Anja Baethge"
+      ],
+      "departments": [
+        "HRM&OB"
+      ],
+      "doiTitleCheck": "unavailable",
+      "comparisonExclusionReason": "",
+      "countedInComparison": true,
+      "comparisonYear": 2026,
+      "comparisonYearBasis": "stored-unverified",
+      "comparisonYearSource": "https://openalex.org/W7242529401",
+      "aipJournal": "JOURNAL OF OCCUPATIONAL AND ORGANIZATIONAL PSYCHOLOGY",
+      "aipMatchMethod": "issn",
+      "officialProfilePeople": []
+    },
+    {
+      "id": "work:f93068b1975c62bfe4e4",
+      "title": "Involving online community customers in product innovation: The double-edged sword effect",
+      "year": 2023,
+      "doi": "",
+      "url": "https://research.rug.nl/en/publications/578c25ab-c159-46e9-8897-7ce446bb6690",
+      "journal": "Technovation",
+      "people": [
+        "mkt-l-wang"
+      ],
+      "aip": 93.561,
+      "authors": [
+        "Xie, X.",
+        "Wang, L.",
+        "Zhang, T."
+      ],
+      "departments": [
+        "Marketing"
+      ],
+      "doiTitleCheck": "no-doi",
+      "comparisonExclusionReason": "",
+      "countedInComparison": true,
+      "comparisonYear": 2023,
+      "comparisonYearBasis": "official-reference",
+      "comparisonYearSource": "https://www.rug.nl/staff/lijun.wang/research?lang=en",
+      "aipJournal": "TECHNOVATION",
+      "aipMatchMethod": "title",
+      "officialProfilePeople": [
+        "mkt-l-wang"
+      ]
     }
   ]
 }

@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:opsz,wght@9..40,300;9..40,400;9..40,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261203-refresh">
+  <link rel="stylesheet" href="styles.css?v=20261210-refresh">
 </head>
 <body>
   <div id="auth-gate" class="auth-gate" role="dialog" aria-modal="true" aria-labelledby="auth-title">
@@ -67,7 +67,7 @@
           <span>Affiliated researchers</span>
         </span>
       </label>
-      <button id="quick-find-open" class="quick-find-btn" type="button" aria-haspopup="dialog" aria-controls="quick-find" title="Jump to a person, publication, topic, journal, grant call, or section (Ctrl K or /)">
+      <button id="quick-find-open" class="quick-find-btn" type="button" aria-haspopup="dialog" aria-controls="quick-find" title="Jump to a person, publication, topic, journal, or section (Ctrl K or /)">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
         <span>Find</span><kbd aria-hidden="true">Ctrl K</kbd>
       </button>
@@ -251,85 +251,11 @@
           <p>Tell the research director as soon as you start preparing an application. The faculty then has an overview of all submissions and can avoid overlap and other problems.</p>
           <p class="grant-first-step-links"><a href="#faq/grant-steps">What steps do I take when applying for a grant?</a><a href="mailto:h.j.van.de.brake@rug.nl?subject=Grant%20application">Email the research director</a></p>
         </section>
-        <div class="resource-grid">
-          <section class="overview-panel resource-panel-wide call-calendar-panel" aria-labelledby="call-calendar-title">
-            <div class="overview-panel-head">
-              <div>
-                <p class="eye">Next eighteen months</p>
-                <h3 id="call-calendar-title" class="overview-h3">Call calendar</h3>
-              </div>
-            </div>
-            <div id="call-calendar" class="call-calendar"></div>
-          </section>
-          <section class="overview-panel grants-full grants-calls-panel">
-            <div class="overview-panel-head">
-              <div>
-                <p class="eye">Open calls</p>
-                <h3 id="resource-calls-title" class="overview-h3">Grant calls to watch</h3>
-              </div>
-            </div>
-            <div class="resource-calls-toolbar">
-              <p id="resource-calls-meta" class="resource-calls-meta" role="status" aria-live="polite">Loading grant calls&hellip;</p>
-              <label class="switch resource-show-closed-control">
-                <input id="resource-show-closed" type="checkbox" aria-controls="resource-recent-calls resource-opportunities">
-                <span class="switch-copy">
-                  <span>Show closed calls</span>
-                  <small>Include past deadlines</small>
-                </span>
-              </label>
-            </div>
-            <section id="resource-recent-calls" class="recent-call-list" aria-labelledby="resource-calls-title" aria-describedby="resource-calls-meta"></section>
-          </section>
-
-          <section class="overview-panel grants-full">
-            <div class="overview-panel-head">
-              <div>
-                <p class="eye">Grants</p>
-                <h3 class="overview-h3">More opportunities by career stage</h3>
-              </div>
-            </div>
-            <div id="resource-opportunities" class="grant-opportunity-list"></div>
-          </section>
-
-          <section class="overview-panel resource-panel-wide grants-tips-panel">
-            <div class="overview-panel-head">
-              <div>
-                <p class="eye">Proposal tips</p>
-                <h3 class="overview-h3">Application notes</h3>
-              </div>
-            </div>
-            <div id="resource-tips" class="resource-tip-list"></div>
-          </section>
-
-          <section class="overview-panel grants-links-panel">
-            <div class="overview-panel-head">
-              <div>
-                <p class="eye">Links</p>
-                <h3 class="overview-h3">Funding pages</h3>
-              </div>
-            </div>
-            <div class="resource-links">
-              <a href="https://www.nwo.nl/en/calls/nwo-talent-programme" target="_blank" rel="noopener">NWO Talent Programme</a>
-              <a href="https://erc.europa.eu/apply-grant" target="_blank" rel="noopener">ERC grants</a>
-              <a href="https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships" target="_blank" rel="noopener">MSCA Postdoctoral Fellowships</a>
-              <a href="https://www.rug.nl/research/research-support-portal/before/funding/?lang=en" target="_blank" rel="noopener">UG external funding support</a>
-            </div>
-          </section>
-          <section class="overview-panel grants-full">
-            <div class="overview-panel-head"><h3 class="overview-h3">Awarded funding</h3></div>
-            <div id="grant-list" class="grant-list"></div>
-          </section>
-          <section class="overview-panel resource-contact-panel grants-full">
-            <div class="overview-panel-head">
-              <div>
-                <p class="eye">Contact</p>
-                <h3 class="overview-h3">Corrections and suggestions</h3>
-              </div>
-            </div>
-            <p class="quiet-contact-copy">For corrections, missing records, or suggestions, use the contact page.</p>
-            <a class="section-link" href="#contact">Open contact page</a>
-          </section>
-        </div>
+        <section class="grant-first-step grant-moved" aria-labelledby="grant-moved-title">
+          <h3 id="grant-moved-title">All grant information has moved to the Grant finder</h3>
+          <p>Open and upcoming calls, a timeline of deadlines, guides and tips per scheme, and past grants are now on the Grant finder, a public website for researchers in economics and business. It also has an assistant that suggests calls that fit you.</p>
+          <p class="grant-first-step-links"><a href="https://joostvandebrake.com/grant-finder/" target="_blank" rel="noopener">Open the Grant finder</a></p>
+        </section>
       </div>
     </section>
 
@@ -518,11 +444,6 @@
               <div id="staff-topics" class="topic-cloud"></div>
               <h3 class="sub-h2">Colleagues with overlapping topics</h3>
               <div id="staff-suggestions" class="suggestion-list"></div>
-              <details id="staff-grant-fit-panel" class="staff-owned-panel" hidden>
-                <summary>Possible grant fits</summary>
-                <p class="small-muted">Possible fits from public evidence. Check the call's eligibility and appointment conditions.</p>
-                <div id="staff-grant-fit" class="suggestion-list"></div>
-              </details>
               <div class="staff-self-reported">
                 <h3 class="sub-h2">Added by the staff member</h3>
                 <p class="small-muted">Each colleague fills these in through the Contact page.</p>
@@ -835,14 +756,14 @@
       <h2 id="quick-find-title" class="visually-hidden">Find in the dashboard</h2>
       <div class="quick-find-input">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-        <input id="quick-find-input" type="text" role="combobox" aria-expanded="true" aria-controls="quick-find-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="People, publications, topics, journals, grant calls, or sections">
+        <input id="quick-find-input" type="text" role="combobox" aria-expanded="true" aria-controls="quick-find-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="People, publications, topics, journals, or sections">
         <kbd>Esc</kbd>
       </div>
       <div id="quick-find-list" class="quick-find-list" role="listbox" aria-label="Results"></div>
       <p class="quick-find-foot">Use the arrow keys to move, Enter to open, and Esc to close.</p>
     </div>
   </div>
-  <script src="resources/pages/resources.js?v=20261203-refresh"></script>
-  <script src="app.js?v=20261203-refresh"></script>
+  <script src="resources/pages/resources.js?v=20261210-refresh"></script>
+  <script src="app.js?v=20261210-refresh"></script>
 </body>
 </html>

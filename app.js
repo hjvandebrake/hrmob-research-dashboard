@@ -59,7 +59,7 @@ const state = {
 const GRANT_FIT_EXCLUDED_PEOPLE = new Set(["OJ"]);
 
 const els = {};
-const DATA_VERSION = "20261203-refresh";
+const DATA_VERSION = "20261210-refresh";
 // Convenience gate only: the hash and all data files are publicly served by the static host.
 const AUTH_PASSWORD_HASH = "394e6fe9365dd9be351b59af1a1c179028543c85dca2f6ffe78395da59b5434a";
 const AUTH_STORAGE_KEY = "hrmob-dashboard-access-v1";
@@ -1922,7 +1922,7 @@ function syncViewContext() {
     publications: `${roster} | ${publicationWindow}`,
     network: `${roster} | Publication ties: ${publicationWindow}`,
     metrics: `${metricCohortLabel()} · HRM&OB affiliates ${state.includeAffiliatedResearchers?"included":"excluded"} · ${metricsWindow}`,
-    grants: `${roster} | Profile-match evidence: ${publicationWindow} | Source and review dates are shown with the records`,
+    grants: "First steps in the department; calls and deadlines are on the Grant finder",
     resources: "Department presentations and files, and general updates",
     faq: "Frequently asked questions about research in our department",
     contact: "Corrections, suggestions, and staff profile updates",
@@ -1932,7 +1932,7 @@ function syncViewContext() {
     context.textContent = contextByTab[tab] || `${roster} | ${publicationWindow}`;
   });
   if (els.publicationWindowToggle) {
-    const windowRelevant = new Set(["overview", "expertise", "staff", "collaboration", "publications", "network", "metrics", "grants"]).has(state.tab);
+    const windowRelevant = new Set(["overview", "expertise", "staff", "collaboration", "publications", "network", "metrics"]).has(state.tab);
     els.publicationWindowToggle.hidden = !windowRelevant;
   }
   const rosterToggle = els.fteToggle?.closest("label");
@@ -3440,8 +3440,7 @@ function renderStaffProfile(row, bundle) {
   `;
   renderStaffSubnav();
   renderStaffOwnedProfile(person.id);
-  renderStaffGrantFit(person.id);
-  if (document.getElementById('staff-grant-fit-panel')) document.getElementById('staff-grant-fit-panel').hidden = false;
+  // Possible grant fits were removed on 10 December 2026: grant calls now live on the public Grant finder.
   renderStaffTopics(person.id);
   renderStaffSuggestions(person.id);
   renderStaffCurrentPhdProjects(person.id);
@@ -4486,14 +4485,13 @@ function renderOverviewPreviews(pubs, grants, projects) {
   if(!container)return;
   const people=activePeople();
   const topJournal=pubs.filter(p=>isNumber(p.aip)&&p.aip>=95).length;
-  const openCalls=openGrantCallCount();
   const faqCount=(window.HRMOBResources?.pages||[]).filter(page=>page.view==="faq"&&page.status!=="pending").length;
   const cards=[
     {href:"#staff",title:"Staff and expertise",lead:`${people.length} researchers`},
     {href:"#phds",title:"PhD projects",lead:`${projects.length} current projects`},
     {href:"#publications",title:"Publications",lead:`${pubs.length} papers, ${topJournal} with AIP ≥ 95`},
     {href:"#metrics",title:"Department records",lead:"Coverage and recorded output"},
-    {href:"#grants",title:"Grants",lead:`${openCalls} open grant call${openCalls===1?"":"s"}`},
+    {href:"#grants",title:"Grants",lead:"First steps; calls are on the Grant finder"},
     {href:"#faq",title:"FAQ",lead:`${faqCount||4} common questions answered`},
   ];
   container.innerHTML=cards.map(c=>`<a class="overview-preview" href="${c.href}"><h2>${escapeHtml(c.title)}</h2><strong>${escapeHtml(c.lead)}</strong></a>`).join("");
@@ -9699,18 +9697,7 @@ function quickFindCandidates() {
     const terms = cluster.families.flatMap((family) => [family, ...(familyTerms.get(family) || [])]).join(" ");
     add("Topics", cluster.label, `${count} paper${count === 1 ? "" : "s"}`, terms, () => showClusterOverlay(index));
   });
-  const today = todayIsoDate();
-  grantCallCalendarRecords(today).forEach((record) => {
-    const when = record.timing.kind === "exact" ? formatIsoDisplayDate(record.timing.date) : record.timing.kind === "month" ? formatIsoMonth(record.timing.month) : record.timing.kind === "passed" ? "Closed" : "Date not confirmed";
-    add("Grant calls", record.call.name, when, record.call.funder, () => {
-      state.selectedCallKey = record.key;
-      setTab("grants");
-      requestAnimationFrame(() => {
-        els.callCalendar?.scrollIntoView({ block: "start" });
-        els.callCalendar?.querySelector(`.call-pill[data-call-key="${CSS.escape(record.key)}"]`)?.focus({ preventScroll: true });
-      });
-    });
-  });
+  // Grant calls moved to the public Grant finder (10 December 2026), so Find no longer lists them.
   aggregateJournals(activeOutletPublications()).forEach((journal) => {
     const name = journalDisplayName(journal);
     add("Journals", name, `${journal.count} publication${journal.count === 1 ? "" : "s"}`, journal.journal, () => showJournalOverlay(journal.journal, name));
@@ -9820,7 +9807,7 @@ function attachVisualUpgradeEvents() {
   if (/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent || "")) {
     const hint = els.quickFindOpen?.querySelector("kbd");
     if (hint) hint.textContent = "\u2318K";
-    els.quickFindOpen?.setAttribute("title", "Jump to a person, publication, topic, journal, grant call, or section (\u2318K or /)");
+    els.quickFindOpen?.setAttribute("title", "Jump to a person, publication, topic, journal, or section (\u2318K or /)");
   }
   els.yearBars?.addEventListener("change", (event) => {
     const person = event.target.closest("[data-dot-person]");
