@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedOn": "2026-12-10",
+    "generatedOn": "2026-12-17",
     "retainedPreviouslyVerifiedRecords": 422,
     "sourceRequestErrors": 4,
     "publicationWindow": {
       "from": "1976-01-01",
-      "to": "2026-12-10"
+      "to": "2026-12-17"
     },
     "recentWindow": {
       "from": "2022-01-01",
-      "to": "2026-12-10"
+      "to": "2026-12-17"
     },
     "aipSourceFile": "2025-11-average-aip-20-24-without-formulas.xlsx",
     "aipMetric": "average AIP 2020-2024",
@@ -1513,6 +1513,52 @@
         "work-family and roles",
         "gender and leadership"
       ],
+      "counted": true,
+      "display": true,
+      "aipComparable": true,
+      "aipStatus": "matched"
+    },
+    {
+      "id": "doi:10.1007/s11199-026-01726-2",
+      "doi": "10.1007/s11199-026-01726-2",
+      "title": "Aggrieved Sexism: Conceptualizing and Measuring Radical Misogyny in the Manosphere Era",
+      "year": 2026,
+      "yearSource": "crossref-print",
+      "journal": "Sex Roles",
+      "issns": [
+        "0360-0025",
+        "1573-2762"
+      ],
+      "sourceType": "journal-article",
+      "publicationKind": "Journal",
+      "rankableJournal": true,
+      "publisher": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s11199-026-01726-2",
+      "authors": [
+        "Brooke Franklin-Paddock",
+        "Michael J. Platow",
+        "Michelle K. Ryan",
+        "Tegan Cruwys",
+        "Denise Ruggieri"
+      ],
+      "matchedPeople": [
+        "MR"
+      ],
+      "sourcePeople": [
+        "MR"
+      ],
+      "aip": 89.967,
+      "aipJournal": "SEX ROLES",
+      "aipCategory": "PSYCHOLOGY, DEVELOPMENTAL",
+      "aipMatchMethod": "issn",
+      "subjects": [],
+      "source": "Crossref public metadata",
+      "evidence": [
+        "Crossref ORCID matched for Ryan, M.K."
+      ],
+      "provisional": true,
+      "previousIds": [],
+      "topicFamilies": [],
       "counted": true,
       "display": true,
       "aipComparable": true,
@@ -4097,7 +4143,7 @@
       "doi": "10.1007/s12144-026-10217-2",
       "title": "Mental well-being during the COVID-19 pandemic and its antecedents of crafting, work and home demands and resources: longitudinal profile analyses in Germany, Switzerland and Austria",
       "year": 2026,
-      "yearSource": "curated-reference",
+      "yearSource": "rug-reference",
       "journal": "Current Psychology",
       "issns": [
         "1046-1310",
@@ -4129,6 +4175,7 @@
       "source": "Curated public web seed",
       "evidence": [
         "Publisher individual byline and explicit Groningen HRM&OB affiliation identify Jessica de Bloom; journal article published online 27 October 2026, verified 29 October 2026. Source: https://link.springer.com/article/10.1007/s12144-026-10217-2",
+        "RUG staff publication page for Bloom, J. de lists this as a peer-reviewed journal publication.",
         "OpenAlex author matched to University of Groningen for Bloom, J. de"
       ],
       "provisional": true,
@@ -4800,21 +4847,24 @@
       "doi": "10.1007/s41542-025-00222-5",
       "title": "Crafting for Health: A Longitudinal Study of Job and Off-Job Crafting Changes during the COVID-19 Pandemic",
       "year": 2025,
-      "yearSource": "rug-reference",
+      "yearSource": "crossref-print",
       "journal": "Occupational Health Science",
-      "issns": [],
-      "sourceType": "RUG staff page",
+      "issns": [
+        "2367-0134",
+        "2367-0142"
+      ],
+      "sourceType": "journal",
       "publicationKind": "Journal",
       "rankableJournal": true,
       "publisher": "",
-      "url": "https://research.rug.nl/en/publications/c036e551-9924-4504-b2be-b84e1cf218b2",
+      "url": "https://openalex.org/W4407960598",
       "authors": [
-        "Morstatt, A. I.",
-        "Bauer, G. F.",
-        "de Bloom, J.",
-        "Roman, Z. J.",
-        "l, M.",
-        "Kerksieck, P."
+        "Anja Isabel Morstatt",
+        "Georg Friedrich Bauer",
+        "Jessica de Bloom",
+        "Zachary Joseph Roman",
+        "Martin Tušl",
+        "Philipp Kerksieck"
       ],
       "matchedPeople": [
         "JDB"
@@ -4825,13 +4875,13 @@
       "aip": 75.154,
       "aipJournal": "Occupational Health Science",
       "aipCategory": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH",
-      "aipMatchMethod": "title",
+      "aipMatchMethod": "issn",
       "subjects": [],
-      "source": "University of Groningen staff publication page",
+      "source": "OpenAlex public metadata",
       "evidence": [
-        "RUG staff publication page for Bloom, J. de lists this as a peer-reviewed journal publication.",
         "OpenAlex author matched to University of Groningen for Bloom, J. de",
-        "Crossref ORCID matched for Bloom, J. de"
+        "Crossref ORCID matched for Bloom, J. de",
+        "RUG staff publication page for Bloom, J. de lists this as a peer-reviewed journal publication."
       ],
       "provisional": true,
       "publicationDate": "2025-02-26",
@@ -7690,7 +7740,7 @@
       "title": "Entrepreneur coaches’ flow and well-being: the role of recovery",
       "year": 2024,
       "yearSource": "crossref-print",
-      "journal": "Coaching An International Journal of Theory Research and Practice",
+      "journal": "Coaching: An International Journal of Theory, Research and Practice",
       "issns": [
         "1752-1882",
         "1752-1890"
@@ -9269,7 +9319,7 @@
       "title": "Managerial stereotypes over time: the rise of feminine leadership",
       "year": 2023,
       "yearSource": "openalex",
-      "journal": "Gender in Management An International Journal",
+      "journal": "Gender in Management: An International Journal",
       "issns": [
         "1754-2413",
         "1754-2421"
@@ -9754,7 +9804,7 @@
       "title": "Does Auditor Resilience Mitigate the Effects of Multiple Team Memberships on Quality Threatening Behaviors?",
       "year": 2023,
       "yearSource": "openalex",
-      "journal": "Auditing A Journal of Practice & Theory",
+      "journal": "Auditing: A Journal of Practice & Theory",
       "issns": [
         "0278-0380",
         "1558-7991"
@@ -10150,7 +10200,7 @@
       "title": "Improving cross-functional teams’ effectiveness during supply chain disruptions: the importance of information scouting and internal integration",
       "year": 2022,
       "yearSource": "openalex",
-      "journal": "Supply Chain Management An International Journal",
+      "journal": "Supply Chain Management: An International Journal",
       "issns": [
         "1359-8546",
         "1758-6852"
@@ -11977,7 +12027,8 @@
       "yearSource": "openalex",
       "journal": "Die Unternehmung",
       "issns": [
-        "0042-059X"
+        "0042-059X",
+        "2942-318X"
       ],
       "sourceType": "journal",
       "publicationKind": "Journal",
@@ -12472,7 +12523,7 @@
       "title": "Resilience in interorganizational networks: dealing with day-to-day disruptions in critical infrastructures",
       "year": 2021,
       "yearSource": "openalex",
-      "journal": "Supply Chain Management An International Journal",
+      "journal": "Supply Chain Management: An International Journal",
       "issns": [
         "1359-8546",
         "1758-6852"
@@ -13138,7 +13189,7 @@
         "Silvana Mareva",
         "Mafalda F. Mascarenhas",
         "Lucy McGill",
-        "Sara Morales-Izquierdo",
+        "Sara Morales Izquierdo",
         "Bettina Moltrecht",
         "Tasja Sophie Mueller",
         "Marzia Musetti",
@@ -13720,64 +13771,12 @@
       "aipStatus": "matched"
     },
     {
-      "id": "doi:10.1177/23970022211004598",
-      "doi": "10.1177/23970022211004598",
-      "title": "Always on, never done? How the mind recovers after a stressful workday?",
-      "year": 2021,
-      "yearSource": "crossref-print",
-      "journal": "German Journal of Human Resource Management: Zeitschrift für Personalforschung",
-      "issns": [
-        "2397-0022",
-        "2397-0030"
-      ],
-      "sourceType": "journal-article",
-      "publicationKind": "Journal",
-      "rankableJournal": true,
-      "publisher": "SAGE Publications",
-      "url": "https://doi.org/10.1177/23970022211004598",
-      "authors": [
-        "Johannes Wendsche",
-        "Jessica de Bloom",
-        "Christine Syrek",
-        "Tim Vahle-Hinz"
-      ],
-      "matchedPeople": [
-        "JDB"
-      ],
-      "sourcePeople": [
-        "JDB"
-      ],
-      "aip": null,
-      "aipJournal": "",
-      "aipCategory": "",
-      "aipMatchMethod": "unmatched",
-      "subjects": [],
-      "source": "Crossref public metadata",
-      "evidence": [
-        "Crossref ORCID matched for Bloom, J. de",
-        "Reviewed editorial under the department editorial policy (data/editorial-publications.json)."
-      ],
-      "provisional": true,
-      "outputType": "Editorial",
-      "counted": false,
-      "display": false,
-      "publicationDate": "2021-03-24",
-      "publicationDateSource": "https://api.crossref.org/works/10.1177%2F23970022211004598",
-      "publicationDateType": "published-online",
-      "previousIds": [],
-      "topicFamilies": [
-        "people management practices"
-      ],
-      "aipComparable": false,
-      "aipStatus": "reviewed-not-in-aip-source"
-    },
-    {
       "id": "doi:10.1177/23970022211004599",
       "doi": "10.1177/23970022211004599",
       "title": "Recovery in occupational health psychology and human resource management research: An Interview with Prof. Sabine Sonnentag and Prof. Ute Stephan",
       "year": 2021,
       "yearSource": "crossref-print",
-      "journal": "German Journal of Human Resource Management Zeitschrift für Personalforschung",
+      "journal": "German Journal of Human Resource Management: Zeitschrift für Personalforschung",
       "issns": [
         "0179-6437",
         "1862-0000",
@@ -13830,6 +13829,58 @@
       ],
       "aipComparable": false,
       "aipStatus": "not-rankable"
+    },
+    {
+      "id": "doi:10.1177/23970022211004598",
+      "doi": "10.1177/23970022211004598",
+      "title": "Always on, never done? How the mind recovers after a stressful workday?",
+      "year": 2021,
+      "yearSource": "crossref-print",
+      "journal": "German Journal of Human Resource Management: Zeitschrift für Personalforschung",
+      "issns": [
+        "2397-0022",
+        "2397-0030"
+      ],
+      "sourceType": "journal-article",
+      "publicationKind": "Journal",
+      "rankableJournal": true,
+      "publisher": "SAGE Publications",
+      "url": "https://doi.org/10.1177/23970022211004598",
+      "authors": [
+        "Johannes Wendsche",
+        "Jessica de Bloom",
+        "Christine Syrek",
+        "Tim Vahle-Hinz"
+      ],
+      "matchedPeople": [
+        "JDB"
+      ],
+      "sourcePeople": [
+        "JDB"
+      ],
+      "aip": null,
+      "aipJournal": "",
+      "aipCategory": "",
+      "aipMatchMethod": "unmatched",
+      "subjects": [],
+      "source": "Crossref public metadata",
+      "evidence": [
+        "Crossref ORCID matched for Bloom, J. de",
+        "Reviewed editorial under the department editorial policy (data/editorial-publications.json)."
+      ],
+      "provisional": true,
+      "outputType": "Editorial",
+      "counted": false,
+      "display": false,
+      "publicationDate": "2021-03-24",
+      "publicationDateSource": "https://api.crossref.org/works/10.1177%2F23970022211004598",
+      "publicationDateType": "published-online",
+      "previousIds": [],
+      "topicFamilies": [
+        "people management practices"
+      ],
+      "aipComparable": false,
+      "aipStatus": "reviewed-not-in-aip-source"
     },
     {
       "id": "doi:10.3389/fpsyg.2021.784844",
@@ -19187,7 +19238,7 @@
     {
       "id": "doi:10.5117/mab.91.24054",
       "doi": "10.5117/mab.91.24054",
-      "title": "FAR Research Project: The effects of multiple team memberships on individual auditors' performance",
+      "title": "FAR Research project The effects of multiple team memberships on individual auditors’ performance",
       "year": 2017,
       "yearSource": "openalex",
       "journal": "Maandblad Voor Accountancy en Bedrijfseconomie",
@@ -19203,7 +19254,8 @@
       "authors": [
         "Reggy B. H. Hooghiemstra",
         "Floor A. Rink",
-        "Dennis B. Veltrop"
+        "Dennis B. Veltrop",
+        "Julia Wijnmaalen"
       ],
       "matchedPeople": [
         "FR"
@@ -21532,7 +21584,7 @@
       "title": "How newcomers influence group utilization of their knowledge: Integrating versus differentiating strategies.",
       "year": 2015,
       "yearSource": "openalex",
-      "journal": "Group Dynamics Theory Research and Practice",
+      "journal": "Group Dynamics: Theory, Research, and Practice",
       "issns": [
         "1089-2699",
         "1930-7802"

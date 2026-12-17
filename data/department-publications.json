@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedOn": "2026-12-10",
+    "generatedOn": "2026-12-17",
     "rostersCheckedOn": "2026-09-07",
     "people": 512,
     "pagesChecked": 515,
-    "pagesFailed": 146,
+    "pagesFailed": 144,
     "mergedWorkVersions": 1,
     "fromYear": 2005,
     "method": "Unique journal publications linked to current departmental rosters, including PhD students and all staff ranks. One count per paper per department. Joint papers count once in each participating department. Historical affiliations are not reconstructed.",
@@ -258,7 +258,7 @@
       "recordsWithoutRetainedPeople": 99
     },
     "comparisonAudit": {
-      "generatedOn": "2026-12-10",
+      "generatedOn": "2026-12-17",
       "fairComparisonEstablished": false,
       "reasons": [
         "Publication capture differs by department; many public profiles expose a short selection.",
@@ -268,8 +268,8 @@
       ],
       "aipSourceSha256": "fbf3696440ffc8cbf781f319d5dd67ac62ce0a49e38f98fe2d2931e81ff257f9",
       "aipMatchMethods": {
-        "title": 640,
-        "issn": 2821,
+        "title": 642,
+        "issn": 2822,
         "unmatched": 573,
         "title-alias": 3,
         "excluded-doi-mismatch": 2
@@ -1216,21 +1216,26 @@
           "id": "work:c877b2ffd6dd90fe110f",
           "title": "Assessing the feasibility of power-to-hydrogen pathways in the Netherlands’ industrial clusters: A techno-economic analysis for 2024, 2030, and 2050",
           "reason": "Verified duplicate source record; counted once as doi:10.1016/j.ijhydene.2026.155791. Exact institutional Pure UUID links the previously DOI-less row to this DOI. Both source records are retained; count the canonical DOI once. https://research.rug.nl/en/publications/d6af2209-58b4-4634-9dc2-ae36de23cbb8"
+        },
+        {
+          "id": "work:ba7facf06685bdd63be0",
+          "title": "‘It’s very un-Dutch’: cultural misrecognition and hiring disparities among second-generation migrants in the Netherlands",
+          "reason": "Verified duplicate source record; counted once as doi:10.1080/1369183x.2026.2768100. The official Pure record has the exact stored Pure UUID and assigns this DOI, with both authors' ORCIDs. The staff-page row lacks the DOI; retain the raw row and count the canonical DOI once. https://research.rug.nl/en/publications/0c0b572e-7ae8-42ac-bf1b-cc94cb96ac30 https://pure.rug.nl/ws/oai?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:pure.rug.nl:publications/0c0b572e-7ae8-42ac-bf1b-cc94cb96ac30 https://www.rug.nl/staff/a.yin/research?lang=en"
         }
       ],
       "yearBasisCounts": {
-        "official-reference": 930,
+        "official-reference": 932,
         "publisher-issue": 2638,
         "reviewed-official-record": 71,
         "publisher-first-publication": 290,
-        "stored-unverified": 107,
+        "stored-unverified": 108,
         "publisher-override": 1,
         "reviewed-original-issue": 2
       },
       "doiTitleChecks": {
-        "no-doi": 821,
+        "no-doi": 823,
         "title-agreement": 2957,
-        "unavailable": 259,
+        "unavailable": 260,
         "excluded-mismatch": 2
       },
       "comparisonCohort": {
@@ -24839,8 +24844,8 @@
       "affiliated": false,
       "appointmentSection": "phd",
       "role": "",
-      "publicationPageStatus": 404,
-      "publicationPageArticles": null,
+      "publicationPageStatus": 200,
+      "publicationPageArticles": 1,
       "comparisonEligible": false,
       "comparisonRole": "PhD student",
       "comparisonRoleCategory": "phd",
@@ -24884,8 +24889,8 @@
       "affiliated": false,
       "appointmentSection": "phd",
       "role": "",
-      "publicationPageStatus": 404,
-      "publicationPageArticles": null,
+      "publicationPageStatus": 200,
+      "publicationPageArticles": 1,
       "comparisonEligible": false,
       "comparisonRole": "PhD Candidate",
       "comparisonRoleCategory": "phd",
@@ -32712,19 +32717,19 @@
       "title": "Crafting for Health: A Longitudinal Study of Job and Off-Job Crafting Changes during the COVID-19 Pandemic",
       "year": 2025,
       "doi": "10.1007/s41542-025-00222-5",
-      "url": "https://research.rug.nl/en/publications/c036e551-9924-4504-b2be-b84e1cf218b2",
+      "url": "https://openalex.org/W4407960598",
       "journal": "Occupational Health Science",
       "people": [
         "hrmob-j-de-bloom"
       ],
       "aip": 75.154,
       "authors": [
-        "Morstatt, A. I.",
-        "Bauer, G. F.",
-        "de Bloom, J.",
-        "Roman, Z. J.",
-        "l, M.",
-        "Kerksieck, P."
+        "Anja Isabel Morstatt",
+        "Georg Friedrich Bauer",
+        "Jessica de Bloom",
+        "Zachary Joseph Roman",
+        "Martin Tušl",
+        "Philipp Kerksieck"
       ],
       "departments": [
         "HRM&OB"
@@ -42672,7 +42677,7 @@
       "year": 2024,
       "doi": "10.1080/17521882.2024.2332188",
       "url": "https://openalex.org/W4393143936",
-      "journal": "Coaching An International Journal of Theory Research and Practice",
+      "journal": "Coaching: An International Journal of Theory, Research and Practice",
       "people": [
         "hrmob-j-de-bloom"
       ],
@@ -51235,7 +51240,7 @@
       "year": 2023,
       "doi": "10.2308/ajpt-2020-022",
       "url": "https://openalex.org/W4382653833",
-      "journal": "Auditing A Journal of Practice & Theory",
+      "journal": "Auditing: A Journal of Practice & Theory",
       "people": [
         "acc-db-veltrop",
         "acc-rbh-hooghiemstra",
@@ -53370,7 +53375,7 @@
       "year": 2023,
       "doi": "10.1108/gm-10-2022-0331",
       "url": "https://openalex.org/W4364379360",
-      "journal": "Gender in Management An International Journal",
+      "journal": "Gender in Management: An International Journal",
       "people": [
         "gem-jh-garretsen",
         "hrmob-ji-stoker"
@@ -61234,7 +61239,7 @@
       "year": 2022,
       "doi": "10.1108/scm-06-2022-0243",
       "url": "https://openalex.org/W4313230543",
-      "journal": "Supply Chain Management An International Journal",
+      "journal": "Supply Chain Management: An International Journal",
       "people": [
         "hrmob-ta-de-vries",
         "ops-dp-van-donk"
@@ -72956,7 +72961,7 @@
       "year": 2021,
       "doi": "10.1108/scm-03-2021-0136",
       "url": "https://openalex.org/W3192430835",
-      "journal": "Supply Chain Management An International Journal",
+      "journal": "Supply Chain Management: An International Journal",
       "people": [
         "hrmob-ta-de-vries",
         "ops-dp-van-donk"
@@ -74085,7 +74090,7 @@
         "Silvana Mareva",
         "Mafalda F. Mascarenhas",
         "Lucy McGill",
-        "Sara Morales-Izquierdo",
+        "Sara Morales Izquierdo",
         "Bettina Moltrecht",
         "Tasja Sophie Mueller",
         "Marzia Musetti",
@@ -92499,7 +92504,7 @@
     },
     {
       "id": "doi:10.5117/mab.91.24054",
-      "title": "FAR Research Project: The effects of multiple team memberships on individual auditors' performance",
+      "title": "FAR Research project The effects of multiple team memberships on individual auditors’ performance",
       "year": 2017,
       "doi": "10.5117/mab.91.24054",
       "url": "https://openalex.org/W2789555561",
@@ -92513,7 +92518,8 @@
       "authors": [
         "Reggy B. H. Hooghiemstra",
         "Floor A. Rink",
-        "Dennis B. Veltrop"
+        "Dennis B. Veltrop",
+        "Julia Wijnmaalen"
       ],
       "departments": [
         "Accounting",
@@ -102454,7 +102460,7 @@
       "year": 2015,
       "doi": "10.1037/gdn0000024",
       "url": "https://openalex.org/W2509512579",
-      "journal": "Group Dynamics Theory Research and Practice",
+      "journal": "Group Dynamics: Theory, Research, and Practice",
       "people": [
         "hrmob-fa-rink"
       ],
@@ -158796,7 +158802,13 @@
       "comparisonYearBasis": "reviewed-official-record",
       "comparisonYearSource": "https://api.crossref.org/works/10.1080%2F1369183X.2026.2768100",
       "aipJournal": "JOURNAL OF ETHNIC AND MIGRATION STUDIES",
-      "aipMatchMethod": "issn"
+      "aipMatchMethod": "issn",
+      "reviewedDuplicateOfficialPeople": [
+        "eef-a-yin"
+      ],
+      "mergedSourceRecordIds": [
+        "work:ba7facf06685bdd63be0"
+      ]
     },
     {
       "id": "doi:10.5964/rpio.20799",
@@ -158889,6 +158901,109 @@
       "officialProfilePeople": [
         "mkt-l-wang"
       ]
+    },
+    {
+      "id": "work:08fb08c5596708e3b290",
+      "title": "State-owned enterprises spillover under imperfect competition",
+      "year": 2027,
+      "doi": "",
+      "url": "https://research.rug.nl/en/publications/36471991-dea9-4db9-a708-801188291e42",
+      "journal": "Journal of Corporate Finance",
+      "people": [
+        "eef-a-de-jong",
+        "eef-d-yan",
+        "eef-h-gonenc"
+      ],
+      "aip": 93.336,
+      "authors": [
+        "Yan, D.",
+        "Gonenc, H.",
+        "de Jong, A."
+      ],
+      "departments": [
+        "EEF"
+      ],
+      "doiTitleCheck": "no-doi",
+      "comparisonExclusionReason": "",
+      "countedInComparison": true,
+      "comparisonYear": 2027,
+      "comparisonYearBasis": "official-reference",
+      "comparisonYearSource": "https://www.rug.nl/staff/d.yan/research?lang=en",
+      "aipJournal": "JOURNAL OF CORPORATE FINANCE",
+      "aipMatchMethod": "title",
+      "officialProfilePeople": [
+        "eef-d-yan"
+      ]
+    },
+    {
+      "id": "doi:10.1007/s11199-026-01726-2",
+      "title": "Aggrieved Sexism: Conceptualizing and Measuring Radical Misogyny in the Manosphere Era",
+      "year": 2026,
+      "doi": "10.1007/s11199-026-01726-2",
+      "url": "https://doi.org/10.1007/s11199-026-01726-2",
+      "journal": "Sex Roles",
+      "people": [
+        "hrmob-mk-ryan"
+      ],
+      "aip": 89.967,
+      "authors": [
+        "Brooke Franklin-Paddock",
+        "Michael J. Platow",
+        "Michelle K. Ryan",
+        "Tegan Cruwys",
+        "Denise Ruggieri"
+      ],
+      "departments": [
+        "HRM&OB"
+      ],
+      "doiTitleCheck": "unavailable",
+      "comparisonExclusionReason": "",
+      "countedInComparison": true,
+      "comparisonYear": 2026,
+      "comparisonYearBasis": "stored-unverified",
+      "comparisonYearSource": "https://doi.org/10.1007/s11199-026-01726-2",
+      "aipJournal": "SEX ROLES",
+      "aipMatchMethod": "issn",
+      "officialProfilePeople": []
+    },
+    {
+      "id": "work:ba7facf06685bdd63be0",
+      "title": "‘It’s very un-Dutch’: cultural misrecognition and hiring disparities among second-generation migrants in the Netherlands",
+      "year": 2026,
+      "doi": "",
+      "url": "https://research.rug.nl/en/publications/0c0b572e-7ae8-42ac-bf1b-cc94cb96ac30",
+      "journal": "Journal of ethnic and migration studies",
+      "people": [
+        "eef-a-yin"
+      ],
+      "aip": 91.108,
+      "authors": [
+        "Yin, A.",
+        "Martínez-Ariño, J."
+      ],
+      "departments": [
+        "EEF"
+      ],
+      "doiTitleCheck": "no-doi",
+      "comparisonExclusionReason": "Verified duplicate source record; counted once as doi:10.1080/1369183x.2026.2768100. The official Pure record has the exact stored Pure UUID and assigns this DOI, with both authors' ORCIDs. The staff-page row lacks the DOI; retain the raw row and count the canonical DOI once. https://research.rug.nl/en/publications/0c0b572e-7ae8-42ac-bf1b-cc94cb96ac30 https://pure.rug.nl/ws/oai?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:pure.rug.nl:publications/0c0b572e-7ae8-42ac-bf1b-cc94cb96ac30 https://www.rug.nl/staff/a.yin/research?lang=en",
+      "countedInComparison": false,
+      "comparisonYear": 2026,
+      "comparisonYearBasis": "official-reference",
+      "comparisonYearSource": "https://www.rug.nl/staff/a.yin/research?lang=en",
+      "aipJournal": "JOURNAL OF ETHNIC AND MIGRATION STUDIES",
+      "aipMatchMethod": "title",
+      "officialProfilePeople": [
+        "eef-a-yin"
+      ],
+      "comparisonDuplicateOf": "doi:10.1080/1369183x.2026.2768100",
+      "duplicateSourceReview": {
+        "reason": "The official Pure record has the exact stored Pure UUID and assigns this DOI, with both authors' ORCIDs. The staff-page row lacks the DOI; retain the raw row and count the canonical DOI once.",
+        "sources": [
+          "https://research.rug.nl/en/publications/0c0b572e-7ae8-42ac-bf1b-cc94cb96ac30",
+          "https://pure.rug.nl/ws/oai?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:pure.rug.nl:publications/0c0b572e-7ae8-42ac-bf1b-cc94cb96ac30",
+          "https://www.rug.nl/staff/a.yin/research?lang=en"
+        ]
+      }
     }
   ]
 }

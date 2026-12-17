@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedOn": "2026-12-10",
+    "generatedOn": "2026-12-17",
     "source": "OpenAlex authorship institutions for counted dashboard publications",
-    "eligiblePublications": 785,
-    "cacheHits": 783,
+    "eligiblePublications": 786,
+    "cacheHits": 784,
     "fetched": 2,
-    "coveredPublications": 781,
+    "coveredPublications": 782,
     "missingCacheRecords": 0,
     "offline": false,
     "partnerCount": 851,
@@ -4918,7 +4918,7 @@
           ],
           "authors": [
             "Anja Isabel Morstatt",
-            "Georg F. Bauer",
+            "Georg Friedrich Bauer",
             "Zachary Joseph Roman",
             "Martin Tušl",
             "Philipp Kerksieck"
@@ -5636,7 +5636,7 @@
       "institution": "Australian National University",
       "country": "AU",
       "type": "education",
-      "publicationCount": 27,
+      "publicationCount": 28,
       "staffIds": [
         "JL",
         "MR"
@@ -5674,6 +5674,20 @@
         "Veljko Jovanović"
       ],
       "publications": [
+        {
+          "id": "doi:10.1007/s11199-026-01726-2",
+          "year": 2026,
+          "title": "Aggrieved Sexism: Conceptualizing and Measuring Radical Misogyny in the Manosphere Era",
+          "staffIds": [
+            "MR"
+          ],
+          "authors": [
+            "Brooke Franklin-Paddock",
+            "Michael J. Platow",
+            "Tegan Cruwys",
+            "Denise Ruggieri"
+          ]
+        },
         {
           "id": "doi:10.1080/17512786.2024.2441283",
           "year": 2026,
@@ -30802,44 +30816,6 @@
       ]
     },
     {
-      "id": "ch:zhaw zurich university of applied sciences",
-      "institution": "ZHAW Zurich University of Applied Sciences",
-      "country": "CH",
-      "type": "education",
-      "publicationCount": 2,
-      "staffIds": [
-        "JDB"
-      ],
-      "authors": [
-        "Rebecca Brauchli",
-        "Zachary Joseph Roman"
-      ],
-      "publications": [
-        {
-          "id": "doi:10.1007/s41542-025-00222-5",
-          "year": 2025,
-          "title": "Crafting for Health: A Longitudinal Study of Job and Off-Job Crafting Changes during the COVID-19 Pandemic",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Zachary Joseph Roman"
-          ]
-        },
-        {
-          "id": "doi:10.1186/s12889-024-18646-z",
-          "year": 2024,
-          "title": "A new perspective on balancing life domains: work–nonwork balance crafting",
-          "staffIds": [
-            "JDB"
-          ],
-          "authors": [
-            "Rebecca Brauchli"
-          ]
-        }
-      ]
-    },
-    {
       "id": "de:zeppelin universit t gemeinn tzige gmbh",
       "institution": "Zeppelin Universität gemeinnützige GmbH",
       "country": "DE",
@@ -44360,6 +44336,32 @@
           ],
           "authors": [
             "Maxwell Barranti"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch:zhaw zurich university of applied sciences",
+      "institution": "ZHAW Zurich University of Applied Sciences",
+      "country": "CH",
+      "type": "education",
+      "publicationCount": 1,
+      "staffIds": [
+        "JDB"
+      ],
+      "authors": [
+        "Rebecca Brauchli"
+      ],
+      "publications": [
+        {
+          "id": "doi:10.1186/s12889-024-18646-z",
+          "year": 2024,
+          "title": "A new perspective on balancing life domains: work–nonwork balance crafting",
+          "staffIds": [
+            "JDB"
+          ],
+          "authors": [
+            "Rebecca Brauchli"
           ]
         }
       ]

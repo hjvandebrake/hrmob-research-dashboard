@@ -10,9 +10,9 @@
       "Accounting": 71,
       "EEF": 138
     },
-    "generatedOn": "2026-12-10",
+    "generatedOn": "2026-12-17",
     "people": 528,
-    "publicationsChecked": 4323,
+    "publicationsChecked": 4324,
     "ambiguousNames": 0,
     "benchmarkLinksNotCorroborated": 588,
     "additionalBenchmarkLinks": 38,
@@ -19998,11 +19998,6 @@
         {
           "personId": "hrmob-j-de-bloom",
           "author": "Jessica de Bloom",
-          "method": "unique compatible author name"
-        },
-        {
-          "personId": "hrmob-j-de-bloom",
-          "author": "de Bloom, J.",
           "method": "unique compatible author name"
         }
       ]
@@ -83242,6 +83237,23 @@
       "doi": "10.1007/s11199-026-01663-0",
       "publicationIds": [
         "doi:10.1007/s11199-026-01663-0"
+      ],
+      "people": [
+        "hrmob-mk-ryan"
+      ],
+      "matches": [
+        {
+          "personId": "hrmob-mk-ryan",
+          "author": "Michelle K. Ryan",
+          "method": "unique compatible author name"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1007/s11199-026-01726-2",
+      "doi": "10.1007/s11199-026-01726-2",
+      "publicationIds": [
+        "doi:10.1007/s11199-026-01726-2"
       ],
       "people": [
         "hrmob-mk-ryan"
