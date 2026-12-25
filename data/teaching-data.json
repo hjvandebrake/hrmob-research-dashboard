@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedOn": "2026-12-17T10:42:00Z",
+    "generatedOn": "2026-12-25T07:13:28Z",
     "academicYear": "2026-2027",
     "source": "Public Ocasys course search, programme scheme, and course page API records.",
     "notes": [
@@ -38,7 +38,7 @@
     "courses": 27,
     "networkCourses": 25,
     "edges": 15,
-    "durationSeconds": 24.6,
+    "durationSeconds": 24.4,
     "errors": []
   },
   "records": [

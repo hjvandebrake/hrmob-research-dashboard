@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedOn": "2026-12-17",
-    "retainedPreviouslyVerifiedRecords": 422,
+    "generatedOn": "2026-12-25",
+    "retainedPreviouslyVerifiedRecords": 421,
     "sourceRequestErrors": 4,
     "publicationWindow": {
       "from": "1976-01-01",
-      "to": "2026-12-17"
+      "to": "2026-12-25"
     },
     "recentWindow": {
       "from": "2022-01-01",
-      "to": "2026-12-17"
+      "to": "2026-12-25"
     },
     "aipSourceFile": "2025-11-average-aip-20-24-without-formulas.xlsx",
     "aipMetric": "average AIP 2020-2024",
@@ -3326,7 +3326,7 @@
       "doi": "10.1037/apl0001399",
       "title": "How leaders respond to team time urgency diversity: A functional leadership perspective",
       "year": 2026,
-      "yearSource": "curated-reference",
+      "yearSource": "rug-reference",
       "journal": "Journal of Applied Psychology",
       "issns": [
         "1939-1854",
@@ -3359,6 +3359,7 @@
       "source": "Curated public web seed",
       "evidence": [
         "Publisher-deposited Crossref metadata verified 2026-09-18: https://api.crossref.org/works/10.1037/apl0001399; published online 2026-09-17. Gerben S. van der Vegt is the fourth of six authors; given name and middle initial match the curated GVV identity and OpenAlex links the work to his author profile. The five other authors are outside the curated core roster.",
+        "RUG staff publication page for Vegt, G.S. van der lists this as a peer-reviewed journal publication.",
         "OpenAlex author matched to University of Groningen for Vegt, G.S. van der"
       ],
       "provisional": true,
@@ -12673,6 +12674,50 @@
       "aipStatus": "matched"
     },
     {
+      "id": "doi:10.23668/psycharchives.4709",
+      "doi": "10.23668/psycharchives.4709",
+      "title": "Leaders as role models: Effects of leader job crafting on team and employee job crafting",
+      "year": 2021,
+      "yearSource": "openalex",
+      "journal": "Psychology Archives",
+      "issns": [],
+      "sourceType": "repository",
+      "publicationKind": "Repository / preprint / non-journal source",
+      "rankableJournal": false,
+      "publisher": "",
+      "url": "https://openalex.org/W3138708191",
+      "authors": [
+        "Miriam Arnold",
+        "Thomas Rigotti"
+      ],
+      "matchedPeople": [
+        "MA"
+      ],
+      "sourcePeople": [
+        "MA"
+      ],
+      "aip": null,
+      "aipJournal": "",
+      "aipCategory": "",
+      "aipMatchMethod": "unmatched",
+      "subjects": [],
+      "source": "OpenAlex public metadata",
+      "evidence": [
+        "OpenAlex author matched to University of Groningen for Arnold, M."
+      ],
+      "provisional": true,
+      "previousIds": [],
+      "topicFamilies": [
+        "teams and groups",
+        "leadership",
+        "job crafting"
+      ],
+      "counted": false,
+      "display": true,
+      "aipComparable": false,
+      "aipStatus": "not-rankable"
+    },
+    {
       "id": "doi:10.1177/09567976211015942",
       "doi": "10.1177/09567976211015942",
       "title": "When Helping Is Risky: The Behavioral and Neurobiological Trade-off of Social and Risk Preferences",
@@ -13574,7 +13619,7 @@
       "url": "https://openalex.org/W3207900038",
       "authors": [
         "Mikel Subiza‐Pérez",
-        "Tytti Pasanen",
+        "Tytti P. Pasanen",
         "Eleanor Ratcliffe",
         "Kate Lee",
         "Anna Bornioli",
@@ -14439,50 +14484,6 @@
       "topicFamilies": [
         "leadership",
         "identity and belonging"
-      ],
-      "counted": false,
-      "display": true,
-      "aipComparable": false,
-      "aipStatus": "not-rankable"
-    },
-    {
-      "id": "doi:10.23668/psycharchives.4709",
-      "doi": "10.23668/psycharchives.4709",
-      "title": "Leaders as role models: Effects of leader job crafting on team and employee job crafting",
-      "year": 2021,
-      "yearSource": "openalex",
-      "journal": "",
-      "issns": [],
-      "sourceType": "",
-      "publicationKind": "Unknown source",
-      "rankableJournal": false,
-      "publisher": "",
-      "url": "https://openalex.org/W3138708191",
-      "authors": [
-        "Miriam Arnold",
-        "Thomas Rigotti"
-      ],
-      "matchedPeople": [
-        "MA"
-      ],
-      "sourcePeople": [
-        "MA"
-      ],
-      "aip": null,
-      "aipJournal": "",
-      "aipCategory": "",
-      "aipMatchMethod": "unmatched",
-      "subjects": [],
-      "source": "OpenAlex public metadata",
-      "evidence": [
-        "OpenAlex author matched to University of Groningen for Arnold, M."
-      ],
-      "provisional": true,
-      "previousIds": [],
-      "topicFamilies": [
-        "teams and groups",
-        "leadership",
-        "job crafting"
       ],
       "counted": false,
       "display": true,
@@ -19361,7 +19362,7 @@
         "Liudmila Lipiäinen",
         "Jessica de Bloom",
         "Marjaana Sianoja",
-        "Tytti Pasanen",
+        "Tytti P. Pasanen",
         "Ulla M. Kinnunen"
       ],
       "matchedPeople": [
@@ -19724,7 +19725,7 @@
         "Thekla Morgenroth",
         "Floor A. Rink",
         "Janka Ireen Stoker",
-        "Kim Peters"
+        "Kim Olivia Peters"
       ],
       "matchedPeople": [
         "FR",
@@ -20040,7 +20041,7 @@
         "Kalevi Korpela",
         "Jessica de Bloom",
         "Marjaana Sianoja",
-        "Tytti Pasanen",
+        "Tytti P. Pasanen",
         "Ulla M. Kinnunen"
       ],
       "matchedPeople": [
@@ -20153,7 +20154,7 @@
         "Jason D. Dana",
         "Clintin P. Davis‐Stober",
         "Christilene du Plessis",
-        "Quentin F. Gronau",
+        "Quentin Frederik Gronau",
         "Andrew Hafenbrack",
         "Eko Yi Liao",
         "Alexander Ly",
@@ -20170,7 +20171,7 @@
         "Wendy L. Bedwell",
         "Victoria L. Brescoll",
         "Andrew Canavan",
-        "Jesse Chandler",
+        "Jesse J. Chandler",
         "Erik W. Cheries",
         "Sapna Cheryan",
         "Felix Cheung",
@@ -20197,7 +20198,7 @@
         "Timo P. Luoma",
         "Heidi Maibuecher",
         "Peter Meindl",
-        "Jennifer Miles",
+        "Jennifer M. Miles",
         "Alexandra A. Mislin",
         "Daniel C. Molden",
         "Matt S. Motyl",
@@ -20212,7 +20213,7 @@
         "Walter J. Sowden",
         "Daniel Storage",
         "Xiaomin Sun",
-        "Jay Joseph Van Bavel",
+        "Jay J. Van Bavel",
         "Anthony N. Washburn",
         "Cong Wei",
         "Erik Wilhelm Wetter",
@@ -20980,6 +20981,147 @@
       "display": true,
       "aipComparable": true,
       "aipStatus": "matched"
+    },
+    {
+      "id": "openalex:W2491373138",
+      "doi": "",
+      "title": "Formal and informal dimensions of compliance effectiveness",
+      "year": 2015,
+      "yearSource": "openalex",
+      "journal": "University of Groningen research database (University of Groningen / Centre for Information Technology)",
+      "issns": [],
+      "sourceType": "repository",
+      "publicationKind": "Repository / preprint / non-journal source",
+      "rankableJournal": false,
+      "publisher": "",
+      "url": "https://openalex.org/W2491373138",
+      "authors": [
+        "Melanie de Waal",
+        "Janka Ireen Stoker",
+        "Floor A. Rink"
+      ],
+      "matchedPeople": [
+        "FR",
+        "JS"
+      ],
+      "sourcePeople": [
+        "FR",
+        "JS"
+      ],
+      "aip": null,
+      "aipJournal": "",
+      "aipCategory": "",
+      "aipMatchMethod": "unmatched",
+      "subjects": [],
+      "source": "OpenAlex public metadata",
+      "evidence": [
+        "OpenAlex author matched to University of Groningen for Rink, F.A.",
+        "OpenAlex author matched to University of Groningen for Stoker, J.I."
+      ],
+      "provisional": true,
+      "previousIds": [],
+      "topicFamilies": [
+        "technology and AI"
+      ],
+      "counted": false,
+      "display": true,
+      "aipComparable": false,
+      "aipStatus": "not-rankable"
+    },
+    {
+      "id": "openalex:W2504053023",
+      "doi": "",
+      "title": "De formele en informele dimensies van compliance",
+      "year": 2015,
+      "yearSource": "openalex",
+      "journal": "University of Groningen research database (University of Groningen / Centre for Information Technology)",
+      "issns": [],
+      "sourceType": "repository",
+      "publicationKind": "Repository / preprint / non-journal source",
+      "rankableJournal": false,
+      "publisher": "",
+      "url": "https://openalex.org/W2504053023",
+      "authors": [
+        "Melanie de Waal",
+        "Janka Ireen Stoker",
+        "Floor A. Rink"
+      ],
+      "matchedPeople": [
+        "FR",
+        "JS"
+      ],
+      "sourcePeople": [
+        "FR",
+        "JS"
+      ],
+      "aip": null,
+      "aipJournal": "",
+      "aipCategory": "",
+      "aipMatchMethod": "unmatched",
+      "subjects": [],
+      "source": "OpenAlex public metadata",
+      "evidence": [
+        "OpenAlex author matched to University of Groningen for Rink, F.A.",
+        "OpenAlex author matched to University of Groningen for Stoker, J.I."
+      ],
+      "provisional": true,
+      "previousIds": [],
+      "topicFamilies": [
+        "technology and AI"
+      ],
+      "counted": false,
+      "display": true,
+      "aipComparable": false,
+      "aipStatus": "not-rankable"
+    },
+    {
+      "id": "doi:10.5553/tvt/187987052015006002006",
+      "doi": "10.5553/tvt/187987052015006002006",
+      "title": "De faal- en slaagfactoren voor leiderschap binnen toezichthouders",
+      "year": 2015,
+      "yearSource": "openalex",
+      "journal": "Tijdschrift voor Toezicht",
+      "issns": [
+        "1879-8705",
+        "1879-8713"
+      ],
+      "sourceType": "journal",
+      "publicationKind": "Journal",
+      "rankableJournal": true,
+      "publisher": "",
+      "url": "https://openalex.org/W2139710066",
+      "authors": [
+        "Janka Ireen Stoker",
+        "Floor A. Rink"
+      ],
+      "matchedPeople": [
+        "FR",
+        "JS"
+      ],
+      "sourcePeople": [
+        "FR",
+        "JS"
+      ],
+      "aip": null,
+      "aipJournal": "",
+      "aipCategory": "",
+      "aipMatchMethod": "unmatched",
+      "subjects": [],
+      "source": "OpenAlex public metadata",
+      "evidence": [
+        "OpenAlex author matched to University of Groningen for Rink, F.A.",
+        "OpenAlex author matched to University of Groningen for Stoker, J.I."
+      ],
+      "provisional": true,
+      "publicationDate": "2015-06",
+      "publicationDateSource": "https://api.crossref.org/works/10.5553%2Ftvt%2F187987052015006002006",
+      "publicationDateType": "published-print",
+      "previousIds": [],
+      "topicFamilies": [],
+      "counted": true,
+      "display": true,
+      "aipComparable": false,
+      "aipStatus": "reviewed-not-in-aip-source"
     },
     {
       "id": "doi:10.1016/j.leaqua.2014.12.004",
@@ -26675,7 +26817,7 @@
       "authors": [
         "Evert Van de Vliert",
         "Ståle Valvatne Einarsen",
-        "Martin Euwema",
+        "Martin Claes Euwema",
         "Onne Janssen"
       ],
       "matchedPeople": [
@@ -27832,7 +27974,7 @@
       "url": "https://openalex.org/W2110926910",
       "authors": [
         "Onne Janssen",
-        "Jelle Prins"
+        "Jelle T. Prins"
       ],
       "matchedPeople": [
         "OJ"
@@ -30555,54 +30697,6 @@
       "aipStatus": "matched"
     },
     {
-      "id": "openalex:W1797865479",
-      "doi": "",
-      "title": "De samenhang tussen werkstress, coping en burn-out bij fysiotherapeuten. / The relationship between work stress and concomitant symptoms of burn-out in physiotherapists.",
-      "year": 2000,
-      "yearSource": "openalex",
-      "journal": "gedrag en gezondheid",
-      "issns": [
-        "0921-5360",
-        "1876-8733"
-      ],
-      "sourceType": "journal",
-      "publicationKind": "Out-of-scope / possible same-name record",
-      "rankableJournal": false,
-      "publisher": "",
-      "url": "https://openalex.org/W1797865479",
-      "authors": [
-        "Thomas Arend De Vries",
-        "Johan Hoogstraten"
-      ],
-      "matchedPeople": [
-        "TDV"
-      ],
-      "sourcePeople": [
-        "TDV"
-      ],
-      "aip": null,
-      "aipJournal": "",
-      "aipCategory": "",
-      "aipMatchMethod": "unmatched",
-      "subjects": [],
-      "source": "OpenAlex public metadata",
-      "evidence": [
-        "OpenAlex author matched to University of Groningen for Vries, T.A. de",
-        "Public-source review: Identity hold: this 2000 gedrag en gezondheid article on burnout in physiotherapists is linked to Thom de Vries only through an OpenAlex author/affiliation match. No publisher, Pure or ORCID evidence identifies the HRM&OB researcher as its author, and earlier builds stored it as an uncounted non-journal record. Not counted under the strict author-identity rule. Source: https://openalex.org/W1797865479"
-      ],
-      "provisional": true,
-      "reviewHold": true,
-      "counted": false,
-      "display": false,
-      "previousIds": [],
-      "topicFamilies": [
-        "stress and strain",
-        "crisis and resilience"
-      ],
-      "aipComparable": false,
-      "aipStatus": "not-rankable"
-    },
-    {
       "id": "doi:10.1348/096317900167038",
       "doi": "10.1348/096317900167038",
       "title": "Job demands, perceptions of effort‐reward fairness and innovative work behaviour",
@@ -30885,6 +30979,57 @@
       "provisional": true,
       "previousIds": [],
       "topicFamilies": [
+        "conflict"
+      ],
+      "counted": true,
+      "display": true,
+      "aipComparable": true,
+      "aipStatus": "matched"
+    },
+    {
+      "id": "doi:10.1177/014920639902500201",
+      "doi": "10.1177/014920639902500201",
+      "title": "How Task and Person Conflict Shape the Role of Positive Interdependence in Management Teams",
+      "year": 1999,
+      "yearSource": "openalex",
+      "journal": "Journal of Management",
+      "issns": [
+        "0149-2063",
+        "1557-1211"
+      ],
+      "sourceType": "journal",
+      "publicationKind": "Journal",
+      "rankableJournal": true,
+      "publisher": "",
+      "url": "https://openalex.org/W2153978150",
+      "authors": [
+        "Onne Janssen",
+        "Evert Van de Vliert",
+        "Christian Veenstra"
+      ],
+      "matchedPeople": [
+        "OJ"
+      ],
+      "sourcePeople": [
+        "OJ"
+      ],
+      "aip": 98.808,
+      "aipJournal": "JOURNAL OF MANAGEMENT",
+      "aipCategory": "PSYCHOLOGY, APPLIED",
+      "aipMatchMethod": "issn",
+      "subjects": [],
+      "source": "OpenAlex public metadata",
+      "evidence": [
+        "OpenAlex author matched to University of Groningen for Janssen, O."
+      ],
+      "provisional": true,
+      "publicationDate": "1999-04-01",
+      "publicationDateSource": "https://api.crossref.org/works/10.1177%2F014920639902500201",
+      "publicationDateType": "published-online",
+      "previousIds": [],
+      "topicFamilies": [
+        "teams and groups",
+        "collaboration and coordination",
         "conflict"
       ],
       "counted": true,
@@ -31262,6 +31407,54 @@
       "display": true,
       "aipComparable": true,
       "aipStatus": "matched"
+    },
+    {
+      "id": "openalex:W1797865479",
+      "doi": "",
+      "title": "De samenhang tussen werkstress, coping en burn-out bij fysiotherapeuten. / The relationship between work stress and concomitant symptoms of burn-out in physiotherapists.",
+      "year": 2000,
+      "yearSource": "openalex",
+      "journal": "gedrag en gezondheid",
+      "issns": [
+        "0921-5360",
+        "1876-8733"
+      ],
+      "sourceType": "journal",
+      "publicationKind": "Out-of-scope / possible same-name record",
+      "rankableJournal": false,
+      "publisher": "",
+      "url": "https://openalex.org/W1797865479",
+      "authors": [
+        "Thomas Arend De Vries",
+        "Johan Hoogstraten"
+      ],
+      "matchedPeople": [
+        "TDV"
+      ],
+      "sourcePeople": [
+        "TDV"
+      ],
+      "aip": null,
+      "aipJournal": "",
+      "aipCategory": "",
+      "aipMatchMethod": "unmatched",
+      "subjects": [],
+      "source": "OpenAlex public metadata",
+      "evidence": [
+        "OpenAlex author matched to University of Groningen for Vries, T.A. de",
+        "Public-source review: Identity hold: this 2000 gedrag en gezondheid article on burnout in physiotherapists is linked to Thom de Vries only through an OpenAlex author/affiliation match. No publisher, Pure or ORCID evidence identifies the HRM&OB researcher as its author, and earlier builds stored it as an uncounted non-journal record. Not counted under the strict author-identity rule. Source: https://openalex.org/W1797865479"
+      ],
+      "provisional": true,
+      "reviewHold": true,
+      "counted": false,
+      "display": false,
+      "previousIds": [],
+      "topicFamilies": [
+        "stress and strain",
+        "crisis and resilience"
+      ],
+      "aipComparable": false,
+      "aipStatus": "not-rankable"
     },
     {
       "id": "doi:10.5465/20159587",
@@ -50014,57 +50207,6 @@
       "aipStatus": "matched"
     },
     {
-      "id": "doi:10.1177/014920639902500201",
-      "doi": "10.1177/014920639902500201",
-      "title": "How Task and Person Conflict Shape the Role of Positive Interdependence in Management Teams",
-      "year": 1999,
-      "yearSource": "openalex",
-      "journal": "Journal of Management",
-      "issns": [
-        "0149-2063",
-        "1557-1211"
-      ],
-      "sourceType": "journal",
-      "publicationKind": "Journal",
-      "rankableJournal": true,
-      "publisher": "",
-      "url": "https://openalex.org/W4254029704",
-      "authors": [
-        "Onne Janssen",
-        "Even Van De Vliert",
-        "Christian Veenstra"
-      ],
-      "matchedPeople": [
-        "OJ"
-      ],
-      "sourcePeople": [
-        "OJ"
-      ],
-      "aip": 98.808,
-      "aipJournal": "JOURNAL OF MANAGEMENT",
-      "aipCategory": "PSYCHOLOGY, APPLIED",
-      "aipMatchMethod": "issn",
-      "subjects": [],
-      "source": "OpenAlex public metadata",
-      "evidence": [
-        "OpenAlex author matched to University of Groningen for Janssen, O."
-      ],
-      "provisional": true,
-      "previousIds": [],
-      "publicationDate": "1999-04-01",
-      "publicationDateSource": "https://api.crossref.org/works/10.1177%2F014920639902500201",
-      "publicationDateType": "published-online",
-      "topicFamilies": [
-        "teams and groups",
-        "collaboration and coordination",
-        "conflict"
-      ],
-      "counted": true,
-      "display": true,
-      "aipComparable": true,
-      "aipStatus": "matched"
-    },
-    {
       "id": "doi:10.1006/jesp.1998.1374",
       "doi": "10.1006/jesp.1998.1374",
       "title": "Persistence of Brainstorming Groups: How Do People Know When to Stop?",
@@ -52256,53 +52398,6 @@
       "aipComparable": false,
       "aipStatus": "not-rankable",
       "previousIds": []
-    },
-    {
-      "id": "doi:10.5553/tvt/187987052015006002006",
-      "doi": "10.5553/tvt/187987052015006002006",
-      "title": "De faal- en slaagfactoren voor leiderschap binnen toezichthouders",
-      "year": 2015,
-      "yearSource": "openalex",
-      "journal": "Tijdschrift voor Toezicht",
-      "issns": [
-        "1879-8705",
-        "1879-8713"
-      ],
-      "sourceType": "journal",
-      "publicationKind": "Journal",
-      "rankableJournal": true,
-      "publisher": "",
-      "url": "https://openalex.org/W2139710066",
-      "authors": [
-        "Janka I. Stoker",
-        "Floor Rink"
-      ],
-      "matchedPeople": [
-        "FR",
-        "JS"
-      ],
-      "sourcePeople": [
-        "JS"
-      ],
-      "aip": null,
-      "aipJournal": "",
-      "aipCategory": "",
-      "aipMatchMethod": "unmatched",
-      "subjects": [],
-      "source": "OpenAlex public metadata",
-      "evidence": [
-        "OpenAlex author matched to University of Groningen for Stoker, J.I."
-      ],
-      "provisional": true,
-      "topicFamilies": [],
-      "counted": true,
-      "display": true,
-      "aipComparable": false,
-      "aipStatus": "reviewed-not-in-aip-source",
-      "previousIds": [],
-      "publicationDate": "2015-06",
-      "publicationDateSource": "https://api.crossref.org/works/10.5553%2Ftvt%2F187987052015006002006",
-      "publicationDateType": "published-print"
     },
     {
       "id": "doi:10.1016/j.copsyc.2015.03.029",

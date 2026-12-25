@@ -6,10 +6,41 @@
     "currentProjectsGeneratedOn": "2026-08-11",
     "currentProjectsSourceNote": "Current/ongoing PhD status and supervisor mappings are based on the local workbook overzicht OB PhDs_Joost.xlsx provided on 2026-06-23 and subsequent staff-submitted corrections. Public RUG PhD candidate pages provide source support for candidate and project-title details.",
     "currentProjectsScope": "Current/ongoing PhD projects supervised by supplied department members; defended theses remain in theses[].",
-    "reviewedOn": "2026-11-12",
-    "currentProjectsReviewedOn": "2026-11-24"
+    "reviewedOn": "2026-12-24",
+    "currentProjectsReviewedOn": "2026-12-24"
   },
   "theses": [
+    {
+      "id": "phd-paryono-2026-multiple-roles",
+      "year": 2026,
+      "defenseDate": "2026-12-03",
+      "candidate": "Herman Paryono",
+      "title": "Multiple Roles in Our Lives: Examining the Influences of Role Integration Behaviors Within a Typical Workday on Well-Being and Role Performance",
+      "institution": "University of Groningen",
+      "department": "Organisational Behaviour",
+      "roles": [
+        {
+          "personId": "JDB",
+          "role": "Supervisor"
+        },
+        {
+          "personId": "JVB",
+          "role": "Co-supervisor"
+        },
+        {
+          "personId": "TDV",
+          "role": "Co-supervisor"
+        }
+      ],
+      "sourceLabel": "RUG research output listing",
+      "sourceUrl": "https://www.rug.nl/staff/h.y.paryono/research?lang=en",
+      "sourceCheckedOn": "2026-12-24",
+      "additionalSourceUrls": [
+        "https://www.rug.nl/research/gradschool-economics-and-business/phd-programme/promoties-overzicht?hfId=125253&lang=en",
+        "https://www.rug.nl/staff/h.y.paryono/?lang=en"
+      ],
+      "sourceNote": "Checked after the ceremony date: the official listing dates the internal thesis 3 December 2026, the ceremony page names the supervisors, and the staff profile changed from PhD researcher to postdoctoral researcher between 17 and 24 December 2026."
+    },
     {
       "id": "phd-fastje-2026-social-context",
       "year": 2026,
@@ -871,7 +902,7 @@
           "slot": "Promotor"
         },
         {
-          "name": "a.c.homan@uva.nl",
+          "name": "Astrid Homan (University of Amsterdam)",
           "role": "Co-supervisor",
           "slot": "Supervisor 2",
           "kind": "external",
@@ -976,7 +1007,7 @@
           "slot": "Supervisor 2"
         },
         {
-          "name": "k.n.veth@pl.hanze.nl",
+          "name": "Klaske Veth (Hanze University of Applied Sciences)",
           "role": "Co-supervisor",
           "slot": "Supervisor 3",
           "kind": "external",
@@ -1013,38 +1044,6 @@
       "sourceLabel": "RUG OB PhD candidates page",
       "sourceUrl": "https://www.rug.nl/research/hrm-ob/people/hrmobphdcandidates?lang=en",
       "profileUrl": "",
-      "notes": [
-        "Project title from the RUG OB PhD candidates page.",
-        "Current-project indication and supervisor mapping from overzicht OB PhDs_Joost.xlsx, with explicit completed-candidate exclusions applied."
-      ]
-    },
-    {
-      "id": "current-phd-herman-paryono",
-      "candidate": "Herman Paryono",
-      "displayCandidate": "Paryono, Herman",
-      "title": "Toward a theory of multiple-role configurations",
-      "titleStatus": "listed",
-      "status": "ongoing",
-      "roles": [
-        {
-          "personId": "JDB",
-          "role": "Promotor",
-          "slot": "Promotor"
-        },
-        {
-          "personId": "JVB",
-          "role": "Co-supervisor",
-          "slot": "Supervisor 2"
-        },
-        {
-          "personId": "TDV",
-          "role": "Co-supervisor",
-          "slot": "Supervisor 3"
-        }
-      ],
-      "sourceLabel": "RUG OB PhD candidates page",
-      "sourceUrl": "https://www.rug.nl/research/hrm-ob/people/hrmobphdcandidates?lang=en",
-      "profileUrl": "https://www.rug.nl/staff/h.y.paryono/",
       "notes": [
         "Project title from the RUG OB PhD candidates page.",
         "Current-project indication and supervisor mapping from overzicht OB PhDs_Joost.xlsx, with explicit completed-candidate exclusions applied."

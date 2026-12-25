@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedOn": "2026-12-17",
+    "generatedOn": "2026-12-25",
     "rostersCheckedOn": "2026-09-07",
     "people": 512,
     "pagesChecked": 515,
@@ -258,7 +258,7 @@
       "recordsWithoutRetainedPeople": 99
     },
     "comparisonAudit": {
-      "generatedOn": "2026-12-17",
+      "generatedOn": "2026-12-25",
       "fairComparisonEstablished": false,
       "reasons": [
         "Publication capture differs by department; many public profiles expose a short selection.",
@@ -69748,7 +69748,7 @@
       "aip": 93.128,
       "authors": [
         "Mikel Subiza‐Pérez",
-        "Tytti Pasanen",
+        "Tytti P. Pasanen",
         "Eleanor Ratcliffe",
         "Kate Lee",
         "Anna Bornioli",
@@ -93617,7 +93617,7 @@
         "Liudmila Lipiäinen",
         "Jessica de Bloom",
         "Marjaana Sianoja",
-        "Tytti Pasanen",
+        "Tytti P. Pasanen",
         "Ulla M. Kinnunen"
       ],
       "departments": [
@@ -97204,7 +97204,7 @@
         "Thekla Morgenroth",
         "Floor A. Rink",
         "Janka Ireen Stoker",
-        "Kim Peters"
+        "Kim Olivia Peters"
       ],
       "departments": [
         "HRM&OB"
@@ -98361,7 +98361,7 @@
         "Kalevi Korpela",
         "Jessica de Bloom",
         "Marjaana Sianoja",
-        "Tytti Pasanen",
+        "Tytti P. Pasanen",
         "Ulla M. Kinnunen"
       ],
       "departments": [
@@ -99919,7 +99919,7 @@
         "Jason D. Dana",
         "Clintin P. Davis‐Stober",
         "Christilene du Plessis",
-        "Quentin F. Gronau",
+        "Quentin Frederik Gronau",
         "Andrew Hafenbrack",
         "Eko Yi Liao",
         "Alexander Ly",
@@ -99936,7 +99936,7 @@
         "Wendy L. Bedwell",
         "Victoria L. Brescoll",
         "Andrew Canavan",
-        "Jesse Chandler",
+        "Jesse J. Chandler",
         "Erik W. Cheries",
         "Sapna Cheryan",
         "Felix Cheung",
@@ -99963,7 +99963,7 @@
         "Timo P. Luoma",
         "Heidi Maibuecher",
         "Peter Meindl",
-        "Jennifer Miles",
+        "Jennifer M. Miles",
         "Alexandra A. Mislin",
         "Daniel C. Molden",
         "Matt S. Motyl",
@@ -99978,7 +99978,7 @@
         "Walter J. Sowden",
         "Daniel Storage",
         "Xiaomin Sun",
-        "Jay Joseph Van Bavel",
+        "Jay J. Van Bavel",
         "Anthony N. Washburn",
         "Cong Wei",
         "Erik Wilhelm Wetter",
@@ -101454,8 +101454,8 @@
       ],
       "aip": null,
       "authors": [
-        "Janka I. Stoker",
-        "Floor Rink"
+        "Janka Ireen Stoker",
+        "Floor A. Rink"
       ],
       "departments": [
         "HRM&OB"
@@ -124233,7 +124233,7 @@
       "authors": [
         "Evert Van de Vliert",
         "Ståle Valvatne Einarsen",
-        "Martin Euwema",
+        "Martin Claes Euwema",
         "Onne Janssen"
       ],
       "departments": [
@@ -132112,7 +132112,7 @@
       "aip": 93.287,
       "authors": [
         "Onne Janssen",
-        "Jelle Prins"
+        "Jelle T. Prins"
       ],
       "departments": [
         "HRM&OB"
@@ -136511,7 +136511,7 @@
       "title": "How Task and Person Conflict Shape the Role of Positive Interdependence in Management Teams",
       "year": 1999,
       "doi": "10.1177/014920639902500201",
-      "url": "https://openalex.org/W4254029704",
+      "url": "https://openalex.org/W2153978150",
       "journal": "Journal of Management",
       "people": [
         "hrmob-o-janssen"
@@ -136519,7 +136519,7 @@
       "aip": 98.808,
       "authors": [
         "Onne Janssen",
-        "Even Van De Vliert",
+        "Evert Van de Vliert",
         "Christian Veenstra"
       ],
       "departments": [

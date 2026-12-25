@@ -10,9 +10,9 @@
       "Accounting": 71,
       "EEF": 138
     },
-    "generatedOn": "2026-12-17",
+    "generatedOn": "2026-12-25",
     "people": 528,
-    "publicationsChecked": 4324,
+    "publicationsChecked": 4326,
     "ambiguousNames": 0,
     "benchmarkLinksNotCorroborated": 588,
     "additionalBenchmarkLinks": 38,
@@ -59172,6 +59172,16 @@
           "personId": "hrmob-fa-rink",
           "author": "Floor Rink",
           "method": "unique compatible author name"
+        },
+        {
+          "personId": "hrmob-ji-stoker",
+          "author": "Janka Ireen Stoker",
+          "method": "unique compatible author name"
+        },
+        {
+          "personId": "hrmob-fa-rink",
+          "author": "Floor A. Rink",
+          "method": "unique compatible author name"
         }
       ]
     },
@@ -84690,6 +84700,23 @@
       ]
     },
     {
+      "id": "doi:10.23668/psycharchives.4709",
+      "doi": "10.23668/psycharchives.4709",
+      "publicationIds": [
+        "doi:10.23668/psycharchives.4709"
+      ],
+      "people": [
+        "hrmob-m-arnold"
+      ],
+      "matches": [
+        {
+          "personId": "hrmob-m-arnold",
+          "author": "Miriam Arnold",
+          "method": "unique compatible author name"
+        }
+      ]
+    },
+    {
       "id": "doi:10.1177/09567976211015942",
       "doi": "10.1177/09567976211015942",
       "publicationIds": [
@@ -84863,23 +84890,6 @@
         {
           "personId": "hrmob-ji-stoker",
           "author": "Janka Ireen Stoker",
-          "method": "unique compatible author name"
-        }
-      ]
-    },
-    {
-      "id": "doi:10.23668/psycharchives.4709",
-      "doi": "10.23668/psycharchives.4709",
-      "publicationIds": [
-        "doi:10.23668/psycharchives.4709"
-      ],
-      "people": [
-        "hrmob-m-arnold"
-      ],
-      "matches": [
-        {
-          "personId": "hrmob-m-arnold",
-          "author": "Miriam Arnold",
           "method": "unique compatible author name"
         }
       ]
@@ -85511,6 +85521,52 @@
         {
           "personId": "hrmob-ji-stoker",
           "author": "Janka Ireen Stoker",
+          "method": "unique compatible author name"
+        }
+      ]
+    },
+    {
+      "id": "openalex:W2491373138",
+      "doi": "",
+      "publicationIds": [
+        "openalex:W2491373138"
+      ],
+      "people": [
+        "hrmob-ji-stoker",
+        "hrmob-fa-rink"
+      ],
+      "matches": [
+        {
+          "personId": "hrmob-ji-stoker",
+          "author": "Janka Ireen Stoker",
+          "method": "unique compatible author name"
+        },
+        {
+          "personId": "hrmob-fa-rink",
+          "author": "Floor A. Rink",
+          "method": "unique compatible author name"
+        }
+      ]
+    },
+    {
+      "id": "openalex:W2504053023",
+      "doi": "",
+      "publicationIds": [
+        "openalex:W2504053023"
+      ],
+      "people": [
+        "hrmob-ji-stoker",
+        "hrmob-fa-rink"
+      ],
+      "matches": [
+        {
+          "personId": "hrmob-ji-stoker",
+          "author": "Janka Ireen Stoker",
+          "method": "unique compatible author name"
+        },
+        {
+          "personId": "hrmob-fa-rink",
+          "author": "Floor A. Rink",
           "method": "unique compatible author name"
         }
       ]
@@ -86998,23 +87054,6 @@
       ]
     },
     {
-      "id": "openalex:W1797865479",
-      "doi": "",
-      "publicationIds": [
-        "openalex:W1797865479"
-      ],
-      "people": [
-        "hrmob-ta-de-vries"
-      ],
-      "matches": [
-        {
-          "personId": "hrmob-ta-de-vries",
-          "author": "Thomas Arend De Vries",
-          "method": "unique compatible author name"
-        }
-      ]
-    },
-    {
       "id": "doi:10.1348/096317900167038",
       "doi": "10.1348/096317900167038",
       "publicationIds": [
@@ -87104,6 +87143,23 @@
       "doi": "10.1002/(sici)1099-1379(199907)20:4<475::aid-job897>3.0.co;2-g",
       "publicationIds": [
         "doi:10.1002/(sici)1099-1379(199907)20:4<475::aid-job897>3.0.co;2-g"
+      ],
+      "people": [
+        "hrmob-o-janssen"
+      ],
+      "matches": [
+        {
+          "personId": "hrmob-o-janssen",
+          "author": "Onne Janssen",
+          "method": "unique compatible author name"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1177/014920639902500201",
+      "doi": "10.1177/014920639902500201",
+      "publicationIds": [
+        "doi:10.1177/014920639902500201"
       ],
       "people": [
         "hrmob-o-janssen"
@@ -87248,6 +87304,23 @@
         {
           "personId": "hrmob-o-janssen",
           "author": "Onne Janssen",
+          "method": "unique compatible author name"
+        }
+      ]
+    },
+    {
+      "id": "openalex:W1797865479",
+      "doi": "",
+      "publicationIds": [
+        "openalex:W1797865479"
+      ],
+      "people": [
+        "hrmob-ta-de-vries"
+      ],
+      "matches": [
+        {
+          "personId": "hrmob-ta-de-vries",
+          "author": "Thomas Arend De Vries",
           "method": "unique compatible author name"
         }
       ]
@@ -91398,23 +91471,6 @@
         {
           "personId": "hrmob-core-cdd",
           "author": "Carsten K. W. De Dreu",
-          "method": "unique compatible author name"
-        }
-      ]
-    },
-    {
-      "id": "doi:10.1177/014920639902500201",
-      "doi": "10.1177/014920639902500201",
-      "publicationIds": [
-        "doi:10.1177/014920639902500201"
-      ],
-      "people": [
-        "hrmob-o-janssen"
-      ],
-      "matches": [
-        {
-          "personId": "hrmob-o-janssen",
-          "author": "Onne Janssen",
           "method": "unique compatible author name"
         }
       ]
