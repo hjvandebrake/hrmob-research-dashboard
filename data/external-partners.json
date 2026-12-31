@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedOn": "2026-12-25",
+    "generatedOn": "2026-12-31",
     "source": "OpenAlex authorship institutions for counted dashboard publications",
     "eligiblePublications": 786,
-    "cacheHits": 785,
-    "fetched": 1,
+    "cacheHits": 786,
+    "fetched": 0,
     "coveredPublications": 782,
     "missingCacheRecords": 0,
     "offline": false,

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedOn": "2026-12-25",
+    "generatedOn": "2026-12-31",
     "rostersCheckedOn": "2026-09-07",
     "people": 512,
     "pagesChecked": 515,
@@ -258,7 +258,7 @@
       "recordsWithoutRetainedPeople": 99
     },
     "comparisonAudit": {
-      "generatedOn": "2026-12-25",
+      "generatedOn": "2026-12-31",
       "fairComparisonEstablished": false,
       "reasons": [
         "Publication capture differs by department; many public profiles expose a short selection.",
@@ -72847,7 +72847,7 @@
         "Caroline Rook",
         "Harry Garretsen",
         "Janka Ireen Stoker",
-        "Manfred Kets De Vries"
+        "Manfred F. R. Kets de Vries"
       ],
       "departments": [
         "GEM",
